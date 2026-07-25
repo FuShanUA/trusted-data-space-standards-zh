@@ -1,0 +1,1350 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>23、ETSI TR 104 409 Data Act (Art. 33) Requirement Analysis</title><style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,'PingFang SC',sans-serif;background:#1a1a1a}.toolbar{position:fixed;top:0;left:0;right:0;z-index:1000;background:#222;color:#eee;padding:8px 20px;display:flex;gap:16px;font-size:13px;border-bottom:1px solid #444}.toolbar a{color:#6cf;text-decoration:none}.page-pair{display:flex;min-height:calc(100vh-40px);border-bottom:1px solid #333}.side{width:50%;position:relative}.side.left{background:#2a2a2a;overflow:hidden;display:flex;align-items:flex-start;justify-content:center}.side.right{background:#fafafa;overflow-y:auto}.side.left img.orig{max-width:100%;height:auto;display:block;cursor:zoom-in}.page-badge{position:absolute;top:8px;left:8px;z-index:10;background:rgba(0,0,0,.7);color:#fff;padding:3px 10px;border-radius:4px;font-size:12px}.page-badge.right{background:rgba(0,100,200,.85)}.translation-content{padding:24px 28px;font-size:14px;line-height:1.9;color:#222}.translation-content h1{font-size:20px;margin-top:1.2em;border-left:4px solid #06c;padding-left:10px}.translation-content h2{font-size:17px;margin-top:1em}.translation-content h3{font-size:15px;margin-top:.8em}.translation-content p{margin-bottom:.6em}.translation-content ul,.translation-content ol{margin-left:1.8em;margin-bottom:.6em}.translation-content li{margin-bottom:.2em}.translation-content table{border-collapse:collapse;width:100%;margin:12px 0;font-size:13px}.translation-content th,.translation-content td{border:1px solid #ccc;padding:6px 10px}.translation-content th{background:#e8e8e8}.translation-content strong{font-weight:600}@media print{.toolbar{display:none}.page-pair{page-break-after:always;min-height:auto}.side.left{background:#fff}.side.right{overflow:visible}}@media(max-width:768px){.page-pair{flex-direction:column}.side{width:100%}}</style></head><body><div class="toolbar"><a href="../index.html">← 目录</a><span>23、ETSI TR 104 409 Data Act (Art. 33) Requirement </span></div><div style="height:40px"></div><div class="page-pair" id="page-1"><div class="side left"><span class="page-badge">P1</span><img class="orig" src="pages/page_0001.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译1</span><div class="translation-content"><h1>ETSI TR 104 409 v1.1.1 (2025-06)</h1>
+<h2>技术报告</h2>
+<h3>数据解决方案（DATA）；</h3>
+<p>数据法案（第33条）要求与参考分析</p></div></div></div><div class="page-pair" id="page-2"><div class="side left"><span class="page-badge">P2</span><img class="orig" src="pages/page_0002.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译2</span><div class="translation-content"><h1>ETSI TR 104 409 V1.1.1 (2025-06)</h1>
+<hr />
+<p><strong>参考编号</strong><br />
+DTR/DATA-00104409</p>
+<p><strong>关键词</strong><br />
+数据，数据互操作性，oneM2M，SAREF</p>
+<hr />
+<h2>ETSI</h2>
+<p>卢西奥勒路650号<br />
+F-06921 索菲亚-安提波利斯 Cedex - 法国  </p>
+<p>电话：+33 4 92 94 42 00 传真：+33 4 93 65 47 16  </p>
+<p>Siret 编号 348 623 562 00017 - APE 7112B<br />
+在<br />
+格拉斯（06）副省级登记注册的非营利协会 编号 w061004871</p>
+<hr />
+<h3>重要通知</h3>
+<p>本文件可从<br />
+<a href="https://www.etsi.org/standards-search">ETSI 标准搜索与浏览</a>应用程序下载。</p>
+<p>本文件可能提供电子版本和/或印刷版本。未经 ETSI 事先书面授权，不得修改任何电子和/或印刷版本的内容。如这些版本和/或印刷版本的内容存在或被认为存在差异，以 ETSI 在 <a href="https://www.etsi.org/deliver">ETSI 发布</a>存储库中以 PDF 格式公开发布的版本为准。</p>
+<p>用户应注意，本文件可能会被修订或其状态可能会发生变更，<br />
+此信息可在<a href="https://www.etsi.org/milestones">里程碑列表</a>中获取。</p>
+<p>如发现本文件中存在错误，请将您的意见发送至<br />
+<a href="https://www.etsi.org/support">委员会支持人员</a>项下列出的相关部门。</p>
+<p>如发现本文件中存在安全漏洞，请通过我们的<br />
+<a href="https://www.etsi.org/cvd">协调漏洞披露 (CVD)</a>计划进行报告。</p>
+<hr />
+<h3>免责声明与责任限制通知</h3>
+<p>本发布物中提供的信息仅面向具有相应经验程度的专业人士，以便其按照普遍接受的工程或其他专业标准及适用法规来理解和解释其内容。</p>
+<p>未作出也不应暗示对任何产品和服务或供应商的推荐。<br />
+未作出任何声明或保证，表明本发布物在技术上是准确或充分的，或符合任何法律和/或政府规则和/或法规，此外，也未作出任何关于适销性或特定用途适用性或不侵犯知识产权的声明或保证。<br />
+在任何情况下，ETSI 均不对利润损失或任何其他附带或后果性损害承担责任。</p>
+<p>本发布物中包含的任何软件均“按原样”提供，不提供任何明示或暗示的保证，包括但不限于适销性、特定用途适用性和不侵权的保证，并且在任何情况下，对于因使用或无法使用该软件而引起或与之相关的任何损害（包括但不限于利润损失、业务中断、信息丢失或任何其他金钱损失），ETSI 均不承担责任。</p>
+<hr />
+<h3>版权通知</h3>
+<p>未经 ETSI 书面许可授权，不得以任何形式或任何方式（包括影印和微缩胶片）复制或利用本文件的任何部分。<br />
+未经 ETSI 书面授权，不得修改 PDF 版本的内容。<br />
+版权和上述限制适用于所有媒体的复制。</p>
+<p>© ETSI 2025。<br />
+保留所有权利。</p>
+<hr />
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-3"><div class="side left"><span class="page-badge">P3</span><img class="orig" src="pages/page_0003.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译3</span><div class="translation-content"><h1>目录</h1>
+<ul>
+<li>知识产权 4</li>
+<li>前言 4</li>
+<li>情态动词术语 4</li>
+<li>引言 4</li>
+<li>1 范围 6</li>
+<li>2 参考文献 6</li>
+<li>2.1 规范性参考文献 6</li>
+<li>2.2 资料性参考文献 7</li>
+<li>3 术语、符号和缩略语定义 10</li>
+<li>3.1 术语 10</li>
+<li>3.2 符号 10</li>
+<li>3.3 缩略语 10</li>
+<li>4 欧盟数据法案要求分析 12</li>
+<li>4.1 引言 12</li>
+<li>4.2 欧盟数据法案第33条 12</li>
+<li>4.3 欧盟数据法案第35条 14</li>
+<li>5 关于欧洲可信数据框架的欧盟标准化请求 15</li>
+<li>5.1 引言 15</li>
+<li>5.2 欧盟标准及标准化交付物的要求 15</li>
+<li>5.3 DSSC 蓝图 18<ul>
+<li>5.3.1 DSSC 18</li>
+<li>5.3.2 DSSC 蓝图 19</li>
+<li>5.3.3 数据空间 19</li>
+<li>5.3.4 构建块 20</li>
+<li>5.3.5 构建块：控制平面 20</li>
+<li>5.3.6 构建块：数据平面 21</li>
+<li>5.3.7 可重用性 21</li>
+<li>5.3.8 互操作性/数据交换 22</li>
+<li>5.3.9 DSSC 工具箱 22</li>
+<li>5.3.10 备注 22</li>
+</ul>
+</li>
+<li>5.4 DCAT 词汇表 23</li>
+<li>6 现行适用的 ETSI 规范 24</li>
+<li>6.1 oneM2M 规范 24<ul>
+<li>6.1.1 什么是 oneM2M 24</li>
+<li>6.1.2 作为通用信息互操作平台的 oneM2M 25</li>
+<li>6.1.3 oneM2M 与欧盟数据法案第33条的映射关系 26</li>
+<li>6.1.4 oneM2M 与可信数据交易标准化请求草案的映射关系 27</li>
+<li>6.1.5 oneM2M 与 DSSC 蓝图的映射关系 30</li>
+</ul>
+</li>
+<li>6.2 ETSI SAREF 规范 31</li>
+<li>6.3 ETSI NGSI-LD 规范 33</li>
+<li>7 结论 35</li>
+<li>附录 A：欧盟数据法案的结构 36</li>
+<li>附录 B：具有技术/标准化相关性的欧盟数据法案条款要点 39</li>
+<li>历史 44</li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-4"><div class="side left"><span class="page-badge">P4</span><img class="orig" src="pages/page_0004.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译4</span><div class="translation-content"><h1>知识产权</h1>
+<h2>必要专利</h2>
+<p>可能已向ETSI声明了与规范性交付物相关的必要或潜在必要的知识产权。与这些必要知识产权相关的声明（如有）向<strong>ETSI成员和非成员</strong>公开提供，可在ETSI SR 000 314：《知识产权（IPR）；就ETSI标准向ETSI通知的必要或潜在必要的知识产权》中查阅，该文件可从ETSI秘书处获取。最新更新可在<a href="https://www.etsi.org/ipr">ETSI IPR在线数据库</a>中查阅。</p>
+<p>根据包括ETSI IPR政策在内的ETSI指令，ETSI未对知识产权的必要性进行调查，包括知识产权检索。对于ETSI SR 000 314（或ETSI网络服务器上的更新）中未提及的、对本文件是或可能是或可能变成为必要的其他知识产权，无法保证其存在性。</p>
+<h2>商标</h2>
+<p>本文件可能包含由其所有者声明和/或注册的商标和/或商号。除被指示为ETSI财产的商标外，ETSI对这些商标不主张任何所有权，也不授予使用或复制任何商标和/或商号的权利。本文件中提及这些商标并不构成ETSI对与这些商标相关的产品、服务或组织的认可。</p>
+<p><strong>DECT™、PLUGTEST™、UMTS™</strong>和ETSI标志是为其成员利益而注册的ETSI商标。<strong>3GPP™、LTE™和5G™</strong>标志是为其成员和3GPP组织伙伴利益而注册的ETSI商标。<strong>oneM2M™</strong>标志是为其成员和oneM2M伙伴利益而注册的ETSI商标。<strong>GSM®</strong>和GSM标志是GSM协会注册并拥有的商标。</p>
+<h1>前言</h1>
+<p>本技术报告（TR）由ETSI技术委员会数据解决方案（DATA）制定。</p>
+<h1>情态动词术语</h1>
+<p>在本文件中，“应该”、“不应”、“可”、“无需”、“将”、“将不”、“能”和“不能”应按照<a href="https://www.etsi.org/drafting-rules">ETSI起草规则</a>第3.2条（表达规定的动词形式）中的描述进行解释。</p>
+<p>在ETSI交付物中不允许使用“必须”和“不得”，除非用于直接引用。</p>
+<h1>引言</h1>
+<p>近年来，欧洲市场上联网产品（“互联产品”）的可用性迅速增加。这些产品共同构成了被称为物联网（IoT）的网络，显著增加了欧盟可用于重复使用的数据量。这为欧盟的创新和竞争力带来了巨大潜力。</p>
+<p>欧盟数据法案[i.4]于2023年12月生效，旨在为数据处理创建新的法律框架。它赋予互联产品用户（拥有、租赁或租用此类产品的公司或个人）对其生成的数据的更大控制权，同时保持对数据技术投资者的激励。它还规定了公司有法律义务与另一家公司共享数据的一般条件。</p>
+<p>欧盟数据法案[i.4]还包括促进欧洲云市场公平和竞争的措施，并保护公司免受强势参与者强加的与数据共享相关的滥用合同条款的影响。它还引入了一种机制，允许公共机构在出现特殊需求时（例如在公共紧急情况下）向公司请求数据。</p></div></div></div><div class="page-pair" id="page-5"><div class="side left"><span class="page-badge">P5</span><img class="orig" src="pages/page_0005.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译5</span><div class="translation-content"><h1>ETSI TR 104 409 V1.1.1 (2025-06)</h1>
+<p>欧盟数据法案 [i.4] 将对许多处理数据的公司产生影响。数字化正在不可阻挡地推进：</p>
+<ul>
+<li>社会活动很大一部分依赖于物联网系统。它们受到这些系统的影响甚至控制。</li>
+<li>这些系统的用户直接或间接地产生了前所未有的海量数据。</li>
+<li>通过存储和处理数据，公司利用这些数据来改善其服务或用于广告。</li>
+<li>数据通常被提供商存储在数据孤岛中，连用户也只能部分访问，尤其是那些由用户活动产生但并非由用户直接输入的数据。</li>
+</ul>
+<p>提供商的用户/客户或多或少地被绑定在他们身上。甚至由于“锁定”效应，从一个提供商切换到另一个提供商也很困难。由于大量数据难以访问，因此无法按期望程度创建将这些数据源相互连接的新应用，从而无法挖掘数字化的益处。</p>
+<p>即使是行政机构等公共部门也无法访问这些数据。这使他们难以履行职责。在冠状病毒大流行期间，这种后果已经显现。例如，同时追踪医院床位占用率或人群疫苗接种状态曾经并且现在仍然几乎是不可能的。</p>
+<p>通过欧盟数据法案 [i.4]，欧盟委员会希望消除这些困难，并为公平、高效和有效地使用数据从而为欧洲经济主体的数字化转型奠定法律基础。</p>
+<p>欧盟数据法案 [i.4] 第33条针对共享欧洲数据空间中的数据、数据共享和使用机制及服务的互操作性制定了全面规则。数据空间例如包括云环境。欧盟委员会可发布实施规定，并要求标准制定组织（如CEN、CENELEC、ETSI）在该领域制定统一标准以实现这种互操作性。随后，提供商将据此进行实施。</p>
+<p>参照欧盟数据法案 [i.4] 第33条，欧盟委员会发布了标准化请求SReq [i.3] 的草案。该SReq要求CEN、CENELEC和ETSI起草SReq [i.3] 附录中列出的新欧洲标准及欧洲标准化交付物，以支持欧盟数据法案 [i.4] 第33条。对于该SReq要求的所有交付物，CEN、CENELEC和ETSI预计将在模式4中进行合作，该模式在这三个标准制定组织之间的基本合作协议中作了规定。根据该协议，一方应主导工作，其他方在起草所要求的新欧洲标准过程中可提供书面贡献。这种关系还包括通过指定观察员进行全面信息共享。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-6"><div class="side left"><span class="page-badge">P6</span><img class="orig" src="pages/page_0006.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译6</span><div class="translation-content"><h1>1 范围</h1>
+<p>本文件支持对欧盟标准化请求“关于支持欧洲议会和理事会条例（欧盟）2023/2854的欧洲可信数据框架向欧洲标准化组织发出的标准化请求” [i.3]（以下简称“SReq”）的答复准备工作。本文件的范围是分析“欧洲议会和理事会2023年12月13日关于公平获取和使用数据的统一规则并修订条例（欧盟）2017/2394和指令（欧盟）2020/1828的条例（《数据法》）” [i.4]（以下简称“EU Data Act”）中包含的要求，特别是其第33条，以及SReq [i.3]最终版本中的要求，包括其引用的文献（例如“DSSC Blueprint V1.5” [i.5]）。本分析参考了现有的ETSI适用规范和标准（例如oneM2M [i.6]、SAREF [i.1]、NGSI-LD [i.7]、[i.8]等）。</p>
+<p>本文件为关于“《数据法》（第33条）标准化建议”的ETSI技术报告 ETSI TR 104 410 [i.2] 提供输入。</p>
+<p>两份报告（本文件和 ETSI TR 104 410 [i.2]）将为满足SReq的规范性工作做准备。</p>
+<p>本文件的结构如下：</p>
+<ul>
+<li><strong>第1至3章</strong>设定背景，并提供本文件使用的参考文献以及术语、符号和缩略语的定义。</li>
+<li><strong>第4章</strong>介绍EU Data Act [i.4]，重点在于其结构和技术相关部分。具体而言，它确立了在数据和服务互操作性领域标准化的参考。此外，它列出了源自EU Data Act [i.4]第33条（“关于数据、数据共享机制和服务以及欧洲公共数据空间互操作性的基本要求”）的要求。SReq [i.3]草案正是针对该第33条。同时，第4章提供了源自EU Data Act [i.4]第35条（数据处理服务的互操作性）的要求清单。它涉及若干与SReq相关但非SReq重点的条款。</li>
+<li><strong>第5章</strong>介绍关于欧洲可信数据框架向欧洲标准化组织发出的SReq [i.3]。重点是本体和数据模型及其管理方法。它列出了在已发布的EU Data Act [i.4]之外源自SReq的额外要求。第5章提供了“DSSC Blueprint, version 1.5” [i.5]的概述，以及在SAREF [i.1]潜在应用背景下的“Data Catalog Vocabulary (DCAT) - Version 3” [i.9]的概述。</li>
+<li><strong>第6章</strong>概述了源自EU Data Act [i.4]和SReq [i.3]文件的标准化要求中，哪些部分可以由oneM2M标准 [i.6]、包含SAREF核心及其所有扩展的SAREF生态系统 [i.1]以及NGSI-LD规范 [i.7]、[i.8] 来满足。同时，它识别了需要填补的空白。它还描述了oneM2M和SAREF之间的关系，特别强调了如何将oneM2M标准 [i.6] 用作SAREF实际部署的手段。此外，第6章分析了“DSSC Blueprint” [i.5]与oneM2M标准 [i.6]之间的关系。</li>
+<li><strong>第7章</strong>总结了对要求和参考文献分析的结论，并对进一步潜在的活动进行了展望。</li>
+<li><strong>附录A</strong>提供了EU Data Act结构的概述。</li>
+<li><strong>附录B</strong>展示了具有技术/标准化相关性的条款的部分重点。</li>
+</ul>
+<h1>2 参考文献</h1>
+<h2>2.1 规范性引用文献</h2>
+<p>本文件不适用规范性引用文献。</p></div></div></div><div class="page-pair" id="page-7"><div class="side left"><span class="page-badge">P7</span><img class="orig" src="pages/page_0007.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译7</span><div class="translation-content"><h1>2.2 资料性引用文件</h1>
+<p>引用文件分为特定引用（以出版日期和/或版本号或修订号标识）和非特定引用。对于特定引用，仅引用的版本适用。对于非特定引用，以引用文件的最新版本（包括任何修改）为准。</p>
+<p><strong>注：</strong> 虽然本条款中包含的任何超链接在发布时都是有效的，但 ETSI 无法保证其长期有效性。</p>
+<p>以下引用文件可能有助于实施 ETSI 交付物或增进读者的理解，但并不是符合本文件所必需的。</p>
+<ul>
+<li>[i.1] <strong>ETSI SAREF 门户。</strong></li>
+<li>[i.2] ETSI TR 104 410：“DATA；DATA ACT（第33条）标准化建议”。</li>
+<li>[i.3] <strong>欧盟委员会 DG GROW.H.3</strong>：“关于欧洲可信数据框架致欧洲标准化委员会（CEN）、欧洲电工标准化委员会（CENELEC）和欧洲电信标准化协会（ETSI）的标准化请求”。</li>
+<li>[i.4] <strong>欧洲议会和理事会2023年12月13日关于数据公平访问和使用统一规则并修订第2017/2394号法规（欧盟）和第2020/1828号指令（欧盟）的第2023/2854号法规（欧盟）（数据法案）</strong>。</li>
+<li>[i.5] 数据空间支持中心：“<strong>数据空间蓝图 V1.5</strong>”。</li>
+<li>[i.6] <strong>oneM2M 规范。</strong></li>
+<li>[i.7] <strong>ETSI GS CIM 006</strong>：“上下文信息管理（CIM）；NGSI-LD 信息模型”。</li>
+<li>[i.8] <strong>ETSI GS CIM 009</strong>：“上下文信息管理（CIM）；NGSI-LD API”。</li>
+<li>[i.9] W3C®：“<strong>数据目录词汇表（DCAT）- 版本3</strong>”。</li>
+<li>[i.10] <strong>欧洲议会和理事会2022年5月30日关于欧洲数据治理并修订第2018/1724号法规（欧盟）的第2022/868号法规（欧盟）（数据治理法案）</strong>，2022年6月3日。</li>
+<li>[i.11] <strong>欧洲议会和理事会2024年4月11日关于修订第910/2014号法规（欧盟）以建立欧洲数字身份框架的第2024/1183号法规（欧盟）</strong>。</li>
+<li>[i.12] <strong>ISO 19115-1:2014</strong>：“地理信息 — 元数据 — 第1部分：基础”。</li>
+<li>[i.13] <strong>ISO 19115-2:2019</strong>：“地理信息 — 元数据 — 第2部分：采集和处理扩展”。</li>
+<li>[i.14] <strong>ISO 19115-3:2023</strong>：“地理信息 — 元数据 — 第3部分：基础概念的XML模式实现”。</li>
+<li>[i.15] <strong>SEMIC 支持中心。</strong></li>
+<li>[i.16] <strong>IEC 63278-1:2023</strong>：“工业应用的资产管理壳 - 第1部分：资产管理壳结构”。</li>
+<li>[i.17] <strong>IEC 63278-2 ED1</strong>：“工业应用的资产管理壳 - 第2部分：信息元模型”。</li>
+<li>[i.18] <strong>欧盟委员会参考数据资产国家和地区。</strong></li>
+<li>[i.19] 欧盟委员会：“<strong>新欧洲互操作性框架</strong>”，ISBN 978-92-79-63756-8，2017年。</li>
+<li>[i.20] 欧盟委员会：“<strong>关于欧洲共同数据空间的委员会工作人员工作文件</strong>”，2022年2月23日。</li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-8"><div class="side left"><span class="page-badge">P8</span><img class="orig" src="pages/page_0008.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译8</span><div class="translation-content"><h1>ETSI TR 104 409 V1.1.1 (2025-06)</h1>
+<ul>
+<li>[i.21] <strong>欧洲议会和理事会2016年4月27日关于在处理个人数据和此类数据自由流动方面保护自然人的第2016/679号条例</strong>，并废除第95/46/EC号指令（《通用数据保护条例》）。</li>
+<li>[i.22] <strong>欧洲议会和理事会2022年12月14日关于在全联盟范围内实现高水平共同网络安全措施的第2022/2555号指令</strong>，修订第910/2014号条例和第2018/1972号指令，并废除第2016/1148号指令（《NIS 2指令》）。</li>
+<li>[i.23] <strong>CEN 研讨会协议 CWA 18125</strong>：《可信数据交易》。</li>
+<li>[i.24] 欧盟资金与招标门户网站：<strong>数据空间支持中心</strong>。</li>
+<li>[i.25] 欧盟资金与招标门户网站：<strong>数字欧洲计划（DIGITAL）</strong>。</li>
+<li>[i.26] <strong>数据空间支持中心（运营门户网站）</strong>。</li>
+<li>[i.27] 欧盟资金与招标门户网站：<strong>欧盟资助项目</strong>。</li>
+<li>[i.28] <strong>OpenAPI 规范 v3.1.1</strong>。</li>
+<li>[i.29] <strong>关联数据事件流（LDES）</strong>。</li>
+<li>[i.30] <strong>SEMIC 支持中心</strong>。</li>
+<li>[i.31] W3C®：<strong>可验证凭证概述</strong>。</li>
+<li>[i.32] <strong>开放数字权利语言（ODRL）倡议</strong>。</li>
+<li>[i.33] <strong>电子交付 AS4 - 2.0（2024年 PR 草案）</strong>。</li>
+<li>[i.34] 资产管理壳规范代码库。</li>
+<li>[i.35] <strong>数据空间协议 2024-1</strong>。</li>
+<li>[i.36] <strong>国际数据空间协会（IDSA）</strong>。</li>
+<li>[i.37] <strong>数据空间工具箱</strong>。</li>
+<li>[i.38] <strong>ETSI EN 303 760</strong>：《SmartM2M；物联网语义互操作性的 SAREF 指南；开发、应用和发展智能应用程序本体》。</li>
+<li>[i.39] <strong>下一代服务接口 - 关联数据</strong>。</li>
+<li>[i.40] <strong>Orion-LD NGSI-LD 实现</strong>。</li>
+<li>[i.41] <strong>Scorpio NGSI-LD 实现</strong>。</li>
+<li>[i.42] <strong>Stellio NGSI-LD 实现</strong>。</li>
+<li>[i.43] <strong>Cassiopeia NGSI-LD 实现</strong>。</li>
+<li>[i.44] 欧盟 EUR-Lex：<strong>按 EuroVoc 浏览</strong>。</li>
+<li>[i.45] <strong>DCMI 2025，第二十三届国际会议</strong>。</li>
+<li>[i.46] <strong>oneM2M 百科</strong>。</li>
+<li>[i.47] <strong>oneM2M 说明性用例和实施指南</strong>。</li>
+<li>[i.48] <strong>使用 oneM2M 进行部署</strong>。</li>
+<li>[i.49] <strong>oneM2M 开发者论坛与工具</strong>。</li>
+<li>[i.50] <strong>oneM2M github</strong>。</li>
+<li>[i.51] <strong>Ocean 开发者网站</strong>。</li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-9"><div class="side left"><span class="page-badge">P9</span><img class="orig" src="pages/page_0009.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译9</span><div class="translation-content"><h1>ETSI TR 104 409 V1.1.1 (2025-06)</h1>
+<ul>
+<li>[i.52] Eclipse OM2M 网站。</li>
+<li>[i.53] oneM2M 设备与平台软件资源。</li>
+<li>[i.54] oneM2M 应用注册表。</li>
+<li>[i.55] oneM2M 应用标识符注册。</li>
+<li>[i.56] 欧盟委员会互操作欧洲网站。</li>
+<li>[i.57] Data.europa.eu：“数据质量指南”。</li>
+<li>[i.58] Data.europa.eu：“2023年欧洲开放数据最佳实践”。</li>
+<li>[i.59] 欧洲议会及理事会2016年4月27日关于在处理个人数据时对自然人的保护以及此类数据自由流动的第2016/679号法规，并废止第95/46/EC号指令（通用数据保护条例）。</li>
+<li>[i.60] 欧盟委员会：“可信赖人工智能伦理指南”。</li>
+<li>[i.61] 数据空间支持中心：“数据空间蓝图 V2.0”。</li>
+<li>[i.62] OpenID® 基金会可验证凭证网页。</li>
+<li>[i.63] OpenID® 基金会主页。</li>
+<li>[i.64] EUDI 钱包架构与参考框架。</li>
+<li>[i.65] 去中心化声明协议 DCP 的 Eclipse 存储库。</li>
+<li>[i.66] 数据空间协议 DSP。</li>
+<li>[i.67] 面向事件驱动 API 的 AsyncAPI 倡议主页。</li>
+<li>[i.68] MQTT 规范。</li>
+<li>[i.69] ETSI 委员会主页：“ETSI ISG CIM”。</li>
+<li>[i.70] 数据空间商业联盟主页。</li>
+<li>[i.71] 欧洲项目 Gaia-X 主页。</li>
+<li>[i.72] 大数据价值协会（BDVA）主页。</li>
+<li>[i.73] FIWARE 基金会主页。</li>
+<li>[i.74] 开放行程模型（OTM）主页。</li>
+<li>[i.75] 智能互联供应商网络（SCSN）主页。</li>
+<li>[i.76] SETU 主页。</li>
+<li>[i.77] SETU 文档页面：“规划与调度”。</li>
+<li>[i.78] 智能互联供应商网络（SCSN）流程文档手册主页（智能互联供应商网络 API）。</li>
+<li>[i.79] ETSI TS 103 267：“SmartM2M；智能应用；通信框架”。</li>
+<li>[i.80] ETSI TS 118 111：“oneM2M；通用术语（oneM2M TS-0011）”。</li>
+<li>[i.81] ETSI TS 118 101：“oneM2M；功能架构（oneM2M TS-0001）”。</li>
+<li>[i.82] ETSI TS 118 104：“oneM2M；服务层核心协议规范（oneM2M TS-0004）”。</li>
+<li>[i.83] ETSI TS 118 103：“oneM2M；安全解决方案（oneM2M TS-0003）”。</li>
+<li>[i.84] ETSI TS 118 116：“安全环境抽象”（oneM2M TS 0016）。</li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-10"><div class="side left"><span class="page-badge">P10</span><img class="orig" src="pages/page_0010.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译10</span><div class="translation-content"><h1>3 术语、符号和缩写定义</h1>
+<h2>3.1 术语</h2>
+<p>就本文档而言，适用以下术语：</p>
+<ul>
+<li><strong>ACME CSE</strong>：用于教育的开源CSE中间件</li>
+<li><strong>联网产品</strong>：获取、生成或收集有关其使用或环境数据的物品，能够通过电子通信服务、物理连接或设备端访问传输产品数据，且其主要功能不是为用户以外的任何一方存储、处理或传输数据</li>
+<li><strong>数据持有者</strong>：根据欧盟数据法案 [i.4]、适用的联盟法律或依据联盟法律制定的国家立法，有权或有义务使用并提供数据的自然人或法人，包括在合同约定的情况下，提供其在提供相关服务过程中检索或生成的产品数据或相关服务数据</li>
+<li><strong>数据处理服务</strong>：提供给客户的数字服务，支持对集中式、分布式或高度分布式的可配置、可扩展和弹性计算资源共享池进行无处不在的按需网络访问，该资源池可通过最少的管理工作或服务提供商干预快速配置和释放</li>
+<li><strong>数据接收者</strong>：出于与该人的贸易、商业、手工艺或职业相关的目的行事的自然人或法人（联网产品或相关服务的用户除外），数据持有者向其提供数据，包括应用户要求向数据持有者提出的第三方，或根据联盟法律或依据联盟法律制定的国家立法规定的法律义务</li>
+<li><strong>欧盟数据法案</strong>：参见法规 (EU) 2023/2854 [i.4]</li>
+<li><strong>FIWARE</strong>：面向我们智能数字未来的开源平台</li>
+<li><strong>GeoDCAT-AP</strong>：DCAT-AP的扩展</li>
+<li><strong>OM2M</strong>：eclipse OM2M架构</li>
+<li><strong>公共部门机构</strong>：成员国的国家、地区或地方当局及受成员国公法管辖的机构，或由一个或多个此类当局或一个或多个此类机构组成的协会</li>
+<li><strong>智能合约</strong>：用于自动执行协议或其部分的计算机程序，使用一系列电子数据记录并确保其完整性及时间顺序的准确性</li>
+<li><strong>SReq</strong>：就支持欧洲议会和理事会法规 (EU) 2023/2854 的欧洲可信数据框架向欧洲标准化组织提出的标准化请求 [i.3]</li>
+</ul>
+<h2>3.2 符号</h2>
+<p>无。</p>
+<h2>3.3 缩写</h2>
+<p>就本文档而言，适用以下缩写：</p>
+<ul>
+<li>3GPP：第<sup>3</sup>代合作伙伴计划</li>
+<li>AE：应用实体</li>
+<li>API：应用程序编程接口</li>
+<li>ARIB：无线工业与商业协会</li>
+<li>ATIS：电信行业解决方案联盟</li>
+<li>BDVA：大数据价值协会</li>
+<li>CCSA：中国通信标准化协会</li>
+<li>CEDS：欧洲公共数据空间</li>
+</ul></div></div></div><div class="page-pair" id="page-11"><div class="side left"><span class="page-badge">P11</span><img class="orig" src="pages/page_0011.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译11</span><div class="translation-content"><h1>ETSI TR 104 409 V1.1.1 (2025-06)</h1>
+<ul>
+<li>CEF：连接欧洲设施  </li>
+<li>CEN：欧洲标准化委员会  </li>
+<li>CENELEC：欧洲电工标准化委员会  </li>
+<li>DCAT：数据目录词汇表  </li>
+<li>DCAT-AP：数据目录词汇表应用配置  </li>
+<li>DCAT-AP-HVD：数据目录词汇表应用高价值数据集配置  </li>
+<li>DCP：去中心化声明协议  </li>
+<li>DSSC：数据空间支持中心  </li>
+<li>DSP：DataSpace Protocol  </li>
+<li>EIF：欧洲互操作框架  </li>
+<li>EDIB：欧洲数据创新委员会  </li>
+<li>ETSI：欧洲电信标准协会  </li>
+<li>EU：欧洲联盟  </li>
+<li>GDPR：通用数据保护条例  </li>
+<li>HTTP：超文本传输协议  </li>
+<li>ICT：信息与通信技术  </li>
+<li>IDSA：国际数据空间协会  </li>
+<li>ISG CIM：跨领域上下文信息管理行业规范组  </li>
+<li>ITU-T：国际电信联盟电信标准化部门  </li>
+<li>JSON：JavaScript对象表示法  </li>
+<li>LDES：链接数据事件流  </li>
+<li>LoRa：远距离无线电  </li>
+<li>M2M：机器对机器  </li>
+<li>MQTT：消息队列遥测传输  </li>
+<li>NB-IoT：窄带物联网  </li>
+<li>NGSI：下一代服务接口  </li>
+<li>NGSI-LD：下一代服务接口-链接数据  </li>
+<li>OAS：开放API规范  </li>
+<li>ODRL：开放数字权利语言  </li>
+<li>OID4VC：可验证凭证的Open ID  </li>
+<li>OMA：开放移动联盟  </li>
+<li>OTM：开放行程模型  </li>
+<li>RDF：资源描述框架  </li>
+<li>REST：表述性状态转移  </li>
+<li>SAREF：智能应用参考本体  </li>
+<li>SCSCN：智能互联供应商网络  </li>
+<li>SDO：标准制定组织  </li>
+<li>SEMIC：语义互操作社区  </li>
+<li>SETU：派遣行业电子交易基金会  </li>
+<li>SME：中小型企业  </li>
+<li>SReq：标准化请求  </li>
+<li>STF：专家任务组  </li>
+<li>SW：软件  </li>
+<li>TIA：北美电信工业协会  </li>
+<li>TSDSI：印度电信标准开发协会  </li>
+<li>TTA：韩国电信技术协会  </li>
+<li>TTC：日本电信技术委员会  </li>
+<li>TR：技术报告  </li>
+<li>TS：技术规范  </li>
+<li>URI：统一资源标识符  </li>
+<li>URL：统一资源定位符  </li>
+<li>W3C®：万维网联盟  </li>
+<li>Web：万维网  </li>
+<li>WG：工作组  </li>
+<li>XML：可扩展标记语言  </li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-12"><div class="side left"><span class="page-badge">P12</span><img class="orig" src="pages/page_0012.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译12</span><div class="translation-content"><h1>4 欧盟数据法案要求分析</h1>
+<h2>4.1 引言</h2>
+<p>2023年12月22日，欧盟数据法案 [i.4] 在《欧盟官方公报》上发布。该法规于2024年1月11日生效，并在经过过渡阶段后，将于2025年9月12日成为全欧范围内的法律。欧盟数据法案 [i.4] 促使更多数据可供使用，并针对在欧盟所有经济领域中谁可以出于何种目的使用和访问何种数据制定了规则。</p>
+<p>欧盟数据法案 [i.4] 通过强化的数据可携权，赋予个人和企业实体对其数据交换更多的控制权，使其能够轻松地从不同服务中复制或传输通过智能对象、机器和设备生成的数据。它规范了服务提供商之间及向服务提供商的数据传输，这将鼓励更多参与者（包括中小企业）参与数据经济。</p>
+<p>本法规适用于：</p>
+<ul>
+<li>在欧盟市场上投放联网产品的制造商及相关服务的提供商，无论这些制造商和提供商的设立地点位于何处；</li>
+<li>位于欧盟的上述联网产品或相关服务的用户；</li>
+<li>数据持有者，无论其设立地点位于何处，向欧盟内的数据接收者提供数据；</li>
+<li>欧盟内被提供数据的数据接收者；</li>
+<li>公共部门机构、欧盟委员会、欧洲中央银行和欧盟机构，因执行符合公共利益的具体任务而存在对数据的特殊需求时，请求数据持有者提供数据，以及响应此类请求提供这些数据的数据持有者；</li>
+<li>数据处理服务提供商，无论其设立地点位于何处，向欧盟内的客户提供此类服务；</li>
+<li>数据空间的参与者、使用智能合约的应用程序供应商，以及其行业、业务或职业涉及在执行协议的背景下为他人部署智能合约的人员。</li>
+</ul>
+<p>本文件的附录A提供了欧盟数据法案结构的概述，附录B展示了与技术/标准化相关的条款重点。</p>
+<p>本文件的第4.2和4.3条款确定了欧盟数据法案 [i.4] 第33和35条的要求，以便分析哪些ETSI标准已经能够满足这些要求并找出差距。这有助于支持对欧盟标准化请求“关于欧洲可信数据框架的标准制定请求草案” [i.3] 回复的准备工作。</p>
+<h2>4.2 欧盟数据法案第33条</h2>
+<p>欧盟数据法案 [i.4] 第33条标题为“关于数据、数据共享机制和服务以及欧洲公共数据空间互操作性的基本要求”。本条款面向向其他参与者提供数据或数据服务的数据空间参与者。它要求这些参与者遵守第33条中列出的基本要求。</p>
+<p>数据空间是数据管理中的一种抽象，被定义为一组参与者或数据源及其相互之间的关系。它可以包含一个组织的所有数据源，无论其格式、物理位置或数据模型如何。数据空间提供统一的接口来查询数据，无论其格式如何，并在必要时提供进一步整合数据的方式。</p>
+<p>欧盟数据法案 [i.4] 第33条定义了关于数据、数据共享机制和服务以及欧洲公共数据空间互操作性的基本要求，并根据第33条第4款，请求一个或多个欧洲标准化组织起草满足这些基本要求的协调标准。</p></div></div></div><div class="page-pair" id="page-13"><div class="side left"><span class="page-badge">P13</span><img class="orig" src="pages/page_0013.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译13</span><div class="translation-content"><h1>ETSI TR 104 409 V1.1.1 (2025-06)</h1>
+<p>以下要求适用于向其他参与者提供数据或数据服务的 数据空间 参与者：</p>
+<p><strong>注：</strong> 斜体文本引用自 欧盟数据法案 [i.4]。</p>
+<ul>
+<li>
+<p><strong>第1段</strong><br />
+<em>数据集内容、使用限制、许可证、数据收集方法、数据质量与不确定性应在适用时以机器可读格式进行充分描述，以使接收方能够查找、访问和使用数据。</em></p>
+</li>
+<li>
+<p><strong>第1段</strong><br />
+<em>数据结构、数据格式、词表、分类方案、分类法和代码表（如有）应以公开可用且一致的方式进行描述。</em></p>
+</li>
+<li>
+<p><strong>第1段</strong><br />
+<em>访问数据的技术手段（如应用程序编程接口）及其使用条款和服务质量应得到充分描述，以实现各方之间数据的自动访问和传输，包括在技术可行且不影响互联产品良好运行的情况下，以机器可读格式进行连续、批量下载或实时传输。</em></p>
+</li>
+<li>
+<p><strong>第1段</strong><br />
+<em>在适用时，应提供实现数据共享协议自动执行工具（如智能合约）互操作性的手段。</em></p>
+</li>
+<li>
+<p><strong>第3段</strong><br />
+  向 数据空间 中的其他参与者提供符合协调标准（其参考已在 欧盟官方公报 上公布）的数据或数据服务，须在第1段规定的基本要求覆盖该协调标准的范围内，符合该基本要求。</p>
+</li>
+<li>
+<p><strong>第8段</strong><br />
+  向 数据空间 中的其他参与者提供符合第5段所述实施法案确立的通用规范的数据或数据服务，须在第1段规定的基本要求覆盖该通用规范的范围内，符合该基本要求。</p>
+</li>
+</ul>
+<p>多项基本要求涉及 欧盟委员会 的义务：</p>
+<ul>
+<li>
+<p><strong>第2段</strong> 授权 欧盟委员会 通过采用授权法案来补充本条例，对第33条第1段规定的基本要求作进一步明确。这涉及那些由于其性质除非在具有约束力的 联盟法律法案 中作进一步明确否则无法产生预期效果的要求，以及为了适当反映技术和市场发展所需的要求。<br />
+  在此，欧盟委员会 有义务考虑 欧洲数据创新委员会 (EDIB) 的意见。EDIB 是 欧盟委员会 的一个专家组，由 (欧盟) 2022/868 法规 [i.10] 设立。</p>
+</li>
+<li>
+<p><strong>第4段</strong> 要求 欧盟委员会 请求一个或多个 欧洲标准化组织 起草满足第33条第1段规定之基本要求的协调标准。</p>
+</li>
+<li>
+<p><strong>第5段</strong> 授权 欧盟委员会 采用涵盖第1段规定的任何或全部基本要求的通用规范。这须满足以下条件：</p>
+</li>
+<li>
+<p>欧盟委员会 已请求一个或多个 欧洲标准化组织 起草满足第1段规定之基本要求的协调标准，且该请求：</p>
+<ul>
+<li>未被接受；或</li>
+<li>未在规定期限内交付所请求的协调标准；或</li>
+<li>协调标准不符合请求。</li>
+</ul>
+</li>
+<li>
+<p>欧盟官方公报 上未公布涵盖第33条第1段规定之相关基本要求的协调标准参考，且预计无法在合理时间内公布此类参考。</p>
+</li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-14"><div class="side left"><span class="page-badge">P14</span><img class="orig" src="pages/page_0014.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译14</span><div class="translation-content"><h1>14</h1>
+<p><strong>ETSI TR 104 409 V1.1.1 (2025-06)</strong></p>
+<ul>
+<li>第6、7、9段涉及流程，是对第5段的补充。</li>
+<li>第10段规定了欧盟成员国向欧盟委员会通报某项通用规范未能完全满足第1段所规定基本要求的权利。</li>
+<li>第11段授权欧盟委员会在考虑EDIB提案的基础上，为欧洲通用数据空间运作制定指南。</li>
+</ul>
+<h2>4.3 欧盟数据法案第35条</h2>
+<p>欧盟数据法案[i.4]第35条的标题为“数据处理服务的互操作性”。该条款涉及开放互操作性规范和用于数据处理服务互操作性的协调标准。它要求这些规范和标准遵守第35条中列出的基本要求。</p>
+<p>第35条宣布建立一个用于数据处理服务互操作性的联盟中央标准库。</p>
+<p>以下基本要求适用于这些规范和协调标准：</p>
+<ul>
+<li>针对同一类型的服务：</li>
+<li>实现不同数据处理服务之间的互操作性。</li>
+<li>提升不同数据处理服务之间数字资产的可移植性。</li>
+<li>促进不同数据处理服务之间的功能等效性。</li>
+<li>不得对数据处理服务和数据的安全性与完整性产生不利影响。</li>
+<li>其设计方式应允许在数据处理服务中实现技术进步，并纳入新功能和进行创新。</li>
+<li>充分应对以下方面：</li>
+<li>云互操作性方面的传输互操作性、语法互操作性、语义数据互操作性、行为互操作性和策略互操作性。</li>
+<li>云数据可移植性方面的数据语法可移植性、数据语义可移植性和数据策略可移植性。</li>
+<li>云应用方面的应用语法可移植性、应用指令可移植性、应用元数据可移植性、应用行为可移植性和应用策略可移植性。</li>
+</ul>
+<p>若干基本要求列出了欧盟委员会的义务，这些义务与第33条第4、5段的义务类似。</p>
+<p>欧盟数据法案[i.4]第33条列出了数据空间中向其他参与者提供数据或数据服务的参与者的义务，即要求其以公开且一致的方式充分描述其数据和数据服务的技术特征，以及相应的技术访问手段，从而使接收方能够查找、访问和使用数据。在实现互操作性方面，向其他参与者提供数据或数据服务的空间参与者通过应用相应的协调标准获得支持；若标准缺失，则通过涵盖第1段中规定的任何或所有基本要求的通用规范获得支持。在此背景下，SReq要求欧洲标准化组织起草满足第1段中规定基本要求的协调标准。另一方面，欧盟数据法案第35条涉及开放互操作性规范和用于数据处理服务互操作性的协调标准。该术语由欧盟数据法案[i.4]第8段定义为“数字服务”，并因此与第33条具有某种直接联系，反之亦然。</p>
+<p>作为结论，本文件第6条也需要对第35条予以考虑，以支持准备对SReq的答复。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-15"><div class="side left"><span class="page-badge">P15</span><img class="orig" src="pages/page_0015.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译15</span><div class="translation-content"><h1>5 关于欧洲可信数据框架的欧盟标准化请求</h1>
+<h2>5.1 引言</h2>
+<p>《欧盟数据法案》[i.4]第33条第4款要求欧盟委员会“要求一个或多个欧洲标准化组织起草满足第33条第1款规定的核心要求的协调标准”。根据该款规定，欧盟委员会发布了标准化请求SReq草案[i.3]。SReq要求CEN、CENELEC和ETSI起草SReq[i.3]附录中列出的新欧洲标准和欧洲标准化交付物，以支持《欧盟数据法案》[i.4]第33条。</p>
+<p>SReq[i.3]第1条致函三个欧洲标准化组织，要求起草表1附录I中列出的新欧洲标准和欧洲标准化交付物，并指出附录II中列出的相关要求。</p>
+<p>第2条要求制定一份CEN、CENELEC和ETSI联合工作计划，说明SReq[i.3]附录I中提及的欧洲标准和欧洲标准化交付物、负责的技术机构以及执行标准化工作的时间表。此外，该条还提供了一份与部分欧盟法规的相互关系清单，以及与DSSC的工作和方法、特定行业和领域通用欧洲数据空间的发展以及Interoperable Europe[i.56]的相互关系清单。</p>
+<p>第3条规定了对SReq[i.3]执行情况的报告要求。</p>
+<p>第4条规定了SReq[i.3]的有效期。</p>
+<p>第5条再次明确致函三个欧洲标准化组织。</p>
+<p>本文件第5.2条推导了SReq[i.3]附录I和附录II中包含的核心要求。</p>
+<p><strong>注：</strong>第5.2条的起草工作基于2025年3月的SReq草案[i.3]，该草案已提供给欧洲标准化组织。</p>
+<h2>5.2 对欧盟标准和标准化交付物的要求</h2>
+<p>SReq[i.3]附录I和附录II包含了对拟起草的新欧洲标准和欧洲标准化交付物的核心要求，这些标准和交付物旨在支持数据空间中向其他参与者提供数据或数据服务的参与者遵守《欧盟数据法案》[i.4]第33条的规定。</p>
+<h3>A) 附录I中列出的标准和欧洲标准化交付物的总体要求（附录II，A部分[i.3]）：</h3>
+<p>附录II的这一部分要求下文段落中列为1.、2.和3.的新协调标准支持《欧盟数据法案》[i.4]第33条核心要求的应用。此外，它还规定了新协调标准应遵循的若干事项：</p>
+<p>i. 提供数据共享系统接口设计方面核心要求的详细技术规范。</p>
+<p>ii. 包含对其内容与其旨在涵盖的相应核心要求之间关系的清晰准确描述。</p>
+<p>iii. 对每项协调标准进行结构化处理，使其能够清晰区分符合核心要求所必需的条款和子条款与非必需的条款和子条款。</p>
+<p>iv. 仅提供针对数据共享系统接口的具体规定。这些规定包括验证是否符合此类规定的方法，包括验证是否符合此类规定的方法。</p></div></div></div><div class="page-pair" id="page-16"><div class="side left"><span class="page-badge">P16</span><img class="orig" src="pages/page_0016.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译16</span><div class="translation-content"><h1>ETSI TR 104 409 V1.1.1 (2025-06)</h1>
+<p>v. 不支持除欧盟数据法案 [i.4] 第33条之外的任何其他法律要求。</p>
+<p>vi. 不得在其规范正文中引用法规（欧盟）2023/2854 [i.4] 或复制其要求。</p>
+<p>vii. 当未涵盖所有基本要求时，应指出未涵盖的内容。</p>
+<h2>B) 第I条所指的欧洲标准和欧洲标准化交付物的要求</h2>
+<p>（附录II，B部分 [i.3]）：</p>
+<p>i. 保持技术中立、基于性能且可客观验证。</p>
+<p>ii. 可包含非约束性的技术实施示例。</p>
+<p>iii. 与EDIB密切协调。</p>
+<p>iv. 标准化基础：来自DSSC蓝图 [i.5]、DSSC指南、建议和规范的要素。</p>
+<p>v. 考虑“互操作的欧洲”倡议 [i.56] 的解决方案。</p>
+<p>vi. 使用欧洲数字身份框架法规 [i.11] 作为验证法人和自然人身份及凭证的总体战略方向。</p>
+<p>vii. 考虑欧洲数据官方门户网站 - <strong>data.europa.eu</strong> 提供的标准、指南 [i.57] 和最佳实践 [i.58]。</p>
+<h3>拟起草的欧洲标准和欧洲标准化交付物清单：</h3>
+<p>1) 关于可信数据交易的协调标准<br />
+第1部分：术语、概念和机制</p>
+<p>2) 关于可信数据交易的协调标准<br />
+第2部分：可信性要求</p>
+<p>3) 关于可信数据交易的协调标准<br />
+第3部分：互操作性要求</p>
+<h3>要求（附录II，B部分，2.1 [i.3]）：</h3>
+<ul>
+<li>
+<p>支持在欧洲单一数据市场中自动执行数据交易。</p>
+</li>
+<li>
+<p>使数据空间参与者能够推定符合欧盟数据法案 [i.4] 第33条规定的关于数据、数据共享机制和服务的互操作性，以及CEDS的基本要求。</p>
+</li>
+<li>
+<p>确保在信任和安全方面与法规（欧盟）2016/679 [i.21]、法规（欧盟）2022/868 [i.10] 以及指令（欧盟）2022/2555 [i.22] 保持一致。</p>
+</li>
+<li>
+<p>涵盖主要的数据共享方法，包括文件传输、应用程序编程接口（API）查询以及分布式分析等新兴场景。</p>
+</li>
+<li>
+<p>包含对驻留在分布式系统和智能设备中的数据进行直接访问的场景。</p>
+</li>
+<li>
+<p>涵盖促进数据交易要素自动执行的工具。</p>
+</li>
+</ul>
+<h3>界定数据交易以下关键方面的可信性和互操作性要求：</h3>
+<ul>
+<li>
+<p>使数据可发现/可查找的方式，包括但不限于数据内容的元数据、许可证、数据收集方法、数据质量和不确定性。</p>
+</li>
+<li>
+<p>记录数据共享协议的方式，包括数据使用条件（许可证）、数据质量条件、服务水平协议以及货币或非货币补偿协议等方面。</p>
+</li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-17"><div class="side left"><span class="page-badge">P17</span><img class="orig" src="pages/page_0017.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译17</span><div class="translation-content"><h1>ETSI TR 104 409 V1.1.1 (2025-06)</h1>
+<ul>
+<li>描述共享数据的技术访问方式，以实现各参与方之间数据的自动访问与传输。</li>
+<li>基于同意和许可协议，描述共享数据的使用权限。</li>
+<li>描述与评估在 GDPR [i.59] 下处理相关数据的法律基础相关的信息。</li>
+<li>记录共享的数据，包括但不限于对数据结构、数据格式、词表、分类方案、分类体系和代码表的描述。</li>
+<li>确保数据交易的可观测性与可审计性。</li>
+</ul>
+<h2>1) 关于数据目录实现框架的技术规范</h2>
+<p><strong>要求（附录二，B部分，2.2 [i.3]）：</strong></p>
+<p>a) 考虑基于 W3C 数据词表（DCAT）标准 [i.9] 的可互操作欧洲解决方案 [i.56]，特别是 DCAP-AP、DCAT-AP-HVD 和 GeoDCAT-AP 配置文件。</p>
+<p>b) 制定通用目录元数据，以应用于所有欧洲通用数据空间。</p>
+<p>c) 制定关于设定特定领域目录元数据的规则，以应用于选定的欧洲通用数据空间。</p>
+<h2>2) 关于语义资产实现框架的技术规范</h2>
+<p><strong>要求（附录二，B部分，2.3 [i.3]）：</strong></p>
+<p>a) 提供一个包含通用、开放词表、分类方案、分类体系、代码表和本体在内的框架，以支持数据空间内部及跨数据空间共享数据的解释与分析。</p>
+<p>b) 考虑核心词表和资产描述元数据架构应用规范/ADMS-AP（欧盟委员会 - SEMIC）[i.15]、资产管理外壳（IEC）[i.16]、[i.17]、ISO/IEC 19115 元数据标准 [i.12]、[i.13]、[i.14]、用于地理空间数据的欧盟委员会国家与地区参考数据资产 [i.18]，以及 SAREF [i.1]。</p>
+<p>c) 规定语义资产的选择标准。</p>
+<p>d) 基于上述语义资产，规定共享数据和详细元数据的语义标注方法。</p>
+<h2>3) 关于内部数据治理质量框架的欧洲标准</h2>
+<p><strong>要求（附录二，B部分，2.4 [i.3]）：</strong></p>
+<p>a) 制定数据权利管理的最佳实践，涵盖权利所有者为数据空间参与方的数据、其他方的数据及个人数据，以及数据质量管理。</p>
+<p>b) 确保对数据空间概念的一致理解及在各种情境下的有效实施，与欧洲及国家层面相关法律文本的语言和意图保持一致，覆盖横向和纵向立法。</p>
+<p>c) 解决满足特定领域（非监管）要求的方式。</p>
+<p>d) 用所有利益相关方都能理解的实用、非法律语言进行阐述。</p>
+<p>e) 提供简化的流程和模板以便于实施。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-18"><div class="side left"><span class="page-badge">P18</span><img class="orig" src="pages/page_0018.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译18</span><div class="translation-content"><h1>18</h1>
+<p><strong>ETSI TR 104 409 V1.1.1 (2025-06)</strong></p>
+<p>4) <strong>关于欧洲通用数据空间成熟度模型的技术规范</strong><br />
+要求（附件二，B部分，2.5 [i.3]）：<br />
+a) 欧洲通用数据空间及相关数据共享倡议自我评估的成熟度模型定义，包括：<br />
+- 关键绩效指标；以及<br />
+- 支持性的报告结构。  </p>
+<p>b) 实现对数据空间互操作性的评估，包括数据空间参与者之间的内部互操作性以及跨数据空间的互操作性，按照欧洲互操作性框架 [i.19] 的每一层（法律、组织、语义和技术）进行。  </p>
+<p>c) 实现对数据空间成熟度的评估，评估维度包括《关于数据空间的工作人员工作文件》[i.20] 第2节中列出的欧洲通用数据空间的关键特征，以及参与程度和活动水平。</p>
+<h2>5.3 DSSC 蓝图</h2>
+<h3>5.3.1 DSSC</h3>
+<p>数据空间支持中心 [i.24] 是一个欧洲项目，由“欧洲数字计划”（DIGITAL）[i.25] 全额资助。  </p>
+<p>该项目由弗劳恩霍夫应用研究促进协会（德国）协调。  </p>
+<p>其他参与者包括：<br />
+- 数据人工智能与机器人组织（比利时）<br />
+- 凯捷比利时（比利时）<br />
+- Fiware 基金会（德国）<br />
+- Gaia-X 欧洲数据与云协会（比利时）<br />
+- 国际数据空间协会（德国）<br />
+- 鲁汶天主教大学（比利时）<br />
+- Mydata Global Ry（芬兰）<br />
+- 戈尔韦大学（爱尔兰）<br />
+- 荷兰应用科学研究组织（荷兰）<br />
+- 芬兰独立纪念日基金（芬兰）<br />
+- 芬兰技术研究中心（芬兰）  </p>
+<p>未获得欧盟资金的合作伙伴包括：<br />
+- 欧洲数字工业协会（比利时）<br />
+- 信息科技研究所（西班牙）<br />
+- 因诺瓦利亚科技企业协会（西班牙）<br />
+- EGI 基金会（荷兰）<br />
+- Cefriel 共益有限责任公司（意大利）<br />
+- iShare 基金会（荷兰）</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-19"><div class="side left"><span class="page-badge">P19</span><img class="orig" src="pages/page_0019.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译19</span><div class="translation-content"><h1>19</h1>
+<p><strong>ETSI TR 104 409 V1.1.1 (2025-06)</strong></p>
+<ul>
+<li>德国技术科学院（德国）</li>
+<li>索非亚圣克莱门特奥赫里德大学（保加利亚）</li>
+<li>农业与渔业研究所自有资产（比利时）</li>
+<li>法国原子能及替代能源委员会（法国）</li>
+<li>Meditech联盟 - 地中海创新卓越中心4（意大利）</li>
+<li>开放与敏捷智慧城市（比利时）</li>
+<li>Anewgovernance（比利时）</li>
+</ul>
+<p>该项目于2022年10月1日启动，预计将于2026年3月31日结束。</p>
+<p>项目目标包括：</p>
+<p>“建立并运营一个数据空间支持中心，如《数字欧洲计划》所述，以落实《欧洲数据战略》。该支持中心将促进共同的数据空间建设，这些数据空间共同创建一个可互操作的数据共享环境，以实现跨部门及部门内的数据重用，在充分尊重欧盟价值观的同时，为欧洲的经济和社会做出贡献” [i.24]。</p>
+<p>以及</p>
+<p>“该支持中心提供《数据空间蓝图》，由涵盖数据空间的业务、法律、运营、技术和社会层面的通用构件组成” [i.24]。</p>
+<p>注：本条款中的上述所有信息均提取自欧盟资金与招标门户网站 [i.27] 中与 DSSC 项目 [i.24] 相关的页面。</p>
+<h2>5.3.2 DSSC 蓝图</h2>
+<p>根据欧盟资助项目的规定，DSSC 创建了一个运营门户 [i.26]，通过该门户向公众提供了《蓝图》 [i.5]。</p>
+<p>DSSC 蓝图 [i.5] 是一份基础性文件，概述了建立和支持欧洲数据空间的愿景、结构和运营框架。</p>
+<p>它面向广泛的利益相关者群体，包括政府、行业参与者和研究机构，旨在提供标准和最佳实践。</p>
+<p>它以一套指南的形式呈现，以支持数据空间的开发，旨在帮助加速数据空间的开发和发展，同时保护投资并促进利益相关者之间的协作。</p>
+<p>它强调了在确保遵守欧盟法规的同时，培养信任、互操作性和创新的重要性。</p>
+<h2>5.3.3 数据空间</h2>
+<p>《蓝图》 [i.5] 回顾指出，目前似乎还没有关于数据空间的正式/法律定义，因此在其范围界定中使用了取自 [i.23] 的定义：</p>
+<p>“基于通用治理原则、标准、实践和赋能服务的可互操作框架，支持参与者之间可信的数据交易。”</p>
+<p>注：在《蓝图》的各个版本中，这一关键定义有所演变：采用该定义标志着 V1.5 版本 [i.5] 相较于之前的 V1.0 和 V0.5 版本发生了变化。</p>
+<p>在此背景下，提出了几个概念：</p>
+<p>1) 参与者：数据提供者、数据消费者、数据空间治理机构、服务提供商。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-20"><div class="side left"><span class="page-badge">P20</span><img class="orig" src="pages/page_0020.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译20</span><div class="translation-content"><h1>20</h1>
+<p>ETSI TR 104 409 V1.1.1 (2025-06)</p>
+<p>2) 数据产品：由源自数据或基于数据的数字制品或服务组成，旨在为特定用例中的用户提供价值。这些产品是数据空间概念的核心，因为它们能够将原始数据转化为可操作的洞察、服务或应用。</p>
+<p>3) 服务，将其区分为三类：参与者代理服务、联邦服务、价值创造服务。</p>
+<h2>5.3.4 构建块</h2>
+<p>蓝图 [i.5] 引入了“构建块”的概念，即成功实施数据空间实例所需的一组能力，并将其划分为两类，这两类进一步细分为以下子类别：</p>
+<p>1) 业务与组织构建块：</p>
+<p>a) 业务：<br />
+包括数据空间实例的商业模式、数据产品的识别以及所有利益相关者的角色。</p>
+<p>b) 治理：<br />
+涵盖数据空间倡议的组织层面，包括治理流程和利益相关者管理的处理。</p>
+<p>c) 法律：<br />
+考虑参与者之间的合同方面以及对立法的合规性。</p>
+<p>2) 技术构建块：</p>
+<p>a) 数据互操作性（也称为数据交换）：<br />
+基于根据特定领域数据模型和语义、API的使用等进行的 信息交换。</p>
+<p>b) 数据主权与信任：<br />
+通过定义和执行访问（以及可能的操作）数据的规则，随后进行合规性验证来获得。包括用户身份识别。</p>
+<p>c) 数据价值创造使能器：<br />
+这些是实际发布数据产品并提供查找手段的实体。创建数据空间实例的最终目的，就是为这类实体提供一个背景，以便向用户提供有价值的、可操作的信息。</p>
+<p>构建块的概念并不等同于软件实现的一一对应：对于实际实现，蓝图引入了“服务”这一术语。</p>
+<p>因此，构建块可以更多地被视为一种对需求和功能的高层规范。</p>
+<p>在构建块的层面上，蓝图 [i.5] 引入了相互交互的“控制平面”和“数据平面”之间的重要区分。</p>
+<h2>5.3.5 构建块：控制平面</h2>
+<p>控制平面负责识别用户并确定数据平面将如何管理实际的数据交换，从而执行访问和使用策略。</p>
+<p>控制平面中的典型交互包括：</p>
+<ul>
+<li>
+<p>身份与证明：<br />
+为此，蓝图建议使用 W3C Verifiable Credentials 标准 [i.31]。</p>
+</li>
+<li>
+<p>目录条目：<br />
+为此，蓝图建议使用 W3C DCAT 标准 [i.9]。</p>
+</li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-21"><div class="side left"><span class="page-badge">P21</span><img class="orig" src="pages/page_0021.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译21</span><div class="translation-content"><h1>21</h1>
+<p><strong>ETSI TR 104 409 V1.1.1 (2025-06)</strong></p>
+<ul>
+<li>
+<p><strong>策略与合约协商：</strong><br />
+  这里的“合约”是在技术意义上而言的，而非法律意义上的；<br />
+  为此，蓝图建议采用 ODRL 标准 [i.32]。</p>
+</li>
+<li>
+<p><strong>传输过程管理：</strong><br />
+  当数据交换最终发生时，控制平面会参与其中，以确保所协商的策略得到执行。</p>
+</li>
+</ul>
+<p>蓝图中还提到了其他协议。其中一些被认为尚不成熟，但特别关注由国际数据空间协会（IDSA）[i.36] 发布的 Dataspace Protocol (DSP) [i.35]，这主要是因为 IDSA 已表示有意将 DSP 提交至 ISO/IEC 进行标准化。</p>
+<p>DSP 也采用了规范通用元素的方法，而用于实际数据交换的 API 仍特定于各个数据空间。</p>
+<p>蓝图 2.0 [i.61] 中还重点介绍了其他协议，即：</p>
+<ul>
+<li>
+<p><strong>Open ID for Verifiable Credentials (OID4VC) [i.62]：</strong><br />
+  目前正由 Open ID Foundation [i.63] 进行标准化，这实际上是一套由三个协议组成的集合，用于管理凭证及其生命周期；<br />
+  它是 EUDI 钱包架构与参考框架 [i.64] 的一部分。</p>
+</li>
+<li>
+<p><strong>Decentralized Claims Protocol (DCP) [i.65]：</strong><br />
+  目前正处于开发阶段，用于传达组织身份并促进信任，同时保护隐私并将网络中断的风险降至最低；<br />
+  它被定义为 Dataspace Protocol (DSP) [i.66] 的可互操作覆盖层，同样在 IDSA [i.36] 的治理下进行开发，并可在 Eclipse 获取。</p>
+</li>
+</ul>
+<p>其他组织在 Eclipse 上提供的其他协议，也可考虑在未来纳入 DSSC 蓝图，因为它们目前仅处于规范制定的初始阶段。</p>
+<p>蓝图指出，控制平面的功能可以实现高度标准化，并可能以建议的标准作为基础。</p>
+<p><strong>注：</strong> 多个组织正在致力于凭证共享、合规性评估和信任建立，这可能表明对这些主题有浓厚的兴趣，同时也表明对“合适”标准的探寻仍在进行中。</p>
+<h2>5.3.6 构建块：数据平面</h2>
+<p>虽然控制平面在不同的数据空间之间可能非常相似，但蓝图认为，数据平面则可以并且将会存在巨大差异。</p>
+<p>针对每种情况，都要求选择适当的语义和 API。</p>
+<p>蓝图列举了在某些领域采用的典型方法，例如：</p>
+<ul>
+<li>
+<p>对于电子采购和电子开票，特别是在公共部门，提及了 CEF eDelivery 规范 [i.33]。</p>
+</li>
+<li>
+<p>对于制造业中的资产数据交换，提及了 Asset Administration Shell API [i.34]。</p>
+</li>
+</ul>
+<p>无论如何，蓝图回顾道，无论针对任何特定情况做出何种选择，欧盟数据法案 [i.4] 都要求“数据空间应明确规定适用哪些规范”。</p>
+<h2>5.3.7 可重用性</h2>
+<p>蓝图强调了通过重用现有规范来避免“重复造轮子”的重要性。</p>
+<p>这种方法可以节省宝贵的人力时间，避免陷阱，并且通常能够建立在他人经验的基础之上。</p>
+<p>对于技术构建块，它建议参考特定的开放标准，这些标准被视为“所有数据空间倡议的基础”。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-22"><div class="side left"><span class="page-badge">P22</span><img class="orig" src="pages/page_0022.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译22</span><div class="translation-content"><h1>5.3.8 互操作性 / 数据交换</h1>
+<p>蓝图特别关注互操作性，特别提及了《欧盟数据法案》[i.4]第33条。<br />
+它重申了互操作性的重要性，这不仅针对单一数据空间实例内部，还在于实现与其他数据空间的协同（数据空间内互操作性与跨数据空间互操作性的对比）。</p>
+<p>为实现互操作性，蓝图推动采用特定的构建模块：</p>
+<p>1) <strong>数据模型：</strong><br />
+支持定义并利用语义的能力（以不仅获得原始数据的传输，而是获取有用信息）。重点在于采用“语义标准”来实现这一目标。</p>
+<p>2) <strong>数据交换：</strong><br />
+这些是允许实际传输数据/信息的能力。<br />
+蓝图概述了选择API的指南，提到了需要考虑的若干特性，但不认可任何特定的解决方案。</p>
+<p>3) <strong>来源与可追溯性：</strong><br />
+蓝图指出，对于某些领域，例如受到严格监管或高价值的领域，需要格外小心地详细跟踪每笔数据交易和/或涉及的参与者。</p>
+<p>蓝图提供了一些“延伸阅读”的参考，即：</p>
+<ul>
+<li>用于 RESTful 和 HTTP API 的 OpenAPI Specification (OAS) [i.28]。</li>
+<li>ETSI NGSI-LD [i.7], [i.8]，也被提及作为一种可能的查询解决方案。它被称为由 ETSI ISG CIM [i.69] 发布，并得到数据空间商业联盟 [i.70] 的认可，该联盟本身由 Gaia-X [i.71]、Big Data Value Association (BDVA) [i.72]、FIWARE Foundation [i.73] 和 International Data Spaces Association (IDSA) [i.36] 组成。</li>
+<li>由 Semantic Interoperability Community Europe (SEMIC) [i.30] 提供的 Linked Data Event Streams (LDES) [i.29]。</li>
+<li>AsyncAPI [i.67]，一种基于 MQTT [i.68] 构建的发布/订阅方法。</li>
+</ul>
+<p>但是，作为一般规则，它将选择留给了具体案例：“数据空间治理机构应确定哪些通用协议和哪些特定领域的API适用于数据空间的参与者”。</p>
+<p>蓝图的2.0版本 [i.61] 增加了一份简短的“参考实现”列表，以帮助通过具体示例理解预期的服务实现是什么。该列表包括：</p>
+<ul>
+<li>ETSI NGSI-LD [i.7], [i.8]。</li>
+<li>Open Trip Model (OTM) [i.74]，一种用于实时物流行程数据的数据模型和API。</li>
+<li>用于组织间订单相关数据的 SCSCN [i.75] Smart Connected Supplier Network API [i.78]。</li>
+<li>用于人员配备行业规划与调度的 SETU [i.76] 规范 [i.77]。</li>
+</ul>
+<h1>5.3.9 DSSC 工具箱</h1>
+<p>作为帮助选择用于实现服务的软件的一种方式，DSSC 提供了工具箱 [i.37]，其定义为：</p>
+<ul>
+<li>“DSSC 工具箱是一个数据空间解决方案（工具）目录，这些解决方案与 DSSC 蓝图保持一致，并已通过工具箱验证方案”。</li>
+</ul>
+<h1>5.3.10 备注</h1>
+<p>蓝图提供了有价值的命题和见解。</p>
+<p>其中，最显著的或许是：</p>
+<p>1) 在描述创建和维护数据空间的非技术部分时投入的极大关注，重申了治理、遵守立法、建立信任（并长期保持）、互操作性的必要性，</p></div></div></div><div class="page-pair" id="page-23"><div class="side left"><span class="page-badge">P23</span><img class="orig" src="pages/page_0023.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译23</span><div class="translation-content"><h1>23</h1>
+<p><strong>ETSI TR 104 409 V1.1.1 (2025-06)</strong></p>
+<p>行动能力等方面。<br />
+此类方面经常被忽视，导致实施成果对利益相关者提供的价值甚微。</p>
+<p>2) 它以平实语言编写，可供广大受众访问。<br />
+这一点非常重要，因为目标受众庞大、极其多样，且包含许多非专业人士。</p>
+<p>正如 DSSC 和资助它的欧盟项目所明确指出的，该蓝图是一项正在进行的工作，因此可以合理预期在不久的将来会对其进行更改和完善。</p>
+<h2>5.4 DCAT 词汇表</h2>
+<p>DCAT 是一种 RDF 词汇表，旨在增强网络上发布的数据目录之间的互操作性。本文档概述了其模式并包含使用示例。通过使用标准化的模型和词汇表，DCAT 允许发布者在目录中描述数据集和数据服务，从而促进跨多个目录的元数据聚合与消费。这提高了数据集和数据服务的可发现性，同时支持去中心化的目录发布方式。它还支持使用通用查询结构跨多个目录进行联合搜索。此外，聚合的 DCAT 元数据可在数字保存工作中作为清单文件使用。有效的元数据提供对于在组织、研究人员、政府和公众之间共享数据资源至关重要。</p>
+<p>DCAT 定义了 RDF 类和属性以描述数据集和数据服务，使其能够被纳入目录中。通过使用标准化的模型和词汇表，DCAT 简化了跨多个目录的元数据聚合与消费。这增强了数据集和数据服务的可发现性，并支持跨不同平台目录的联合搜索。目录中的数据可以有多种格式，包括电子表格、XML、RDF 和其他专用格式。虽然 DCAT 不对数据集序列化格式施加限制，但它区分了抽象数据集及其各种表现形式或分发版本。</p>
+<p>DCAT 是一种用于表示数据目录的 RDF 词汇表。DCAT 基于以下列出的七个主要类。读者可参阅 [i.9] 以查看关于这些类的用法及其之间关系的详细描述。</p>
+<ul>
+<li>
+<p><strong>dcat:Catalog</strong> 表示一个目录，它本身是一个数据集，其中每个单独的项目都是描述某个资源的元数据记录；<strong>dcat:Catalog</strong> 的范围是关于数据集、数据服务或其他资源类型的元数据集合。</p>
+</li>
+<li>
+<p><strong>dcat:Resource</strong> 表示一个数据集、一个数据服务或可由目录中的元数据记录描述的任何其他资源。此类不打算直接使用，而是 <strong>dcat:Dataset</strong>、<strong>dcat:DataService</strong> 和 <strong>dcat:Catalog</strong> 的父类。目录中的资源应是这些类之一的实例，或其子类的实例，或在 DCAT 配置文件或其他 DCAT 应用中定义的 <strong>dcat:Resource</strong> 子类的实例。<strong>dcat:Resource</strong> 实际上是用于定义任何类型资源目录的扩展点。<strong>dcat:Dataset</strong> 和 <strong>dcat:DataService</strong> 可用于未在任何目录中记录的数据集和服务。</p>
+</li>
+<li>
+<p><strong>dcat:Dataset</strong> 表示由单个代理者或可识别社区发布或管理的数据集合。DCAT 中数据集的概念是宽泛且包容的，旨在容纳来自所有社区的资源类型。数据有多种形式，包括数字、文本、像素、图像、声音和其他多媒体，以及可能的其他类型，任何这些都可以被收集到数据集中。</p>
+</li>
+<li>
+<p><strong>dcat:Distribution</strong> 表示数据集的可访问形式，例如可下载文件。</p>
+</li>
+<li>
+<p><strong>dcat:DataService</strong> 表示可通过接口（API）访问的操作集合，这些操作提供对一个或多个数据集或数据处理功能的访问。</p>
+</li>
+<li>
+<p><strong>dcat:DatasetSeries</strong> 是一个数据集，表示单独发布但共享某些使其成组的特征的数据集合。</p>
+</li>
+<li>
+<p><strong>dcat:CatalogRecord</strong> 表示目录中的元数据记录，主要涉及注册信息，例如谁添加了记录以及何时添加。</p>
+</li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-24"><div class="side left"><span class="page-badge">P24</span><img class="orig" src="pages/page_0024.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译24</span><div class="translation-content"><h1>24</h1>
+<p><strong>ETSI TR 104 409 V1.1.1 (2025-06)</strong></p>
+<p>DCAT的一种实际扩展旨在满足欧洲联盟的标准化需求，即DCAT应用配置文件（DCAT-AP）。DCAT-AP是基于DCAT的规范，用于描述欧洲的公共部门数据集。其基本用例是支持跨数据门户的数据集搜索，并使公共部门数据在跨境和跨部门间更易于检索。该应用配置文件是针对元数据记录的规范，旨在满足欧洲数据门户的特定应用需求，同时通过复用既定的受控词汇表（例如EuroVoc [i.44]）以及映射到现有元数据词汇表（例如Dublin Core [i.45]），提供与其他应用的语义互操作性。</p>
+<p>确保整个欧洲的数据门户发布的描述元数据保持一致性至关重要，其中重点关注两个关键场景。首先，数据复用者往往难以清晰了解可用的数据集以及负责这些数据集的公共行政机构。当数据集托管在另一个成员国时，这一挑战尤为突出，因为语言障碍和不熟悉的政府结构可能会造成阻碍。为了缓解这一问题，数据发布者和门户在其网站上维护由公共行政机构提供的数据集目录。这些目录中元数据的质量直接影响到数据集被发现的难易程度。其次，数据提供者旨在通过使数据集可搜索和可访问来促进其复用。在某些情况下，在线发布关于数据集的元数据甚至比提供对数据本身的直接访问更为关键。当发布数据集的成本很高且实际需求不确定时，这一点尤为重要。通过将数据集列在一个或多个数据门户上，提供者可以以最低的成本表明这些数据集的可用性。</p>
+<p>DCAT词汇表支持满足第5.2节中报告的SReq [i.3]的要求#2：“关于数据目录实现框架的技术规范”。通过DCAT词汇表，可以创建一个DCAT-AP，用于描述作为有形资产交付的每个标准化资源，例如本体。</p>
+<hr />
+<h2>6 现有适用的ETSI规范</h2>
+<h3>6.1 oneM2M规范</h3>
+<h4>6.1.1 什么是oneM2M</h4>
+<p>从历史上看，oneM2M最初作为ETSI的一项欧洲标准，随后发展成为一个全球合作伙伴项目。推广其采用有助于巩固欧洲的思想领导地位。</p>
+<p>oneM2M是一项全球“法定”标准，不受任何单一私有公司控制。</p>
+<p>oneM2M于2012年作为全球合作伙伴倡议启动，由世界八个卓越的标准化发展组织共同发起：ARIB（日本）、ATIS（北美）、CCSA（中国）、ETSI（欧洲）、TIA（北美）、TSDSI（印度）、TTA（韩国）和TTC（日本），旨在制定规范以确保机器对机器（M2M）通信系统和物联网的最有效部署。</p>
+<p>多年来，合作伙伴们通力合作，为通用的M2M服务层制定了技术规范。该服务层设计为易于集成到各种硬件和软件系统中，为将现场无数设备连接到全球各地的M2M应用服务器提供了可靠的基础。</p>
+<p>通过汇聚来自众多不同业务领域的200多名参与者，oneM2M确保了M2M的全球功能性，并防止了标准化工作的重复。</p>
+<p>目前的合作伙伴包括：</p>
+<ul>
+<li><strong>CCSA</strong>（中国）</li>
+<li><strong>ETSI</strong>（欧洲）</li>
+<li><strong>TIA</strong>（北美）</li>
+<li><strong>TSDSI</strong>（印度）</li>
+<li><strong>TTA</strong>（韩国）</li>
+</ul>
+<p>每个合作伙伴都将oneM2M规范转化为各自的标准，从而使其成为各自地理区域内的有效标准。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-25"><div class="side left"><span class="page-badge">P25</span><img class="orig" src="pages/page_0025.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译25</span><div class="translation-content"><h1>25</h1>
+<p><strong>ETSI TR 104 409 V1.1.1 (2025-06)</strong></p>
+<p>在欧洲，oneM2M规范被转化为ETSI TS，并向公众免费提供。</p>
+<p>此外，ITU-T批准了oneM2M规范作为Y.4500系列下的ITU标准，使整套oneM2M规范可供ITU-T成员国在国内使用。</p>
+<p>从技术角度来看，oneM2M规范定义了一个平台，该平台可以相当简单，例如单一实例，也可以通过多个相互连接并协同工作以形成统一系统的实例来构建。这是一种在实现可扩展性的同时实现关注点分离的方法。</p>
+<h2>6.1.2 oneM2M作为通用信息的互通平台</h2>
+<p>oneM2M提供了若干特性，使其适合作为数据空间语境下的技术构建块。</p>
+<p>事实上，虽然通常将oneM2M视为面向物联网数据处理的框架，但其设计允许跨不同来源（平台、数据空间、设备）交换信息。</p>
+<p>该框架是一个全面的互操作性解决方案，旨在实现跨各种协议和数据模型的无缝通信。数据可以表示任何类型的信息，这些数据带有语义标签，通常以JSON格式交换。</p>
+<p>oneM2M是一个稳健的标准，提供广泛的功能，包括数据集发现、许可管理、灵活的安全级别和高级细粒度访问控制。这些访问控制技术结合了角色、令牌、身份验证、基于时间的限制、基于位置的条件等。oneM2M最初为物联网数据开发，后来经过调整以处理几乎任何类型的数据。</p>
+<p><strong>优势：</strong><br />
+- 通过移除不必要的重复解决方案来简化环境，从而实现规模经济。<br />
+- 通过互通保留必要/适时的解决方案专业化。<br />
+- 支持开发者社区并加速物联网开发。<br />
+- 将竞争从集成/平台转移到服务，帮助解锁市场。<br />
+- 实现跨技术和跨领域的数据共享，创造新的服务和商业机会。<br />
+- 降低平台开发和集成成本，同时扩大市场。</p>
+<p><strong>关键特性：</strong><br />
+- 数据管理、历史化与信息共享。<br />
+- 动态隐私与访问控制。<br />
+- 多重安全级别。<br />
+- 历史数据、数据搜索/聚合、上下文信息及动态/实时数据的存储与暴露。<br />
+- 网络技术独立性。<br />
+- 易于数据库和云集成。<br />
+- 适应各种领域需求的灵活部署。<br />
+- 可扩展架构。<br />
+- 原生支持跨提供商互通。</p>
+<p><strong>互通框架：</strong><br />
+- 旨在与传统现场/核心服务器技术、其他技术和专有解决方案互通。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-26"><div class="side left"><span class="page-badge">P26</span><img class="orig" src="pages/page_0026.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译26</span><div class="translation-content"><h1>26</h1>
+<p>ETSI TR 104 409 V1.1.1 (2025-06)</p>
+<ul>
+<li>支持信息共享的语义化。</li>
+<li>适应互联网，便于人机交互。</li>
+</ul>
+<p><strong>语义支持：</strong><br />
+- 与 SAREF 及其扩展良好兼容。<br />
+- 提供通用语义互操作性。<br />
+- 包含基础本体和数据标注能力。</p>
+<p><strong>与设备良好兼容：</strong><br />
+- 规定应用程序与底层通信网络硬件/软件之间的分布式软件/中间件层。<br />
+- 集成到设备、网关和服务器中。<br />
+- 桥接各种通信技术（固定网络、NB-IoT、3GPP 4G、5G、LoRa等）。<br />
+- 管理数据（通信、存储、共享）和设备/节点。<br />
+- 允许对数据进行语义标注。<br />
+- 基于IP和URL/URI，使用基于互联网域名的标识符。<br />
+- 具备原生设备管理功能。</p>
+<p>尽管 oneM2M 通常与物联网数据联系在一起，但其根本设计旨在支持通用信息交换。其架构能够实现跨广泛信息源（包括平台、Data Spaces 和设备）的无缝信息共享。</p>
+<h2>6.1.3 oneM2M 与欧盟数据法案第33条的映射</h2>
+<p>以下段落阐述了 oneM2M 的特性如何匹配第4.2节总结的、源自欧盟数据法案 [i.4] 第33条的标准化要求。</p>
+<p>以下要求适用于向其他参与者提供数据或数据服务的 Data Space 参与者。</p>
+<p>oneM2M 本身并非 Data Space 的参与者，而是一个框架规范，使数据参与者能够向其他参与者提供其数据或数据服务：</p>
+<ul>
+<li>第1段。<br />
+  oneM2M 仅部分满足该要求，因为它未提供单一的主目录供参与者对其提供的数据和/或服务进行分类（注：目前有一项关于将 NGSI-LD API 集成到 oneM2M 的工作项正在进行中，因此未来有可能完全满足该要求）。</li>
+</ul>
+<p>然而：<br />
+- oneM2M 对语义提供良好支持，支持标准和自定义本体的存储、管理和发现，并提供基于语义描述和内容发现资源的能力。<br />
+- oneM2M 中的所有内容均通过资源表示，且其内容以机器可读格式（如 JSON）提供给用户（根据其各自的访问权限）。这不仅适用于数据资源，也适用于例如访问规则或其他控制手段等资源。</p>
+<p>关于数据收集方法、数据质量和不确定性的信息在 oneM2M 本身的情况下不适用，因为此类验证工作由 Data Space 的参与者承担。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-27"><div class="side left"><span class="page-badge">P27</span><img class="orig" src="pages/page_0027.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译27</span><div class="translation-content"><h1>27</h1>
+<p><strong>ETSI TR 104 409 V1.1.1 (2025-06)</strong></p>
+<p>另一方面，oneM2M 没有规定标准化的机制供参与者发布其提供的数据/服务属性：</p>
+<ul>
+<li>
+<p>第1段 (b)。<br />
+  oneM2M TS 规定了所有类型资源的格式，以及访问和操作它们的规则与机制。数据资源的实际布局定义留给通过 oneM2M 平台提供这些数据的参与者。</p>
+</li>
+<li>
+<p>第1段 (c)。<br />
+  oneM2M 规范提供了完整的文档，描述了 API、协议以及以受控方式实现参与者之间自动访问和传输数据所需的所有信息。<br />
+  此类文档是 oneM2M 规范实现的参考依据。<br />
+  目前已有多个此类实现，其中部分为开源实现（参见下文第3段和第8段的注释）。<br />
+  oneM2M 提供了一套全面的教程和教学材料 [i.46]、[i.47]、[i.48]、[i.49]，旨在降低有志于在符合 oneM2M 规范的平台上提供其数据/服务的潜在数据空间参与者的准入门槛。<br />
+  此外，oneM2M 提供了一系列关于标准化测试的规范，以确保此类平台的一致性。</p>
+</li>
+<li>
+<p>第1段 (d)。<br />
+  oneM2M 确实规定了互操作性机制，可以通过这些机制交换数据，包括与其他 oneM2M 实例和/或非 oneM2M 系统之间，同时确保数据安全和访问权限。<br />
+  它不直接支持特定操作的执行，例如转换规则或智能合约。<br />
+  但是，它确实规定了标准机制，通过这些机制，实现此类规则的实体（称为应用实体）可以以安全且受控的方式与 oneM2M 资源进行交互。</p>
+</li>
+<li>
+<p>第3段和第8段。<br />
+  目前存在多个 oneM2M 规范的开源实现，例如 ACME CSE [i.50]、OCEAN/Moebius [i.51]、OM2M [i.52]。<br />
+  这些实现（以及其他实现）列在 oneM2M 网站 [i.53] 上。它们是关于提供数据服务以访问通过 oneM2M 规范存储的实际数据的最佳实践示例。</p>
+</li>
+</ul>
+<h2>6.1.2 oneM2M 与可信数据交易标准要求草案的映射</h2>
+<p>以下段落描述了 oneM2M 特性如何匹配第 5.2 条中描述的标准化要求。</p>
+<p>1) <strong>可信数据交易协调标准</strong><br />
+<strong>第1部分：术语、概念和机制</strong></p>
+<p>oneM2M 规范由一组 TS 组成。其质量使独立开发者能够开发出符合规范的实现。</p>
+<p>ETSI TS 103 267 [i.79] 提供了基本的 oneM2M TS（和 TR）列表。</p>
+<p>与第1点尤其相关的是：</p>
+<ul>
+<li>ETSI TS 118 111 [i.80]：“oneM2M；通用术语（ETSI TS 118 111）”</li>
+<li>ETSI TS 118 101 [i.81]：“oneM2M；功能架构（ETSI TS 118 101）”</li>
+<li>ETSI TS 118 104 [i.82]：“oneM2M；服务层核心协议规范（ETSI TS 118 104）”</li>
+</ul>
+<p>作为规范的一部分，所使用的术语、概念和机制都有明确规定。这些可以用于定义 oneM2M 可以覆盖的 SReq 子集。</p>
+<p>2) <strong>可信数据交易协调标准</strong><br />
+<strong>第2部分：可信度要求</strong></p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-28"><div class="side left"><span class="page-badge">P28</span><img class="orig" src="pages/page_0028.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译28</span><div class="translation-content"><h1>28</h1>
+<p><strong>ETSI TR 104 409 V1.1.1 (2025-06)</strong></p>
+<p>oneM2M规范包含一套功能性和机制，用于创建所谓的“信任使能架构”。这种架构确保构成oneM2M实例的各个软件组件以及可以互连的各个oneM2M实例之间能够相互信任。</p>
+<p>在此背景下，“信任”是一个应用于数字实体的概念，而不适用于与系统交互的人类。</p>
+<h3>3) 关于可信数据交易的协调标准</h3>
+<h4>第3部分：互操作性要求</h4>
+<p>oneM2M规范定义了一个框架，能够以符合SReq的方式创建数据空间：</p>
+<p>a) oneM2M支持数据交易的执行。</p>
+<p>b) oneM2M在设计上是一个互操作性框架，支持共享数据、信息和服务，从而使oneM2M成为创建数据空间的可行技术基础。</p>
+<p>c) 安全解决方案在ETSI TS 118 103 [i.83]和ETSI TS 118 116 [i.84]中规定。</p>
+<p>d) oneM2M在设计上支持数据共享。支持API查询，包括简单查询和基于语义的查询，同时也支持分布式环境下的查询。</p>
+<p>e) oneM2M在设计上支持分布式架构。得益于其作为物联网平台的固有特性，对设备的访问是原生的。</p>
+<p>f) 在oneM2M中，自定义自动化过程的执行是通过利用应用实体（AE）的概念来实现的。</p>
+<p>g) oneM2M直接规定了几项要求，同时为其中一些要求的实施提供支持：</p>
+<ul>
+<li>
+<p>oneM2M查询（包括基于本体的查询）可以查找数据、元数据和许可证。<br />
+其他方面，例如数据收集方法、数据质量和不确定性，不在oneM2M规范的范围内。然而，可以通过合理构建资源结构来记录此类信息，从而为数据生产者（数据空间的参与者）提供将其传递给数据用户/消费者的手段。</p>
+</li>
+<li>
+<p>许可证管理在oneM2M中明确规定。其他方面，例如数据质量条件、服务级别协议以及关于货币或非货币补偿的协议，可以通过合理构建资源结构来表示。</p>
+</li>
+<li>
+<p>对共享数据的技术访问，以实现各方之间数据的自动访问和传输，在oneM2M技术规范中已有明确规定。</p>
+</li>
+<li>
+<p>基于同意和许可协议的共享数据使用权限在oneM2M技术规范中已有规定。oneM2M中可用的访问控制策略非常复杂，能够应对要求最高的场景。</p>
+</li>
+<li>
+<p>oneM2M提供同意管理支持；这是在明确考虑了GDPR以及韩国现行的类似法规的情况下进行研究的。</p>
+</li>
+<li>
+<p>oneM2M技术规范规定了数据资源的结构和使用。用户数据的记录目前不在oneM2M规范的范围内。</p>
+</li>
+<li>
+<p>oneM2M规范目前以有限的方式支持数据交易的可观测性和可审计性：对任何资源的值（在oneM2M术语中称为“内容实例”）的更改都会被保留，并且用户可以访问（受访问控制策略限制）。这代表了一种数据版本控制。</p>
+</li>
+</ul>
+<p>因此，在构建新数据空间时，使用经过认证的符合oneM2M规范的实施方案可以满足这一要求。</p>
+<h3>4) 关于数据目录实施框架的技术规范</h3>
+<p>oneM2M规范支持采用本体以及一套丰富的功能，用于直接处理本体、标记数据资源，以及使用语义查询查找资源并对其进行操作。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-29"><div class="side left"><span class="page-badge">P29</span><img class="orig" src="pages/page_0029.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译29</span><div class="translation-content"><h1>29</h1>
+<p><strong>ETSI TR 104 409 V1.1.1 (2025-06)</strong></p>
+<p>数据空间的创建者利用此类能力来采用符合本要求的元数据目录。<br />
+值得注意的是，oneM2M 明确支持 SAREF，本文件第 6.2 节对此进行了详细讨论。</p>
+<h2>5) 关于语义资产实现框架的技术规范</h2>
+<p>oneM2M 规范满足以下要求：</p>
+<p>a) oneM2M 框架提供支持，以便按照 a) 点的规定采用通用的、开放的词汇表、本体等。</p>
+<p>b) oneM2M 框架提供了相应的机制，使数据空间的创建者能够采用他们选择的本体。多个本体可以共存于单个 oneM2M 实例中。在 b) 点提到的本体当中，SAREF 经常被使用。</p>
+<p>c) c) 点规定的标准的定义属于数据空间设计者的职责范围。<br />
+oneM2M 不限制设计者建立此类定义的过程。</p>
+<p>d) d) 点提及的方法已在 oneM2M 中得到明确规定。</p>
+<h2>6) 关于内部数据治理质量框架的欧洲标准</h2>
+<p>oneM2M 规范部分满足了这些要求。</p>
+<p>需要注意的是，该要求所呼吁的责任至少有一部分属于数据空间创建者的职责范围，而 oneM2M 是一个支持其选择的框架，以下是对各点的详细分析：</p>
+<p>a) oneM2M 规范清晰地描述了由利益相关方从技术上定义和控制数据所有权与访问权限的丰富方式，同时考虑了数据许可的各个方面以及实现合规性以满足监管要求的机制（有一些工作项涉及这些方面）。</p>
+<p>b) oneM2M 规范本质上属于技术规范，对于法律层面，目前除了上述 a) 点的范围之外，并未涉及。</p>
+<p>c) oneM2M 规范本质上属于技术规范，描述了 API、信息管理机制等。虽然有规范的实施和使用指南及最佳实践，但目前它们也主要面向技术用户，在这两点所要求的层面上提供的内容有限。</p>
+<p>d) oneM2M 规范本质上属于技术规范，描述了 API、信息管理机制等。虽然有规范的实施和使用指南及最佳实践，但目前它们也主要面向技术用户，在这两点所要求的层面上提供的内容有限。</p>
+<p>e) 目前提供了技术指南、维基、视频教程和学习笔记本，旨在为有意在符合 oneM2M 的平台上提供其数据/服务的潜在数据空间参与者降低门槛。<br />
+此外，一些开源平台（尤其是 ACME CSE）提供了简单直接的方式来快速、轻松地部署 oneM2M 实例及实用工具，这些也可用于动手学习目的。</p>
+<h2>7) 关于泛欧数据空间成熟度模型的技术规范</h2>
+<p>目前，oneM2M 规范部分满足了这些要求。</p>
+<p>a) 在很大程度上未被 oneM2M 规范满足。</p>
+<p>b) 部分满足，至少在技术层面上如此。<br />
+事实上，这些规范详细涵盖了如何执行一致性测试，以及依据哪些模式和测试方法来执行，这些都已得到正式定义（这是一个专门工作组的范围）。<br />
+在这些规范的基础上，已经建立了一些认证机构。</p>
+<p>c) 在很大程度上未被 oneM2M 规范满足。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-30"><div class="side left"><span class="page-badge">P30</span><img class="orig" src="pages/page_0030.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译30</span><div class="translation-content"><h1>6.1.5 oneM2M 与 DSSC 蓝图的映射</h1>
+<p>以下各段报告了 oneM2M 的特性如何匹配第 5.3 条中所述的 DSSC 蓝图要求。</p>
+<h2>数据空间</h2>
+<p>oneM2M 规范定义了一个信息管理和互操作性框架，该框架考虑了第 5.3.3 条中提到的概念，能够实现数据空间的创建。</p>
+<h2>构建块</h2>
+<p>第 5.3.4 条介绍了构建块的概念，并将其划分为两类：“业务与组织”和“技术”。</p>
+<p>oneM2M 规范涵盖了属于“技术”类别范围的领域（毕竟它们属于技术规范）。</p>
+<p>它们并未涉及属于“业务与组织”类别范围的领域。</p>
+<p>当然，基于 oneM2M 运营的商业实体不能缺少“业务与组织”方面的内容，但每个实体都使用超出 oneM2M 规范范围的技术来实现这些方面。</p>
+<p>同样值得注意的是，构建块的概念并不与软件实现一一对应：对于实际实现，蓝图引入了“服务”这一术语。</p>
+<p>据此，oneM2M 规范（TS）应被视为互操作性平台实际实现的规范，因此属于“服务”的范畴。</p>
+<h2>控制面与数据面</h2>
+<p>oneM2M 规范并未如第 5.3.5 条和第 5.3.6 条所述，对控制面和数据面作出明确区分。</p>
+<p>关于控制面的规定，oneM2M 规范涉及了其中一部分，例如与目录条目和传输过程管理相关的规定。然而，它们的指定和管理方式都围绕着同样用于数据面的资源概念。</p>
+<p>其他规定，例如与身份和证明相关的规定，则超出了 oneM2M 规范的范围。</p>
+<p>关于数据面，蓝图预计在不同的数据空间中会存在极大的多样性：需根据具体场景选择适当的语义和 API。</p>
+<p>相反，oneM2M 采取的立场是，通过设计具有适当灵活性的规范，可以在单一框架内为极其广泛的用例集提供支持。即使要求遵守特定的外部本体和数据传输协议（如第 5.3.6 条中的示例），也是可以实现的：</p>
+<p>a) 导入所述外部本体，并将其用于资源的标记、搜索和操作；</p>
+<p>b) 为了适配用于数据传输的“外部”协议，规范支持创建合适的连接器（在 oneM2M 术语中称为“应用实体”），并以安全受控的方式管理它们与 oneM2M 框架其余部分的交互。通过这种方法，oneM2M 旨在将支持这些特定场景所需的工作量降至最低。</p>
+<h2>可重用性与互操作性 / 数据交换</h2>
+<p>如上所述，oneM2M 规范的设计初衷是支持尽可能高的可重用性，从而避免第 5.3.7 条中所述的“重复造轮子”现象。</p></div></div></div><div class="page-pair" id="page-31"><div class="side left"><span class="page-badge">P31</span><img class="orig" src="pages/page_0031.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译31</span><div class="translation-content"><h1>31</h1>
+<p><strong>ETSI TR 104 409 V1.1.1 (2025-06)</strong></p>
+<p>关于第5.3.8条，以下是针对所述规定的详细说明：</p>
+<p>1) <strong>数据模型：</strong><br />
+oneM2M规范定义了对语义数据模型的支持，正如本文件中多次所述。它同时支持标准本体（如SAREF）和非标准本体。多个本体可以在单个oneM2M框架实例中共存。该规范还涵盖了使用本体与外部系统（即非oneM2M系统）进行互操作的内容。</p>
+<p>2) <strong>数据交换：</strong><br />
+蓝图概述了API选择的指南，并提出了需要考虑的若干质量要求，但未推荐任何特定解决方案。<br />
+oneM2M规范定义了一套综合协议，适用于广泛的使用场景。对于要求使用不同协议的场景，oneM2M规定了创建适当的应用实体，以确保以安全和受控的方式与oneM2M框架的其余部分进行交互。应用实体可在oneM2M框架的不同实例中重复使用。这种方法极大地减少了“重复造轮子”的需求，同时使所有专业化部分保持清晰可辨识，并局部化于框架边界。<br />
+oneM2M应用实体的公共注册表可在[i.54]获取。希望提交自己的应用实体的开发者可在[i.55]进行提交。</p>
+<p>3) <strong>来源与可追溯性：</strong><br />
+oneM2M规范仅部分满足此规定。<br />
+一项有助于满足此规定的功能是“容器实例”概念，即将数据资源的更改保留在数据库中。通过这种方式，可以跟踪任何资源的值随时间的变化。<br />
+然而，此功能是通用的，可能无法满足某些高度监管领域的特定要求。</p>
+<h2>6.2 ETSI SAREF 规范</h2>
+<p>智能应用参考（SAREF）是一种方法论，旨在支持创建包含通过物联网设备产生的系列数据的数据存储库。SAREF方法论通过一套本体[i.1]进行实例化，形成了一个共识的共享模型，旨在实现不同提供商解决方案之间以及物联网各活动领域之间的语义互操作，从而促进数据空间的发展。SAREF生态系统由一套具有独立版本控制的本体组成，包含一个核心本体、一套提供如何使用和扩展SAREF指南的参考本体模式，以及针对垂直领域的不同扩展。</p>
+<p>以下段落报告了通过SAREF方法论产生的数据集如何满足源自欧盟数据法案[i.4]第33条并总结于第4条的标准化要求：</p>
+<ul>
+<li>
+<p><strong>第1段。</strong><br />
+使用SAREF套件构建的每个数据集都包含有关其内容、使用限制和许可证的信息，且采用机器可读格式，以便接收方查找、访问和使用数据。关于数据采集方法论、数据质量和不确定性的信息，SAREF方法论仅部分支持，因为它未提供如何描述这些方面的规范。这些方面是满足标准化要求的不足之处。</p>
+</li>
+<li>
+<p><strong>第1段。</strong><br />
+为满足此要求，需将DCAT-AP集成至SAREF中。这样，数据结构、数据格式、词汇表、分类方案、分类法和代码列表将以公开可用且一致的方式描述，从而允许基于SAREF的数据集发布于通用欧洲数据空间目录中。</p>
+</li>
+<li>
+<p><strong>第1段。</strong><br />
+此可访问性要求由当前SAREF方法论满足，这进而使得产生的数据集也符合要求。SAREF使用RDF Turtle语言发布，这是W3C推荐的机器可读格式。这样，可以清晰理解使用SAREF构建的数据集结构。此外，数据集可采用SAREF中使用的相同数据结构提供。</p>
+</li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-32"><div class="side left"><span class="page-badge">P32</span><img class="orig" src="pages/page_0032.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译32</span><div class="translation-content"><h1>ETSI TR 104 409 V1.1.1 (2025-06)</h1>
+<ul>
+<li>
+<p>第1段。<br />
+  在使用SAREF套件生成的数据集背景下不适用。</p>
+</li>
+<li>
+<p>第3段和第8段。<br />
+  目前，尽管SAREF可以通过其网站下载，但它尚未配备允许访问使用SAREF生成的结构化数据的设施。这一问题将通过计划中的“物联网本体网络服务器”专家任务组（STF）693的工作来解决。事实上，该专家任务组的主要成果就是一个支持此类协调数据访问的网络服务器，从而满足这一要求。</p>
+</li>
+</ul>
+<p>本条的第二部分报告了关于SAREF如何满足5.2条中描述的标准化要求的考量。以下报告了针对每项要求在符合性和差距方面的考量。</p>
+<p>关于一般要求A，提供SAREF方法详细信息的交付件已经满足了所描述的标准要求。因此，SAREF符合该要求。</p>
+<p>1) <strong>可信数据交易协调标准 - 第1部分：术语、概念和机制</strong><br />
+  SAREF方法由一组技术规范组成。其质量使独立的开发者能够开发出合规的实现。作为规范的一部分，所使用的术语、概念和机制都得到了明确规定。这些可以用于定义SAREF能够覆盖的标准要求子集。</p>
+<p>2) <strong>可信数据交易协调标准 - 第2部分：可信性要求</strong><br />
+  在欧盟委员会[i.60]提供的可信性要求背景下对SAREF方法进行分析，揭示了此类要求与标准要求不相关，但关于“隐私和数据治理”的要求#3除外。</p>
+<p>在此背景下，使用SAREF方法构建的数据集符合该要求，因为采用SAREF方法保证了数据集中所含数据的质量和完整性，以及对其的访问。这些方面由SAREF流水线提供支持。</p>
+<p>3) <strong>可信数据交易协调标准 - 第3部分：互操作性要求</strong><br />
+  关于该要求，SAREF方法存在一些差距，可以通过提供更具结构化的技术解决方案来解决。具体而言，需要填补的差距如下。标准要求中未在下方提及的其他请求，应被视为已由SAREF生态系统满足或不适用：</p>
+<p>a) “针对主要的数据共享方法，包括文件传输、应用程序编程接口（API）查询，以及分布式分析等新兴场景。”</p>
+<p>整个SAREF生态系统可以通过专用门户下载。然而，目前仍然缺少一个用于查询基于SAREF的数据集的端点，以便提取有关其结构和内容的知识。</p>
+<p>b) “包括直接访问驻留在分布式系统和智能设备中的数据的场景。”</p>
+<p>SAREF生态系统附带了一套合成示例，展示了如何实例化本体。然而，标准要求中规定的场景类型并未得到解决，因为目前SAREF生态系统不包含支持上述访问类型的配套网络服务器。</p>
+<p>c) “定义数据交易以下关键方面的可信性和互操作性要求。”</p>
+<p>此差距与下一点中描述的差距相关联。一方面，使用SAREF生态系统构建的数据集配备了来自RDF语言的一些描述符。但另一方面，每个数据集并未关联一个数据表来提供标准要求所需的所有必要信息（例如数据质量描述符）。</p>
+<p>1) <strong>关于数据目录实现框架的技术规范</strong><br />
+  为了填补这一差距，有必要为资产配备一个描述资源的元数据目录。欧盟标准要求推荐的词汇表是DCAT。通过DCAT，可以为使用构成SAREF生态系统的一个或多个本体构建的每个数据集生成DCAT应用配置文件（DCAT-AP）。应用配置文件允许提供描述此类数据集的元数据，使其符合标准要求。</p>
+<p>ETSI</p></div></div></div><div class="page-pair" id="page-33"><div class="side left"><span class="page-badge">P33</span><img class="orig" src="pages/page_0033.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译33</span><div class="translation-content"><p>33<br />
+ETSI TR 104 409 V1.1.1 (2025-06)</p>
+<p>2) <strong>关于语义资产实施框架的技术规范</strong><br />
+这一要求完全由通过SAREF生态系统产生的数据集所满足。事实上，SAREF在SReq中被作为一个优秀的范例提及，因为它可以被其他数据存储库用来满足SReq。</p>
+<p>3) <strong>关于内部数据治理质量框架的欧洲标准</strong><br />
+该要求通过SAREF生态系统得到满足，因为ETSI EN 303 760 [i.38]旨在将物联网智能应用领域语义互操作性方面被广泛认可的良好实践，汇总为一套以高层结果为导向的条款。该文件的目标是为所有参与物联网智能应用及产品开发和制造的各方提供指导，帮助其实现符合SAREF框架的互操作性。这些条款赋予各组织和企业灵活性，使其能够创新并实施适合其产品和应用且符合SAREF的语义互操作性解决方案。  </p>
+<p>通过本文件的内容，通过SAREF生态系统产生的数据集满足了SReq的这一方面要求。</p>
+<p>4) <strong>关于欧洲通用数据空间成熟度模型的技术规范</strong><br />
+目前，SReq的这一要求并未通过使用SAREF构建的数据集得到满足，因为SAREF方法论中尚未定义评估其相对于欧洲通用数据空间的成熟度和互操作性的评估程序。</p>
+<h2>6.3 ETSI NGSI-LD规范</h2>
+<p>NGSI-LD [i.39] 是一种用于发布、查询和订阅上下文信息的信息模型和API。它支持跨多个领域（如智慧城市、智慧工业和数字孪生）的结构化信息共享。该规范由ETSI通过ISG CIM进行标准化，建立在数十年的上下文管理研究基础之上，并由OMA的NGSI规范经由FIWARE社区演进而来。</p>
+<p>NGSI-LD信息模型将上下文信息表示为具有属性以及与其他实体关系的实体。它派生自属性图，其语义在RDF和语义网框架的基础上进行了正式定义。</p>
+<p>以下段落陈述了NGSI-LD如何满足源自欧盟数据法案 [i.4] 第33条并汇总在第4条中的标准化要求：</p>
+<ul>
+<li>
+<p><strong>第1段。</strong><br />
+  NGSI-LD通过以机器可读格式包含有关其内容、使用限制和许可证的信息来满足这一要求，从而使接收方能够查找、访问和使用数据。关于数据收集方法、数据质量和不确定性的信息在NGSI-LD的情况下不适用，因为它被定义为用于注释先前已收集的数据的词汇表。因此，此类验证工作应由使用NGSI-LD词汇表注释的数据集的创建者来完成。</p>
+</li>
+<li>
+<p><strong>第1段。</strong><br />
+  NGSI-LD标准符合这一要求，因为它与DCAT被归类在同一级别，即一种用于描述数据集的词汇表。</p>
+</li>
+<li>
+<p><strong>第1段。</strong><br />
+  该无障碍访问要求由NGSI-LD标准满足。该规范提供了关于使用该标准存储的所有数据的访问机制的完整文档。NGSI-LD还附带了一套开源的Web服务实现，可用于访问使用该标准存储的数据集合。</p>
+</li>
+<li>
+<p><strong>第1段。</strong><br />
+  在NGSI-LD的上下文中不适用。</p>
+</li>
+<li>
+<p><strong>第3段和第8段。</strong><br />
+  目前，有多个开源代理实现了NGSI-LD规范，例如Orion-LD [i.40]、Scopio [i.41]、Stellio [i.42] 和Cassiopea [i.43]。这些实现是关于提供数据服务以访问通过NGSI-LD规范存储的实际数据的良好实践示例。</p>
+</li>
+</ul>
+<p>ETSI</p></div></div></div><div class="page-pair" id="page-34"><div class="side left"><span class="page-badge">P34</span><img class="orig" src="pages/page_0034.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译34</span><div class="translation-content"><h1>34</h1>
+<p><strong>ETSI TR 104 409 V1.1.1 (2025-06)</strong></p>
+<p>本条的第二部分报告了关于 NGSI-LD 如何满足第 5.2 条中描述的标准化要求的考量。下文报告了各项要求在符合性和差距方面的考量。</p>
+<p>关于通用要求 A，提供 NGSI-LD 规范细节的交付件已经满足了所描述的标准化要求。因此，SAREF 符合该要求。</p>
+<p>1) <strong>可信数据交易协调标准 - 第1部分：术语、概念和机制</strong></p>
+<p>NGSI-LD 信息模型由规范组成。其质量使独立开发者能够开发符合规范的实现。作为规范的一部分，所使用的术语、概念和机制都有明确规定。这些可以有助于定义 NGSI-LD 可以覆盖的标准化要求的子集。</p>
+<p>2) <strong>可信数据交易协调标准 - 第2部分：可信性要求</strong></p>
+<p>在欧盟委员会 [i.60] 提供的可信性要求背景下对 NGSI-LD 信息模型的分析表明，除了关于“隐私和数据治理”的要求#3之外，这些要求与标准化要求不相关。</p>
+<p>在此背景下，NGSI-LD 信息模型提供了一组 API，支持数据代理的开发。这些数据代理支持使用 NGSI-LD 模型访问存储的数据。</p>
+<p>3) <strong>可信数据交易协调标准 - 第3部分：互操作性要求</strong></p>
+<p>关于此要求，NGSI-LD 规范在构建符合标准化要求的资产方面起到了驱动作用。因此，在构建新的数据资源时，适当采用 NGSI-LD 规范将能够满足此要求提到的所有方面。</p>
+<p>4) <strong>关于数据目录实现框架的技术规范</strong></p>
+<p>NGSI-LD 规范与此要求一致，因为它们提供了一种定义通用目录元数据的机制，可应用于所有欧洲通用数据空间。此外，通过这些规范，NGSI-LD 推动了特定领域目录元数据的定义。最后，NGSI-LD 配套有治理结构，即 ETSI，以支持规范的开发和维护。</p>
+<p>5) <strong>关于语义资产实现框架的技术规范</strong></p>
+<p>NGSI-LD 规范满足了此要求。实际上，当前版本的框架已经涵盖了提供通用、开放词汇表的框架；定义语义资产选择标准；以及定义共享数据语义注释方法。</p>
+<p>6) <strong>关于内部数据治理质量框架的欧洲标准</strong></p>
+<p>NGSI-LD 规范通过 NGSI-LD 门户上提供的文档部分满足了此要求，这些文档描述了如何通过 NGSI-LD 管理数据存储库及其在不同领域的适用性的最佳实践。此外，还提供了 NGSI-LD 代理的实现指南文档。</p>
+<p>规范未涉及的标准化方面是这些规范如何支持满足与监管方面不直接相关的特定领域要求。</p>
+<p>7) <strong>关于欧洲通用数据空间成熟度模型的技术规范</strong></p>
+<p>目前，NGSI-LD 尚未满足此标准化要求，因为评估欧洲通用数据空间内 NGSI-LD 规范的成熟度和互操作性的评估程序仍在开发中。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-35"><div class="side left"><span class="page-badge">P35</span><img class="orig" src="pages/page_0035.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译35</span><div class="translation-content"><h1>7 结论</h1>
+<p>欧盟数据法案[i.4]第33条针对向其他参与者提供数据或数据服务的数据空间参与者。它要求这些参与者遵守其中列出的基本要求。根据第33条第4款的规定，该条款要求欧盟委员会“请求一个或多个欧洲标准化组织起草满足第33条第1款所列基本要求的协调标准”。欧盟委员会已公布了标准化请求SReq[i.3]的草案。SReq请求CEN、CENELEC和ETSI起草SReq附录中所列的新欧洲标准和欧洲标准化交付物，以支持欧盟数据法案[i.4]第33条。预期这些将制定的新标准能够支持向其他参与者提供数据或数据服务的数据空间参与者遵守欧盟数据法案[i.4]第33条，并应用现有的标准。</p>
+<p>本文件分析了欧盟数据法案[i.4]第33条和SReq[i.3]的要求，针对oneM2M、ETSI SAREF和ETSI NGSI-LD规范的现有标准如何满足这些标准化要求的问题进行了探讨。进一步的分析涉及oneM2M与SReq中明确提及的DSSC蓝图之间的映射。</p>
+<p>oneM2M几乎满足了第4.2条中列出的欧盟数据法案[i.4]第33条的所有要求。第1款第(a)项得到部分满足。然而，基于将NGSI-LD API集成到oneM2M的工作项，针对这一差距的工作已经启动。oneM2M满足了SReq[i.3]中要求的标准化活动#1、#2和#3的要求。相比之下，标准化活动#4和#5的要求仅被oneM2M规范部分满足，这为进一步的oneM2M标准化活动打开了大门。</p>
+<p>SAREF满足了第4.2条中列出的欧盟数据法案[i.4]第33条第1款第(a)和(c)项。第1款第(b)项得到部分满足，而SAREF目前不满足第3款和第8款的要求。最新问题已通过针对“物联网本体网络服务器”的专家任务组(STF) 693计划的工作得到解决。SAREF满足了SReq[i.3]中要求的标准化活动#3和#4的要求，而标准化活动#1和#2的要求得到部分满足，#5未被SAREF满足。相应的差距列于第6.2条中。</p>
+<p>ETSI NGSI-LD规范满足了第4.2条中列出的欧盟数据法案[i.4]第33条的所有适用款项。它们满足了要求的标准化活动#1、#2、#3的要求，而标准化活动#4和#2的要求得到部分满足，#5未得到满足。第6.2条中列出的相应差距将为标准化工作提供机会。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-36"><div class="side left"><span class="page-badge">P36</span><img class="orig" src="pages/page_0036.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译36</span><div class="translation-content"><h1>附录 A：</h1>
+<h2>欧盟数据法的结构</h2>
+<ul>
+<li><strong>第一章 - 总则</strong>  </li>
+<li>第1条 - 主题与范围  </li>
+<li>
+<p>第2条 - 定义  </p>
+</li>
+<li>
+<p><strong>第二章 - 企业对消费者和企业对企业的数据共享</strong><br />
+  适用于联网产品及相关服务的性能、使用和环境的数据，但不包括内容  </p>
+</li>
+<li>第3条 - 向用户提供产品数据及相关服务数据的义务  </li>
+<li>第4条 - 用户和数据持有者在访问、使用及提供产品数据和相关服务数据方面的权利与义务  </li>
+<li>第5条 - 用户与第三方共享数据的权利  </li>
+<li>第6条 - 应用户请求接收数据的第三方的义务  </li>
+<li>
+<p>第7条 - 企业对消费者和企业对企业数据共享义务的范围  </p>
+</li>
+<li>
+<p><strong>第三章 - 依据联盟法律有义务提供数据的数据持有者的义务</strong><br />
+  适用于受法定数据共享义务约束的任何私营部门数据  </p>
+</li>
+<li>第8条 - 数据持有者向数据接收者提供数据的条件  </li>
+<li>第9条 - 提供数据的补偿  </li>
+<li>第10条 - 争议解决  </li>
+<li>第11条 - 针对未经授权使用或披露数据的技术保护措施  </li>
+<li>
+<p>第12条 - 依据联盟法律有义务提供数据的数据持有者的义务范围  </p>
+</li>
+<li>
+<p><strong>第四章 - 企业之间与数据访问和使用相关的不公平合同条款</strong><br />
+  适用于基于企业间合同访问和使用的任何私营部门数据  </p>
+</li>
+<li>
+<p>第13条 - 单方面强加给另一企业的不公平合同条款  </p>
+</li>
+<li>
+<p><strong>第五章 - 基于特殊需要向公共部门机构、欧盟委员会、欧洲中央银行和联盟机构提供数据</strong><br />
+  适用于任何私营部门数据，重点关注非个人数据  </p>
+</li>
+<li>第14条 - 基于特殊需要提供数据的义务  </li>
+<li>第15条 - 使用数据的特殊需要  </li>
+<li>第16条 - 与向公共部门机构、欧盟委员会、欧洲中央银行和联盟机构提供数据的其他义务的关系  </li>
+<li>第17条 - 要求提供数据的请求  </li>
+<li>第18条 - 对数据请求的遵守  </li>
+<li>第19条 - 公共部门机构、欧盟委员会、欧洲中央银行和联盟机构的义务  </li>
+<li>第20条 - 特殊需要情况下的补偿  </li>
+<li>第21条 - 在特殊需要背景下与研究组织或统计机构共享所获得的数据  </li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-37"><div class="side left"><span class="page-badge">P37</span><img class="orig" src="pages/page_0037.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译37</span><div class="translation-content"><h1>ETSI TR 104 409 V1.1.1 (2025-06)</h1>
+<ul>
+<li>第22条 - 互助与跨境合作</li>
+</ul>
+<h2>第六章 - 数据处理服务之间的切换</h2>
+<p>适用于数据处理服务提供商处理的任何数据和服务</p>
+<ul>
+<li>第23条 - 消除有效切换的障碍  </li>
+<li>第24条 - 技术义务的范围  </li>
+<li>第25条 - 关于切换的合同条款  </li>
+<li>第26条 - 数据处理服务提供商的信息义务  </li>
+<li>第27条 - 诚实信用义务  </li>
+<li>第28条 - 关于国际访问和转移的合同透明度义务  </li>
+<li>第29条 - 逐步取消切换费用  </li>
+<li>第30条 - 切换的技术方面  </li>
+<li>第31条 - 某些数据处理服务的特定制度  </li>
+</ul>
+<h2>第七章 - 非个人数据的非法国际政府访问和转移</h2>
+<p>适用于数据处理服务提供商在联盟境内持有的任何非个人数据。</p>
+<ul>
+<li>第32条 - 国际政府访问和数据转移  </li>
+</ul>
+<h2>第八章 - 互操作性</h2>
+<ul>
+<li>第33条 - 关于数据、数据共享机制和服务以及欧洲公共数据空间互操作性的基本要求  </li>
+<li>第34条 - 并行使用数据处理服务目的的互操作性  </li>
+<li>第35条 - 数据处理服务的互操作性  </li>
+<li>第36条 - 关于执行数据共享协议的智能合约的基本要求  </li>
+</ul>
+<h2>第九章 - 实施与执行</h2>
+<ul>
+<li>第37条 - 主管当局和数据协调员  </li>
+<li>第38条 - 投诉权  </li>
+<li>第39条 - 有效司法救济权  </li>
+<li>第40条 - 处罚  </li>
+<li>第41条 - 示范合同条款和标准合同条款  </li>
+<li>第42条 - EDIB的职责  </li>
+</ul>
+<h2>第十章 - 指令96/9/EC下的特殊权利</h2>
+<ul>
+<li>第43条 - 包含特定数据的数据基础  </li>
+</ul>
+<h2>第十一章 - 最终条款</h2>
+<ul>
+<li>第44条 - 管辖数据访问和使用权利与义务的其他联盟法律法案  </li>
+<li>第45条 - 授权的行使  </li>
+<li>第46条 - 委员会程序  </li>
+<li>第47条 - 对法规(EU) 2017/2394的修订  </li>
+<li>第48条 - 对指令(EU) 2020/1828的修订  </li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-38"><div class="side left"><span class="page-badge">P38</span><img class="orig" src="pages/page_0038.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译38</span><div class="translation-content"><p>38<br />
+ETSI TR 104 409 V1.1.1 (2025-06)</p>
+<ul>
+<li>第49条 - 评估与审查  </li>
+<li>第50条 - 生效与适用  </li>
+</ul>
+<p>ETSI</p></div></div></div><div class="page-pair" id="page-39"><div class="side left"><span class="page-badge">P39</span><img class="orig" src="pages/page_0039.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译39</span><div class="translation-content"><h1>附录 B：</h1>
+<h2>欧盟数据法中与技术/标准化相关条款的重点内容</h2>
+<h3>第一章 - 总则</h3>
+<h4>第1条 - 主题和范围</h4>
+<ul>
+<li><strong>相关规则涉及：</strong></li>
+<li>向用户提供产品数据和相关服务数据，以及由数据持有者向数据接收方、公共部门机构、欧盟委员会、欧洲中央银行和联盟机构提供数据；</li>
+<li>促进数据处理服务之间的切换；</li>
+<li>引入防范第三方对非个人数据进行非法访问的保障措施；</li>
+<li>制定针对数据的访问、传输和使用的互操作性标准。</li>
+<li><strong>涵盖个人数据和非个人数据。</strong></li>
+<li><strong>适用于：</strong></li>
+<li>在联盟市场上投放的联网产品的制造商及相关服务的提供者；</li>
+<li>在联盟境内的联网产品或相关服务的用户；</li>
+<li>向联盟境内数据接收方提供数据的数据持有者；</li>
+<li>联盟境内接收被提供数据的数据接收方；</li>
+<li>在存在特殊需求时，要求数据持有者提供数据的公共部门机构、欧盟委员会、欧洲中央银行和联盟机构；</li>
+<li>向联盟境内客户提供此类数据处理服务的提供者；</li>
+<li>数据空间的参与者、使用智能合约的应用程序供应商，以及其贸易、商业或职业涉及在执行协议的背景下为他人部署智能合约的人员。</li>
+<li><strong>法规中提及联网产品或相关服务时，此类提及在虚拟助手（软件）与其发生交互的范围内，也应理解为包含虚拟助手（软件）。</strong></li>
+</ul>
+<h4>第2条 - 定义</h4>
+<ul>
+<li><strong>“互操作性”</strong><br />
+  指两个或多个数据空间或通信网络、系统、联网产品、应用程序、数据处理服务或组件交换并使用数据以履行其功能的能力。</li>
+<li><strong>“开放互操作性规范”</strong><br />
+  指信息与通信技术领域的技术规范，其以实现数据处理服务之间的互操作性为性能导向。</li>
+</ul>
+<hr />
+<p><strong>ETSI</strong><br />
+<strong>ETSITR 104 409 V1.1.1 (2025-06)</strong><br />
+<strong>39</strong></p></div></div></div><div class="page-pair" id="page-40"><div class="side left"><span class="page-badge">P40</span><img class="orig" src="pages/page_0040.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译40</span><div class="translation-content"><h1>第二章 - 企业对消费者和企业对企业数据共享</h1>
+<h2>第3条 - 向用户提供产品数据及相关服务数据的义务</h2>
+<ul>
+<li>
+<p>联网产品的设计和制造，以及相关服务的设计和提供，应确保产品数据和相关服务数据，包括解释和使用这些数据所需的相关元数据，默认能够轻松、安全、免费地以全面、结构化、通用且机器可读的格式，并在相关且技术可行的情况下，直接供用户访问：</p>
+</li>
+<li>
+<p>购买、租赁或租借联网产品<br />
+    出售方、出租方或租借方（可能是制造商）应以清晰且易于理解的方式向用户提供至少以下信息：</p>
+<ul>
+<li>联网产品能够生成的产品数据的类型、格式和预计数据量；</li>
+<li>联网产品是否能够连续且实时地生成数据；</li>
+<li>联网产品是否能够在设备上或远程服务器上存储数据，包括（如适用）预期的保留期限；</li>
+<li>用户如何访问、检索或（如相关）擦除数据，包括执行此操作的技术手段，以及其使用条款和服务质量。</li>
+</ul>
+</li>
+<li>
+<p>提供相关服务<br />
+  此类相关服务的提供者应向用户提供至少以下信息：</p>
+</li>
+<li>预期数据持有者预期将获取的产品数据，以及将要生成的相关服务数据的性质、预计数据量和收集频率，以及（如相关）用户访问或检索此类数据的安排；</li>
+<li>用户如何要求数据与第三方共享，以及（如适用）如何终止数据共享。</li>
+</ul>
+<h2>第4条 - 用户和数据持有者在访问、使用和提供产品数据及相关服务数据方面的权利和义务</h2>
+<ul>
+<li>如果用户无法从联网产品或相关服务直接访问数据，数据持有者应毫不迟延地使可供使用的数据以及解释和使用这些数据所需的相关元数据可供用户访问，其质量应与数据持有者可用质量相同，并需轻松、安全、免费地以全面、结构化、通用且机器可读的格式提供，且在相关且技术可行的情况下，连续且实时地提供。在技术可行的情况下，应基于通过电子方式提出的简单请求来完成。</li>
+</ul>
+<h2>第5条 - 用户与第三方共享数据的权利</h2>
+<ul>
+<li>应要求，数据持有者应毫不迟延地使可供使用的数据以及解释和使用这些数据所需的相关元数据可供第三方访问，其质量应与数据持有者可用质量相同，并需轻松、安全、对用户免费地以全面、结构化、通用且机器可读的格式提供，且在相关且技术可行的情况下，连续且实时地提供。</li>
+</ul>
+<h1>第三章 - 依据欧盟法律有义务提供数据的数据持有者的义务</h1>
+<h2>第11条 - 防止未经授权使用或披露数据的技术保护措施</h2>
+<ul>
+<li>数据持有者可以应用适当的技术保护措施，包括智能合约和加密，以防止未经授权访问数据，包括元数据。</li>
+</ul></div></div></div><div class="page-pair" id="page-41"><div class="side left"><span class="page-badge">P41</span><img class="orig" src="pages/page_0041.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译41</span><div class="translation-content"><h1>ETSI TR 104 409 V1.1.1 (2025-06)</h1>
+<p>此类技术保护措施不得在数据接收者之间进行歧视，也不得妨碍用户根据第5条获取数据副本、检索、使用或访问数据以及向第三方提供数据的权利。</p>
+<h2>第六章 - 数据处理服务之间的切换</h2>
+<h3>第23条 - 消除有效切换的障碍</h3>
+<ul>
+<li>数据处理服务提供商应使客户能够切换到由不同的数据处理服务提供商提供的涵盖相同服务类型的数据处理服务，或切换到本地ICT基础设施，或在相关情况下，同时使用多个数据处理服务提供商的服务。</li>
+</ul>
+<h2>第六章 - 数据处理服务之间的切换</h2>
+<h3>第30条 - 切换的技术层面</h3>
+<ul>
+<li>数据处理服务提供商（本条第1款规定的例外情况除外）应向其所有客户以及相关的目标数据处理服务提供商同等程度地提供开放接口，以促进切换过程。</li>
+<li>这些接口应包含关于相关服务的充分信息，以支持开发与该服务通信的软件，用于实现数据可移植性和互操作性。</li>
+<li>数据处理服务提供商（本条第1款规定的例外情况除外）应确保与基于开放互操作性规范或互操作性协调标准的通用规范保持兼容，该兼容性要求至少在上述数据处理服务互操作性通用规范或协调标准的引用被发布在欧盟官方期刊上的相关实施法案后，根据第35条第8款的规定，在数据处理服务互操作性欧盟中央标准库中发布之日起12个月内得到满足。</li>
+<li>如果适用于上述服务类型的标准尚未按照前述规定发布在欧盟中央标准库中，数据处理服务提供商应根据客户要求，以结构化、常用且机器可读的格式导出所有可导出的数据。</li>
+</ul>
+<h2>第八章 - 互操作性</h2>
+<h3>第33条 - 关于数据、数据共享机制和服务，以及欧洲通用数据空间互操作性的基本要求</h3>
+<ul>
+<li>数据空间中向其他参与者提供数据或数据服务的参与者应遵守以下基本要求，以促进数据、数据共享机制和服务，以及特定目的或特定行业或跨行业的通用标准与实践共享的互操作性框架的互操作性：</li>
+<li>数据集内容、使用限制、许可证、数据收集方法、数据质量和不确定性（如适用）应以机器可读格式进行充分描述，以便接收者查找、访问和使用数据；</li>
+<li>数据结构、数据格式、词汇表、分类方案、分类法和代码表（如有）应以公开且一致的方式进行描述；</li>
+<li>访问数据的技术手段（如应用程序编程接口）及其使用条款和服务质量应得到充分描述，以实现各方之间数据的自动访问和传输，包括在技术可行且不妨碍连接产品良好运行的情况下，以机器可读格式连续、批量下载或实时进行传输；</li>
+<li>（如适用）应提供实现数据共享协议自动化执行工具互操作性的手段，例如智能合约。</li>
+</ul>
+<h3>第33条 - 关于数据、数据共享机制和服务，以及欧洲通用数据空间互操作性的基本要求</h3>
+<ul>
+<li>委员会应根据第1025/2012号法规（欧盟）第10条的规定，要求一个或多个欧洲标准化组织起草满足本条第1款规定的基本要求的协调标准。</li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-42"><div class="side left"><span class="page-badge">P42</span><img class="orig" src="pages/page_0042.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译42</span><div class="translation-content"><h1>42</h1>
+<p><strong>ETSI TR 104 409 V1.1.1 (2025-06)</strong></p>
+<ul>
+<li><strong>第5段：</strong> 委员会可通过实施法案，通过涵盖第1段规定的全部或任何基本要求的通用规范。条件在第6、7和9段中规定。</li>
+</ul>
+<h2>第35条 - 数据处理服务的互操作性</h2>
+<p><strong>用于数据处理服务互操作性的开放互操作性规范和协调标准：</strong></p>
+<ul>
+<li><strong>应当（第1段）：</strong></li>
+<li>在技术可行的情况下，实现涵盖相同服务类型的不同数据处理服务之间的互操作性；</li>
+<li>增强涵盖相同服务类型的不同数据处理服务之间数字资产的可移植性；</li>
+<li>在技术可行的情况下，促进第30条第1款所述涵盖相同服务类型的不同数据处理服务之间的功能等效性；</li>
+<li>不会对数据处理服务和数据的安全性与完整性产生不利影响；</li>
+<li>
+<p>其设计方式应允许技术进步，并在数据处理服务中加入新功能和创新。</p>
+</li>
+<li>
+<p><strong>应当充分处理（第2段）：</strong></p>
+</li>
+<li>传输互操作性、语法互操作性、语义数据互操作性、行为互操作性和策略互操作性等云互操作性方面；</li>
+<li>数据语法可移植性、数据语义可移植性和数据策略可移植性等云数据可移植性方面；</li>
+<li>应用语法可移植性、应用指令可移植性、应用元数据可移植性、应用行为可移植性和应用策略可移植性等云应用方面。</li>
+</ul>
+<h2>第35条 - 数据处理服务的互操作性</h2>
+<ul>
+<li>开放互操作性规范应符合第1025/2012号法规（欧盟）附件二的规定。</li>
+<li>在考虑相关国际和欧洲标准及自律倡议后，委员会可根据第1025/2012号法规（欧盟）第10条第1款，要求一个或多个欧洲标准化组织起草符合本条第1段和第2段规定基本要求的协调标准。</li>
+<li>委员会可通过实施法案，基于涵盖第1段和第2段规定的所有基本要求的开放互操作性规范，通过通用规范。更多条件在第6、7、8和9段中规定。</li>
+</ul>
+<h2>第36条 - 关于执行数据共享协议的智能合约的基本要求</h2>
+<ul>
+<li><strong>第1段</strong><br />
+  使用智能合约的应用程序供应商应确保这些智能合约符合以下基本要求：</li>
+<li>健壮性和访问控制，以确保智能合约的设计能够提供访问控制机制以及极高的健壮性，从而避免功能错误并抵御第三方的操纵；</li>
+<li>安全终止和中断，以确保存在一种机制可以终止交易的继续执行，并且智能合约包含可以重置或指示合约停止或中断操作的内部功能，特别是为了避免未来的意外执行；</li>
+<li>数据归档和连续性，以确保在必须终止或停用智能合约的情况下，有可能对交易数据、智能合约逻辑和代码进行归档，以保存过去对数据执行操作的记录（可审计性）；</li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-43"><div class="side left"><span class="page-badge">P43</span><img class="orig" src="pages/page_0043.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译43</span><div class="translation-content"><h1>ETSI TR 104 409 V1.1.1 (2025-06)</h1>
+<ul>
+<li>
+<p>访问控制，以确保智能合约在治理层和智能合约层通过严格的访问控制机制得到保护；</p>
+</li>
+<li>
+<p>一致性，以确保与智能合约所执行的数据共享协议条款保持一致。</p>
+</li>
+<li>
+<p>智能合约的供应商应进行合格评定，以满足第1款规定的基本要求，并在满足这些要求时，签发欧盟合格声明。</p>
+</li>
+<li>
+<p>委员会应根据第1025/2012号法规（欧盟）第10条的规定，要求一个或多个欧洲标准化组织起草满足本条第1款规定基本要求的协调标准。</p>
+</li>
+<li>
+<p>委员会可通过实施法案，通过涵盖第1款规定的一项或全部基本要求的通用规范。具体条件在第6、7和8款中规定。</p>
+</li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-44"><div class="side left"><span class="page-badge">P44</span><img class="orig" src="pages/page_0044.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译44</span><div class="translation-content"><h1>历史</h1>
+<h2>文档历史</h2>
+<table>
+<thead>
+<tr>
+<th>V1.1.1</th>
+<th>2025年6月</th>
+<th>发布</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>ETSI TR 104 409 V1.1.1 (2025-06)</strong><br />
+<strong>44</strong><br />
+<strong>ETSI</strong></p></div></div></div><script>document.querySelectorAll(".side.left img.orig").forEach(i=>i.addEventListener("click",function(){this.style.maxWidth=this.style.maxWidth==="none"?"100%":"none"}))</script></body></html>

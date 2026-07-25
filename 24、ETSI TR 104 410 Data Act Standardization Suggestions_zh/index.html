@@ -1,0 +1,428 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>24、ETSI TR 104 410 Data Act Standardization Suggestions</title><style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,'PingFang SC',sans-serif;background:#1a1a1a}.toolbar{position:fixed;top:0;left:0;right:0;z-index:1000;background:#222;color:#eee;padding:8px 20px;display:flex;gap:16px;font-size:13px;border-bottom:1px solid #444}.toolbar a{color:#6cf;text-decoration:none}.page-pair{display:flex;min-height:calc(100vh-40px);border-bottom:1px solid #333}.side{width:50%;position:relative}.side.left{background:#2a2a2a;overflow:hidden;display:flex;align-items:flex-start;justify-content:center}.side.right{background:#fafafa;overflow-y:auto}.side.left img.orig{max-width:100%;height:auto;display:block;cursor:zoom-in}.page-badge{position:absolute;top:8px;left:8px;z-index:10;background:rgba(0,0,0,.7);color:#fff;padding:3px 10px;border-radius:4px;font-size:12px}.page-badge.right{background:rgba(0,100,200,.85)}.translation-content{padding:24px 28px;font-size:14px;line-height:1.9;color:#222}.translation-content h1{font-size:20px;margin-top:1.2em;border-left:4px solid #06c;padding-left:10px}.translation-content h2{font-size:17px;margin-top:1em}.translation-content h3{font-size:15px;margin-top:.8em}.translation-content p{margin-bottom:.6em}.translation-content ul,.translation-content ol{margin-left:1.8em;margin-bottom:.6em}.translation-content li{margin-bottom:.2em}.translation-content table{border-collapse:collapse;width:100%;margin:12px 0;font-size:13px}.translation-content th,.translation-content td{border:1px solid #ccc;padding:6px 10px}.translation-content th{background:#e8e8e8}.translation-content strong{font-weight:600}@media print{.toolbar{display:none}.page-pair{page-break-after:always;min-height:auto}.side.left{background:#fff}.side.right{overflow:visible}}@media(max-width:768px){.page-pair{flex-direction:column}.side{width:100%}}</style></head><body><div class="toolbar"><a href="../index.html">← 目录</a><span>24、ETSI TR 104 410 Data Act Standardization Sugges</span></div><div style="height:40px"></div><div class="page-pair" id="page-1"><div class="side left"><span class="page-badge">P1</span><img class="orig" src="pages/page_0001.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译1</span><div class="translation-content"><h1>ETSI TR 104 410 v1.1.1 (2025-10)</h1>
+<p><strong>技术报告</strong></p>
+<h2>数据解决方案 (DATA);</h2>
+<p>数据法案 (第33条) 标准化建议</p></div></div></div><div class="page-pair" id="page-2"><div class="side left"><span class="page-badge">P2</span><img class="orig" src="pages/page_0002.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译2</span><div class="translation-content"><h1>ETSI TR 104 410 V1.1.1 (2025-10)</h1>
+<hr />
+<h2>参考编号</h2>
+<p>DTR/DATA-00104410</p>
+<h2>关键词</h2>
+<p>DATA, 数据互操作性, oneM2M, SAREF</p>
+<hr />
+<h3>ETSI</h3>
+<p>650 Route des Lucioles<br />
+F-06921 Sophia Antipolis Cedex - 法国  </p>
+<p>电话：+33 4 92 94 42 00 传真：+33 4 93 65 47 16  </p>
+<p>Siret 编号 348 623 562 00017 - APE 7112B<br />
+在<br />
+Grasse (06) 副省署注册的非营利性协会 编号 w061004871</p>
+<hr />
+<h2>重要通知</h2>
+<p>本文档可从<br />
+<strong><a href="https://www.etsi.org">ETSI 搜索与浏览标准</a></strong> 应用程序下载。</p>
+<p>本文档可提供电子版和/或印刷版。未经 ETSI 事先书面授权，任何电子版和/或印刷版的内容均不得修改。如各版本和/或印刷版的内容存在或被认为存在差异，以 ETSI 在 <strong><a href="https://www.etsi.org/deliver">ETSI 发布</a></strong> 存储库中以 PDF 格式公开发布的版本为准。</p>
+<p>用户应注意，本文档可能会被修订或其状态可能会发生变化，<br />
+此信息可在 <strong><a href="https://www.etsi.org/milestones">里程碑列表</a></strong> 中获取。</p>
+<p>如果您在本文档中发现错误，请将您的意见发送至<br />
+<strong><a href="https://www.etsi.org/support">委员会支持人员</a></strong> 项下列出的相关部门。</p>
+<p>如果您在本文档中发现安全漏洞，请通过我们的<br />
+<strong><a href="https://www.etsi.org/cvd">协调漏洞披露 (CVD)</a></strong> 计划进行报告。</p>
+<hr />
+<h2>免责声明与责任限制通知</h2>
+<p>本发布物中提供的信息仅面向具有适当程度经验、能够按照普遍接受的工程或其他专业标准及适用法规来理解和解释其内容的专业人士。</p>
+<p>不作出也不应暗示对任何产品、服务或供应商的推荐。<br />
+不作出任何陈述或保证，声明本发布物在技术上是准确或充分的，或符合任何法律和/或政府规则和/或法规；此外，也不对适销性或特定用途适用性或知识产权不侵权作出任何陈述或保证。<br />
+在任何情况下，ETSI 均不对利润损失或任何其他附带或后果性损害承担责任。</p>
+<p>本发布物中包含的任何软件均“按原样”提供，不提供任何明示或暗示的保证，包括但不限于适销性、特定用途适用性和不侵权的保证，并且在任何情况下，ETSI 均不对因使用或无法使用该软件而引起或与之相关的任何损害（包括但不限于利润损失、业务中断、信息丢失或任何其他金钱损失）承担责任。</p>
+<hr />
+<h2>版权通知</h2>
+<p>未经 ETSI 书面许可授权，不得以任何形式或任何方式（包括影印和微缩胶片）复制或利用本文档的任何部分。<br />
+未经 ETSI 书面授权，不得修改 PDF 版本的内容。<br />
+版权和上述限制适用于所有媒体的复制。</p>
+<p>© ETSI 2025。<br />
+保留所有权利。</p>
+<hr />
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-3"><div class="side left"><span class="page-badge">P3</span><img class="orig" src="pages/page_0003.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译3</span><div class="translation-content"><h1>目录</h1>
+<ul>
+<li>知识产权 ................................................................................................................... 4</li>
+<li>前言 .............................................................................................................................................. 4</li>
+<li>情态动词术语 ..................................................................................................................... 4</li>
+<li>引言 .......................................................................................................................................... 4</li>
+<li>1 范围 ....................................................................................................................................... 6</li>
+<li>2 参考文献 ................................................................................................................................. 6</li>
+<li>2.1 规范性引用文件 .................................................................................................................. 6</li>
+<li>2.2 资料性引用文件 ................................................................................................................ 7</li>
+<li>3 术语、符号和缩略语定义 ................................................................................. 7</li>
+<li>3.1 术语 ........................................................................................................................................... 7</li>
+<li>3.2 符号 ....................................................................................................................................... 8</li>
+<li>3.3 缩略语 .............................................................................................................................. 8</li>
+<li>4 oneM2M ............................................................................................................................................ 9</li>
+<li>4.1 引言 ................................................................................................................................. 9</li>
+<li>4.2 原样使用以履行欧盟数据法案和SReq ..................................................................... 9</li>
+<li>4.3 潜在改进 ............................................................................................................................. 10</li>
+<li>4.4 补充指南 .......................................................................................................................... 11</li>
+<li>5 SAREF ............................................................................................................................................. 11</li>
+<li>5.1 引言 ............................................................................................................................... 11</li>
+<li>5.2 使用SAREF以履行欧盟数据法案和SReq ............................................................ 12</li>
+<li>5.3 潜在改进 ............................................................................................................................. 12</li>
+<li>6 NGSI-LD .......................................................................................................................................... 13</li>
+<li>6.1 引言 ............................................................................................................................... 13</li>
+<li>6.2 使用NGSI-LD以履行欧盟数据法案和SReq ....................................................... 13</li>
+<li>6.3 潜在改进 ............................................................................................................................. 14</li>
+<li>7 oneM2M、SAREF和NGSI-LD协作以履行欧盟数据法案和SReq ............................... 14</li>
+<li>8 结论 ...................................................................................................................................... 15</li>
+<li>附录A：变更历史 ................................................................................................................... 16</li>
+<li>历史 ................................................................................................................................................. 17</li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-4"><div class="side left"><span class="page-badge">P4</span><img class="orig" src="pages/page_0004.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译4</span><div class="translation-content"><h1>知识产权</h1>
+<h2>基本专利</h2>
+<p>可能已向ETSI声明了对规范性交付物具有基本性或潜在基本性的知识产权。与这些基本知识产权相关的声明（如果有）对<strong>ETSI成员及非成员</strong>公开提供，可在ETSI SR 000 314：《知识产权（IPR）；就ETSI标准向ETSI通知的基本或潜在基本知识产权》中查阅，该文件可从ETSI秘书处获取。最新更新可在<a href="https://www.etsi.org/ipr">ETSI知识产权在线数据库</a>中查阅。</p>
+<p>根据包括ETSI知识产权政策在内的ETSI指令，ETSI未对知识产权的基本性进行任何调查，包括知识产权检索。对于ETSI SR 000 314（或ETSI网络服务器上的更新）中未提及的、对本文件具有或可能具有或可能变为基本性的其他知识产权，无法保证其存在性。</p>
+<h2>商标</h2>
+<p>本文件可能包含由其所有者声明和/或注册的商标和/或商号。ETSI不主张对这些商标的所有权，除非其中标明为ETSI所有，且未授予使用或复制任何商标和/或商号的权利。在本文件中提及这些商标不构成ETSI对与这些商标相关的产品、服务或组织的认可。</p>
+<p><strong>DECT™、PLUGTEST™、UMTS™</strong>及ETSI徽标是为ETSI成员利益而注册的ETSI商标。<strong>3GPP™、LTE™及5G™</strong>徽标是为ETSI成员及3GPP组织伙伴利益而注册的ETSI商标。<strong>oneM2M™</strong>徽标是为ETSI成员及oneM2M伙伴利益而注册的ETSI商标。<strong>GSM®</strong>及GSM徽标是由GSM协会注册并拥有的商标。</p>
+<hr />
+<h1>前言</h1>
+<p>本技术报告（TR）由ETSI技术委员会数据解决方案（DATA）编制。</p>
+<hr />
+<h1>情态动词术语</h1>
+<p>在本文件中，"should"、"should not"、"may"、"need not"、"will"、"will not"、"can"及"cannot"应按<a href="https://www.etsi.org/drafting-rules">ETSI起草规则</a>第3.2条（条款表述的言语形式）所述进行解释。</p>
+<p>"must"及"must not"在ETSI交付物中不予允许，除非用于直接引用。</p>
+<hr />
+<h1>引言</h1>
+<p>数据已成为数字经济的支柱。欧洲市场上联网产品（"联网产品"）的可用性迅速增长，产生海量数据，加强了经济增长和竞争力的提升，促进了创新并改善了公共服务。数据交换、数据共享和数据流的重要性对全球企业和个人日益显著。在不同物联网域（跨境及跨行业）内及跨域通过数据空间或数据生态系统实现的顺畅安全数据流，提供了关键的商业价值。</p>
+<p>关于数据交换及数据交易的法律环境在数据生态系统的发展中发挥重要作用，因为它为所有参与数据交换的利益相关者提供了信任框架。在欧洲，欧盟《数据法案》[i.2]是核心法规之一，于2023年12月生效，旨在为处理数据创建新的法律框架。它使联网产品的用户（拥有、租赁或租用此类产品的企业或个人）对其生成的数据拥有更大控制权，同时维持对投资数据技术者的激励。它还规定了企业有法定义务与另一企业共享数据的情形的一般条件。</p></div></div></div><div class="page-pair" id="page-5"><div class="side left"><span class="page-badge">P5</span><img class="orig" src="pages/page_0005.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译5</span><div class="translation-content"><h1>ETSI TR 104 410 V1.1.1 (2025-10)</h1>
+<p>欧盟《数据法》[i.2]第33条针对在共享的欧洲数据空间中用于数据共享和使用的数据、机制与服务的互操作性制定了全面规则。数据空间例如包括云环境。欧盟委员会可以发布实施条款，并要求标准制定组织（例如 CEN、CENELEC、ETSI）在该领域制定统一标准以实现这种互操作性。随后，提供方将据此进行实施。</p>
+<p>参照欧盟《数据法》[i.2]第33条，欧盟委员会发布了标准化请求 SReq [i.3]。该 SReq 要求 CEN、CENELEC 和 ETSI 起草 SReq [i.3] 附录中所列出的新欧洲标准和欧洲标准化交付物，以支持欧盟《数据法》[i.2]第33条。对于 SReq [i.3] 要求的所有交付物，CEN、CENELEC 和 ETSI 应在模式4下进行合作，该模式在这三个标准制定组织（SDO）之间的《基本合作协议》中作出了规定。据此，一方应牵头工作，而其他方在起草所要求的新欧洲标准过程中可以提出书面贡献。这一关系还包括通过指定的观察员进行充分的信息共享。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-6"><div class="side left"><span class="page-badge">P6</span><img class="orig" src="pages/page_0006.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译6</span><div class="translation-content"><h1>1 范围</h1>
+<p>本文件支持对 C(2025)4135 - 标准化请求 M/614 [i.3] 答复的准备工作，在本文件中以下简称为“SReq”。</p>
+<p>本文件基于 ETSI TR 104 409 [i.1] 的输入。<br />
+两份报告（本文件和 ETSI TR 104 409 [i.1]）将为满足 SReq [i.3] 的规范性工作做准备。</p>
+<p>本文件的结构如下：</p>
+<ul>
+<li>
+<p><strong>第1至3章</strong>设定背景，并提供本文件中使用的参考文献以及术语、符号和缩略语的定义。</p>
+</li>
+<li>
+<p><strong>第4章</strong>总结了 ETSI TR 104 409 [i.1] 中强调的关于 oneM2M 如何满足欧盟数据法案 [i.2]（特别是第33条和 SReq [i.3]）的调查结果。它提出了关于如何使用 oneM2M 在无需更改 oneM2M 规范的情况下，尽可能满足这两份文件的标准化要求的指南。</p>
+</li>
+</ul>
+<p>此外，本章列出了潜在的修改请求，这些修改将使 oneM2M 能够满足这两份文件（即 ETSI TR 104 409 [i.1] 和本文件）中目前未涵盖的某些方面。内容重点在于根据可用时间，以合理方式实施的改进，以使 oneM2M 符合欧盟数据法案 [i.2]（特别是第33条和 SReq [i.3]）。</p>
+<p>这两份文件的某些要求超出了 oneM2M 规范的范围。在可能的情况下，本章对此类边界进行了澄清，并提供了可能有助于在这两份文件的背景下为 oneM2M 确定明确定位的附加指南。</p>
+<ul>
+<li><strong>第5章</strong>总结了 ETSI TR 104 409 [i.1] 中强调的关于 SAREF 如何满足欧盟数据法案 [i.2]（特别是第33条和 SReq [i.3]）的调查结果。</li>
+</ul>
+<p>本章列出了可行的改进，这些改进将使 SAREF [i.4] 能够满足这两份文件的标准化要求。内容重点在于根据可用时间，以合理方式实施的改进，以使 SAREF 符合这两份文件。</p>
+<p>第5章提供了使 SAREF 与欧盟数据法案 [i.2]（特别是第33条和 SReq [i.3]）保持一致的可能的附加指南。</p>
+<ul>
+<li><strong>第6章</strong>总结了 ETSI TR 104 409 [i.1] 中强调的关于 NGSI-LD 如何满足欧盟数据法案 [i.2]（特别是第33条和 SReq [i.3]）的调查结果。</li>
+</ul>
+<p>本章提出了关于如何使用 NGSI-LD 在不更改 NGSI-LD 方法论的情况下尽可能满足这两份文件的指南。</p>
+<p>第6章列出了可行的改进，这些改进将使 NGSI-LD 能够满足这两份文件的标准化要求。内容重点在于根据可用时间，以合理方式实施的改进，以使 NGSI-LD 符合欧盟数据法案 [i.2]（特别是第33条和欧盟标准化请求），例如 [i.7] 中提供的 NGSI-LD 与 DCAT-AP 之间映射的定义。</p>
+<ul>
+<li>
+<p><strong>第7章</strong>提供了关于这三种资产的结合是否能够满足欧盟数据法案 [i.2]（特别是第33条和 SReq [i.3]）的见解。</p>
+</li>
+<li>
+<p><strong>第8章</strong>提供了标准化建议的结论摘要。</p>
+</li>
+</ul>
+<h1>2 参考文献</h1>
+<h2>2.1 规范性参考文献</h2>
+<p>本文件不适用规范性参考文献。</p></div></div></div><div class="page-pair" id="page-7"><div class="side left"><span class="page-badge">P7</span><img class="orig" src="pages/page_0007.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译7</span><div class="translation-content"><h1>2.2 资料性引用文件</h1>
+<p>引用文件分为特定（以出版日期和/或版次号或版本号标识）或非特定两种。对于特定引用，仅适用所引用的版本。对于非特定引用，适用所引用文件的最新版本（包括任何修订）。</p>
+<p><strong>注：</strong> 虽然本条款中包含的任何超链接在出版时均有效，但ETSI无法保证其长期有效性。</p>
+<p>以下引用文件可能有助于实施ETSI交付物或增进读者的理解，但并非遵循本文档所必需的。</p>
+<ul>
+<li>[i.1] ETSI TR 104 409：“数据解决方案（DATA）；数据法案（第33条）要求与引用分析”。</li>
+<li>[i.2] 欧洲议会和理事会2023年12月13日关于公平获取和使用数据的统一规则并修订第2017/2394号法规和第2020/1828号指令的<strong>第2023/2854号法规</strong>（数据法案）。</li>
+<li>[i.3] <strong>C(2025)4135 – 标准化请求 M/614</strong>：“欧盟委员会2025年7月1日关于向欧洲标准化组织发出欧洲可信数据框架标准化请求的实施决定，以支持欧洲议会和理事会的第2023/2854号法规”。</li>
+<li>[i.4] <strong>ETSI SAREF 门户</strong>。</li>
+<li>[i.5] <strong>ETSI EN 303 760</strong>：“SmartM2M；面向物联网语义互操作性的SAREF指南；开发、应用和演进智能应用本体”。</li>
+<li>[i.6] <strong>ETSI GS CIM 006</strong>：“上下文信息管理（CIM）；NGSI-LD 信息模型”。</li>
+<li>[i.7] <strong>ETSI GR CIM 048</strong>：“上下文信息管理（CIM）；使用 NGSI-LD 处理数据目录和数据服务”。</li>
+<li>[i.8] <strong>DCAT-AP 3.0.1 配置文件</strong>。</li>
+<li>[i.9] ETSI TS 104 414：“数据解决方案（DATA）；本体网络服务器 - 功能接口与架构规范”。</li>
+<li>[i.10] ETSI TS 104 415：“数据解决方案（DATA）；物联网本体网络服务器 - 用户界面与用例”。</li>
+<li>[i.11] ETSI TR 104 416：“数据解决方案（DATA）；物联网本体网络服务器 - 安全、部署与支持”。</li>
+</ul>
+<h1>3 术语、符号和缩略语定义</h1>
+<h2>3.1 术语</h2>
+<p>就本文档而言，适用以下术语：</p>
+<p><strong>ACME CSE</strong>：用于教育的开源CSE中间件</p>
+<p><strong>互联产品</strong>：获取、生成或收集有关其使用或环境的数据，并且能够通过电子通信服务、物理连接或设备端访问传输产品数据的物品，且其主要功能不是代表用户以外的任何方存储、处理或传输数据</p>
+<p><strong>数据持有者</strong>：根据欧盟数据法案 [i.2]、适用的欧盟法律或依照欧盟法律通过的国家立法，有权或有义务使用并提供数据的自然人或法人，包括在合同约定的情况下，提供其在提供相关服务期间检索或生成的产品数据或相关服务数据</p></div></div></div><div class="page-pair" id="page-8"><div class="side left"><span class="page-badge">P8</span><img class="orig" src="pages/page_0008.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译8</span><div class="translation-content"><h1>ETSI TR 104 410 V1.1.1 (2025-10)</h1>
+<p><strong>数据处理服务：</strong> 提供给客户的数字服务，使客户能够普遍且按需通过网络访问集中式、分布式或高度分布式特性的共享可配置、可扩展和弹性计算资源池，这些资源可以在最少的管理工作或服务提供商干预下被快速配置和释放。</p>
+<p><strong>数据接收方：</strong> 出于与该自然人的贸易、商业、手工业或职业相关的目的而行事的自然人或法人，而非联网产品或相关服务的用户，数据持有者向其提供数据，包括应用户向数据持有者提出的请求或根据欧盟法律或根据欧盟法律制定的国家立法下的法律义务而提供数据的第三方。</p>
+<p><strong>欧盟数据法案：</strong> 欧洲议会和欧盟理事会2023年12月13日关于公平访问和使用数据协调规则并修订第2017/2394号法规和第2020/1828号指令的（欧盟）2023/2854号法规（数据法案）[i.2]</p>
+<p><strong>GeoDCAT-AP：</strong> DCAT-AP用于表示地理元数据的扩展。</p>
+<p><strong>公共部门机构：</strong> 成员国的国家、地区或地方当局以及受成员国公法管辖的机构，或由一个或多个此类当局或一个或多个此类机构组成的协会。</p>
+<p><strong>智能合约：</strong> 用于自动执行协议或其部分内容的计算机程序，使用一系列电子数据记录并确保其完整性和按时间顺序排列的准确性。</p>
+<p><strong>SReq：</strong> 关于欧洲可信数据框架，向欧洲标准化委员会（CEN）、欧洲电工标准化委员会（CENELEC）和欧洲电信标准化协会（ETSI）发出的标准化请求 [i.3]。</p>
+<h2>3.2 符号</h2>
+<p>无。</p>
+<h2>3.3 缩略语</h2>
+<p>就本文件而言，适用以下缩略语：</p>
+<ul>
+<li>AI – 人工智能</li>
+<li>API – 应用程序编程接口</li>
+<li>CEN – 欧洲标准化委员会</li>
+<li>CENELEC – 欧洲电工标准化委员会</li>
+<li>CR – 变更请求</li>
+<li>DCAT – 数据目录词汇表</li>
+<li>DCAT-AP – 数据目录词汇表应用配置文件</li>
+<li>DSSC – 数据空间支持中心</li>
+<li>ETSI – 欧洲电信标准化协会</li>
+<li>EU – 欧盟</li>
+<li>GDPR – 通用数据保护条例</li>
+<li>HTTP – 超文本传输协议</li>
+<li>IoT – 物联网</li>
+<li>JSON – JavaScript对象表示法</li>
+<li>KPI – 关键绩效指标</li>
+<li>LLM – 大语言模型</li>
+<li>MCP – 模型上下文协议</li>
+<li>MQTT – 消息队列遥测传输</li>
+<li>NGSI-LD – 下一代服务接口-链接数据</li>
+<li>RDF – 资源描述框架</li>
+<li>SAREF – 智能应用参考本体</li>
+<li>SReq – 标准化请求</li>
+<li>TR – 技术报告</li>
+<li>W3C® – 万维网联盟</li>
+<li>Web – 万维网</li>
+</ul>
+<p>ETSI</p></div></div></div><div class="page-pair" id="page-9"><div class="side left"><span class="page-badge">P9</span><img class="orig" src="pages/page_0009.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译9</span><div class="translation-content"><h1>4 oneM2M</h1>
+<h2>4.1 引言</h2>
+<p>本条款概述了 ETSI TR 104 409 [i.1] 中强调的关于 oneM2M 如何满足《欧盟数据法案》[i.2] 的研究结果，特别参考了第33条及欧盟标准化要求 [i.3]。该概述为后续各子条款的内容提供了指导。</p>
+<h2>4.2 直接使用以满足《欧盟数据法案》和标准化要求</h2>
+<p>oneM2M 现有版本即可满足标准化要求 [i.3] 的很大一部分，特别是在以下领域：</p>
+<ul>
+<li><strong>通用框架与架构：</strong></li>
+<li>oneM2M 提供了一个综合性的互操作性框架，旨在实现跨各种协议和数据模型的无缝通信。</li>
+<li>
+<p>它支持一个可集成到多样化硬件和软件系统中的服务层（得益于其在物联网领域的积累，这也包括对设备的访问）。</p>
+</li>
+<li>
+<p><strong>术语、概念与机制：</strong></p>
+</li>
+<li>
+<p>oneM2M 规范明确定义了：</p>
+<ul>
+<li>术语（例如“应用实体”、“通用服务实体”）。</li>
+<li>架构概念（例如分层资源结构）。</li>
+<li>用于数据共享、访问控制和互操作性的机制。</li>
+<li>oneM2M 在设计上支持数据共享。支持 API 查询，包括简单查询和基于语义的查询，同时也支持分布式环境下的查询。</li>
+<li>oneM2M 在设计上支持分布式架构。</li>
+<li>得益于其作为物联网平台的积累，对设备的访问是其原生功能。</li>
+</ul>
+</li>
+<li>
+<p><strong>互操作性要求：</strong></p>
+</li>
+<li>数据共享与 API 访问：完整规定了协议（HTTP、MQTT等）和 RESTful API，用于自动数据传输。</li>
+<li>oneM2M 规定了互操作性机制，允许与其他 oneM2M 实例及非 oneM2M 系统进行数据交换，同时保障数据安全和访问权限。</li>
+<li>它支持 API 查询，包括简单查询和基于语义的查询，即使在分布式环境下也是如此。</li>
+<li>
+<p>分布式架构：对物联网设备和跨平台数据交换的原生支持。</p>
+</li>
+<li>
+<p><strong>语义资产的实现框架：</strong></p>
+</li>
+<li>对语义有良好的支持，包括本体（例如 SAREF 及自定义本体）的存储、管理和发现。</li>
+<li>机器可读数据：资源以 JSON 表示，支持语义标注。</li>
+<li>
+<p>它提供了基于语义描述和内容来发现资源的能力。</p>
+</li>
+<li>
+<p><strong>可信度要求：</strong></p>
+</li>
+<li>oneM2M 提供了高级的细粒度访问控制，结合了角色、令牌、身份验证、基于时间的限制和基于位置的条件。</li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-10"><div class="side left"><span class="page-badge">P10</span><img class="orig" src="pages/page_0010.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译10</span><div class="translation-content"><ul>
+<li>它能够指定复杂的访问控制策略，以应对要求严苛的场景。</li>
+<li>考虑到 GDPR 及世界其他地区的类似法规，提供了同意管理支持。</li>
+<li>数据完整性：通过版本控制（“容器实例”）来追踪变更。</li>
+<li>许可证管理：为数据共享进行明确指定。</li>
+</ul>
+<p>因此，oneM2M 可以为实施 DSSC Blueprint 意义上的“服务”提供一个坚实的框架，特别是在技术构建模块的语境下。</p>
+<p>该 Blueprint 认为，不同数据空间的服务可能存在很大差异，特别是由于各个垂直应用领域可能会使用特定的协议。因此，该 Blueprint 仅引用了相关示例，并未 endorse 任何单一的特定解决方案。</p>
+<p>oneM2M 采用了不同的方法，即它假设大多数用例都可以通过使用单一框架来解决。</p>
+<p>即使在特定垂直行业已确立了统一协议/数据布局的情况下，也明确规划了一条处理途径（通过使用 Application Entities）。这样一来，适应新垂直领域所需的工作量被降至最低，并且清晰地限制在实现该平台的软件中易于识别的特定部分。</p>
+<p>Application Entities 遵循规范明确的 API，通过消息与 oneM2M 核心交换数据和信息。这种方法使得实现 Application Entity 的代码与 oneM2M 核心的代码相互独立：这样就可以利用现有/已确立用例的现有库，并且对所使用的编程语言没有任何限制。</p>
+<p>这是其设计初衷，旨在尽可能实现复用，避免每次都重复造轮子。</p>
+<h2>4.3 潜在的改进</h2>
+<p>在某些方面，oneM2M 仍存在进一步改进的空间（相关工作可能已在进行中，以解决部分上述改进）：</p>
+<ul>
+<li><strong>主目录：</strong></li>
+<li>oneM2M 未提供用于列出可用数据的单一主目录。考虑到服务、应用及相关数据集的潜在规模和极大多样性，oneM2M 提供了发现应用及相关数据的高级功能，以便可以轻松地将数据目录作为 oneM2M 服务来构建。</li>
+<li>另一项最近批准的工作项，要求研究并规范 oneM2M 与 Model Context Protocol (MCP) 之间的互操作。</li>
+<li>
+<p>这提供了一种替代方法，与 LLMs 和 Agentic AI 的现代发展趋势相契合。但同时也将面临挑战，尤其是在平衡 AI 的（通常是贪婪的）访问需求与 oneM2M 规范所允许的访问控制粒度方面。</p>
+</li>
+<li>
+<p><strong>数据收集方法、数据质量与不确定性：</strong></p>
+</li>
+<li>oneM2M 规范仅保证数字实体之间数据项的正确处理和传输。</li>
+<li>其中隐含了一个假设，即数据质量的评估要么留给人类参与者（他们了解数据的质量及相关收集方法），要么留给自动化工具（例如，它们可以根据给定的 KPIs 评估与质量相关的信息）。</li>
+<li>oneM2M 社区可以考虑的一项潜在改进，是定义一种标准化方式，向数据空间的参与者传达有关特定数据项质量的信息。</li>
+<li>类似的考虑可能也适用于诸如数据空间成熟度的 KPIs 或报告结构等概念。</li>
+</ul></div></div></div><div class="page-pair" id="page-11"><div class="side left"><span class="page-badge">P11</span><img class="orig" src="pages/page_0011.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译11</span><div class="translation-content"><h1>11</h1>
+<p><strong>ETSI TR 104 410 V1.1.1 (2025-10)</strong></p>
+<ul>
+<li>数据事务的可审计性：</li>
+<li>oneM2M为用户提供了一种数据版本控制机制（即任何资源的所谓“内容实例”在oneM2M术语中均保持可用，并且用户在访问控制策略的允许下可以访问它们）。</li>
+<li>对该方案的一个可能改进是，将导致此类变更发生的参与者相关方面的记录进行标准化。通过这种方式，就有可能确保在给定数据空间中操作的参与者具有完全的可追溯问责性。此类功能可以根据所要求的可追溯问责程度进行分级，从无需记录、记录导致数据变更的参与者，直到在最严格的要求下记录仅访问过任何资源的参与者。</li>
+</ul>
+<h2>4.4 补充指南</h2>
+<p>ETSI TR 104 409 [i.1]的第6.1.1条和第6.1.2条解释了oneM2M不仅仅是一个物联网平台的规范，并指出它非常适合支持数据空间。</p>
+<p>然而，这些能力目前并未在<strong>oneM2M.org</strong>网站上展示。</p>
+<p>一个可能的改进是扩充网站内容以反映这些考量。</p>
+<p>oneM2M规范在本质上是技术性的，描述了API、管理信息的机制等。目前有关于规范实施和使用的指南及最佳实践，但它们目前面向的是技术用户。</p>
+<p>为了更好地满足SReq [i.3]中的部分要求，可以提供补充指南，以所有潜在利益相关方都能理解的实用、非法律语言进行表述。</p>
+<p>此类补充指南不仅应涵盖符合oneM2M的框架如何被实施/部署，还应解释oneM2M功能如何映射到SReq [i.3]的要求，包括满足特定领域（非监管）要求的方式。</p>
+<hr />
+<h1>5 SAREF</h1>
+<h2>5.1 引言</h2>
+<p>ETSI TR 104 409 [i.1]针对SAREF方法如何满足《欧盟数据法案》[i.2]进行了分析，特别是参考了第33条和《欧盟标准化请求》[i.3]。有两个主要方面使得SAREF相比于《欧盟数据法案》[i.2]具有良好定位。首先是SAREF方法在SReq [i.3]中被提及，作为实现数据互操作性的优秀范例。这一点为采用SAREF方法构建数据存储库并使其符合SReq [i.3]铺平了道路。其次是关于SAREF方法的结构，即一套包含每个元素描述及具体规范示例的技术规范。这些规范的高质量使得独立开发者能够开发出符合要求的实现。作为规范的一部分，所使用的术语、概念和机制均有清晰规定。</p>
+<p>第5.2条描述了SAREF方法的影响，涉及其如果按原样使用时目前对《欧盟数据法案》[i.2]的符合程度。而第5.3条则描述了为提高SAREF方法的符合性水平以使其完全符合《欧盟数据法案》[i.2]和欧盟SReq [i.3]而应采取的一系列行动。</p>
+<h2>5.2 使用SAREF以满足《欧盟数据法案》和SReq</h2>
+<p>本条内容参考的是本文档撰写之日发布的SAREF版本。SAREF的任何后续更新可能会影响下文所提供内容的有效性。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-12"><div class="side left"><span class="page-badge">P12</span><img class="orig" src="pages/page_0012.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译12</span><div class="translation-content"><h1>12</h1>
+<p><strong>ETSI TR 104 410 V1.1.1 (2025-10)</strong></p>
+<p>SAREF方法在ETSI EN 303 760 [i.5]中进行了描述，其中提供了一系列以结果为导向的高层级规定，介绍了如何使用SAREF方法来为物联网智能应用赋予语义互操作性。通过ETSI EN 303 760 [i.5]中描述的方法，可以为所有参与物联网智能应用和产品开发与制造的各方提供指导，使其符合SAREF框架从而实现互操作。这些规定为组织和企业提供了灵活性，使其能够创新并实施适合其产品和应用的、符合SAREF的语义互操作性解决方案。事实上，通过采用所描述的方法，生成的数据集完全满足以下SReq [i.3]的要求：</p>
+<ul>
+<li>欧盟数据法案 [i.2] 第33条第1款;</li>
+<li>可信数据交易协调标准 - 第1部分：术语、概念和机制;</li>
+<li>可信数据交易协调标准 - 第2部分：可信性要求;</li>
+<li>语义资产实施框架的技术规范;</li>
+<li>内部数据治理质量框架的欧洲标准;</li>
+</ul>
+<p>并部分满足：</p>
+<ul>
+<li>欧盟数据法案 [i.2] 第33条第1款;</li>
+<li>可信数据交易协调标准 - 第3部分：互操作性要求。</li>
+</ul>
+<p>特别是，SAREF方法完全符合可访问性要求。这使得所创建的数据集能够反过来完全符合SReq [i.3]。事实上，通过采用SAREF方法，可以使用RDF Turtle语言（W3C®推荐的一种机器可读格式）来发布数据集。这样，就可以清晰地理解使用SAREF方法构建的数据集结构。</p>
+<p>在当前版本中使用SAREF方法在完全满足SReq [i.3]之前仍存在一些空白。第5.3条提供了改进SAREF方法的可能行动列表。</p>
+<h2>5.3 潜在改进</h2>
+<p>本条提供了一组改进SAREF方法应考虑的行动，并提及了可能使SAREF生态系统完全符合欧盟数据法案 [i.2]和SReq [i.3]的潜在资产。具体而言，可以实施三项可行的行动来提升对SReq [i.3]的满足程度。</p>
+<p>SReq [i.3]明确要求依赖现有社区和成熟的规范，特别是<strong>DCAT-AP</strong>及其一些扩展。因此，DCAT-AP旨在作为数据集和目录元数据的基线方法，而SAREF可以提供领域特定的语义来丰富DCAT-AP描述。</p>
+<p>首先，SAREF方法确保了对描述资源的元数据目录的管理。欧盟SReq推荐的词汇表是DCAT-AP [i.8]及一些现有的扩展。通过DCAT-AP，可以为使用SAREF方法构建的每个数据集生成DCAT-AP扩展或映射。这一新的应用配置文件允许提供描述此类数据集的元数据，使其符合SReq [i.3]。事实上，目前使用SAREF方法构建的数据集一方面配备了来自RDF语言的一些描述符。但另一方面，每个数据集并未关联提供SReq [i.3]所需所有必要信息（例如数据质量描述符）的数据表。为满足这一要求，有必要将DCAT-AP扩展的管理集成到SAREF方法中。这样，数据结构、数据格式、词汇表、分类方案、分类法和代码列表将以公开可用且与其他数据空间一致的方式进行描述，从而允许在欧洲共同数据空间目录中发布基于SAREF的数据集，并确保跨领域互操作性。</p>
+<p>其次，提供基于SAREF的查询端点。实例化SAREF方法的本体可通过专用门户下载。然而，目前仍然缺少一个端点来查询使用SAREF方法构建的数据集（即实例化SAREF本体的数据集），以提取有关其结构和内容的知识。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-13"><div class="side left"><span class="page-badge">P13</span><img class="orig" src="pages/page_0013.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译13</span><div class="translation-content"><h1>6 NGSI-LD</h1>
+<h2>6.1 引言</h2>
+<p>ETSI TR 104 409 [i.1] 提供了一项分析，说明了 NGSI-LD 的哪些组件符合《欧盟数据法案》[i.2] 的要求，特别参考了第 33 条及《欧盟标准化请求》[i.3]。NGSI-LD [i.6] 是用于发布、查询和订阅上下文信息的信息模型和 API。它支持在智慧城市、智慧工业和数字孪生等多个领域进行结构化的信息共享。NGSI-LD 信息模型将上下文信息表示为具有属性及与其他实体关系的实体。它派生自属性图，其语义在 RDF 和语义网框架的基础上进行了正式定义。</p>
+<p>主要有两个方面使得 NGSI-LD 与《欧盟数据法案》[i.2] 保持一致。第一个方面是，使用 NGSI-LD 可以通过一组元数据来描述数据点和数据集，从而使这些信息可被访问。描述数据集的能力使 NGSI-LD 处于与 DCAT 相同的语义层面，从而使其符合 SReq [i.3] 的要求。第二个方面是 NGSI-LD 标准如何满足可访问性要求。这些规范提供了关于访问使用该标准存储的所有数据的机制的完整文档。NGSI-LD 还附带了一套开源的 Web 服务实现，可用于访问以 NGSI-LD 格式存储的数据集合。</p>
+<p>第 6.2 节描述了 NGSI-LD 的影响，涉及其按原样使用时当前对《欧盟数据法案》[i.2] 的符合程度。而第 6.3 节则描述了为提高 NGSI-LD 的符合性水平以使其完全符合《欧盟数据法案》[i.2] 和《欧盟标准化请求》[i.3] 而应采取的一系列行动。</p>
+<h2>6.2 使用 NGSI-LD 满足《欧盟数据法案》和 SReq</h2>
+<p>本节内容涉及本文档编写日期时发布的 NGSI-LD 版本。NGSI-LD 的任何后续更新可能会影响下文所提供内容的有效性。</p>
+<p>NGSI-LD 规范在 [i.6] 中进行了描述，其中提供了关于如何使用 NGSI-LD 在一组以高层级结果为导向的条款中为物联网智慧应用授予语义互操作性的良好实践。通过 [i.6] 中描述的规范，可以为参与物联网智慧应用和产品开发与制造的所有各方提供指导，帮助其进行制造。这些条款赋予组织和公司灵活性，使其能够创新并实施符合 NGSI-LD 的语义互操作性解决方案，以适用于其产品和应用。实际上，通过采用所描述的方法，生成的数据集完全满足 SReq [i.3] 的以下方面：</p>
+<ul>
+<li>《欧盟数据法案》[i.2] 第 33 条第 1 款第 项；</li>
+<li>《欧盟数据法案》[i.2] 第 33 条第 3 款和第 8 款；</li>
+<li>关于可信数据交易的协调标准 - 第 2 部分：可信度要求；</li>
+<li>关于数据目录实现框架的技术规范；</li>
+</ul>
+<p>并部分满足：</p>
+<ul>
+<li>《欧盟数据法案》[i.2] 第 33 条第 1 款第 项；</li>
+<li>关于可信数据交易的协调标准 - 第 1 部分：术语、概念和机制；</li>
+<li>关于可信数据交易的协调标准 - 第 3 部分：互操作性要求；</li>
+</ul></div></div></div><div class="page-pair" id="page-14"><div class="side left"><span class="page-badge">P14</span><img class="orig" src="pages/page_0014.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译14</span><div class="translation-content"><h1>14</h1>
+<p><strong>ETSI TR 104 410 V1.1.1 (2025-10)</strong></p>
+<ul>
+<li>关于语义资产实现框架的技术规范；  </li>
+<li>关于内部数据治理质量框架的欧洲标准。</li>
+</ul>
+<p>NGSI-LD 当前版本的使用在完全满足 SReq [i.3] 之前仍存在一些空白。第 6.3 条提供了一系列可能改进 NGSI-LD 的行动。</p>
+<p>该领域的一个关键进展是 ETSI GR CIM 048 [i.7]，它提供了 NGSI-LD 和 DCAT-AP 之间的详细映射。该映射展示了实体级别的 NGSI-LD 标注如何系统性地表达在符合 DCAT-AP 的元数据记录中，从而将数据集语义与 SReq [i.3] 规定的目录级要求相衔接，确保可发现性。</p>
+<h2>6.3 潜在改进</h2>
+<p>本条提供了一组应予以考虑以改进 NGSI-LD 的行动，并提及了可能使 NGSI-LD 完全符合欧盟数据法案 [i.2] 和 SReq [i.3] 的相关资产。</p>
+<p>在上一条中曾提到，NGSI-LD 通过以机器可读格式包含有关其内容、使用限制和许可证的信息，满足可访问性要求，以使接收方能够查找、访问和使用数据。关于数据收集方法、数据质量和不确定性方面的相关信息，在 NGSI-LD 的情况下不适用，因为它被定义为用于标注已收集数据的词汇表。因此，此类验证应由使用 NGSI-LD 词汇表标注的数据集创建者负责。</p>
+<p>NGSI-LD 信息模型由一项规范组成。其质量使得独立开发者能够开发出合规的实现。作为规范的一部分，所使用的术语、概念和机制都有明确规定。这些有助于定义 NGSI-LD 可以覆盖的 SReq [i.3] 子集。关于术语规范的特定要求，NGSI-LD 规范在构建符合 SReq [i.3] 的资产方面发挥着驱动作用。因此，适当采用 NGSI-LD 规范将允许在构建新数据资源时满足此要求提到的所有方面。</p>
+<p>最后，关于评估 NGSI-LD 规范成熟度和互操作性的要求，NGSI-LD 也无法满足，因为欧洲共同数据空间内的评估程序仍在开发中。</p>
+<hr />
+<h1>7 oneM2M、SAREF 和 NGSI-LD 协同以实现欧盟数据法案和 SReq</h1>
+<p>前几条描述了每个单一资产如何实现 SReq [i.3]。本条提供了关于它们之间的相互作用如何缓解当前空白的见解和建议。</p>
+<p>首先，oneM2M 和 SAREF 之间的协同可以满足 SReq [i.3] 提出的有关语义各个方面的要求。特别是数据标签管理方面，因为 SAREF 提供了描述数据语义含义的方法，而 oneM2M 提供了实际数据。这比仅仅声称 oneM2M 允许加载（多个）本体并执行标签和查询要更为具体。事实上，在这种协同的情况下，这一方面变得更加具体。</p>
+<p>其次，oneM2M 和 NGSI-LD 的协同可以为 oneM2M 数据集配备轻量级语义索引，从而促进由 oneM2M 管理的数据的可发现性。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-15"><div class="side left"><span class="page-badge">P15</span><img class="orig" src="pages/page_0015.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译15</span><div class="translation-content"><h1>8 结论</h1>
+<p>本文件提供了一套指南，可指导在符合欧盟数据法案 [i.2] 的数据空间实施背景下，与 oneM2M、SAREF 和 NGSI-LD 使用相关的未来活动。</p>
+<p>对于每项资产，报告了 SReq [i.3] 中哪些要求已经满足，以及可以采取哪些措施来填补当前缺口。当然，考虑到每项资产的性质及其目的，SReq [i.3] 的所有方面并非都能实现（例如，利用 CEN/CENELEC 在数据集质量方面正在开展的工作成果，为 SAREF 方法论配备此类能力）。</p>
+<p>最后，本文件分析了 oneM2M、SAREF 和 NGSI-LD 之间的相互作用如何提高 SReq [i.3] 的满足程度。</p>
+<p><strong>ETSI</strong></p>
+<p>15<br />
+ETSI TR 104 410 V1.1.1 (2025-10)</p></div></div></div><div class="page-pair" id="page-16"><div class="side left"><span class="page-badge">P16</span><img class="orig" src="pages/page_0016.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译16</span><div class="translation-content"><h1>附录 A：</h1>
+<h2>变更历史</h2>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>版本</th>
+<th>变更信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>23.04.25</td>
+<td>V0.0.1</td>
+<td>初稿的初始结构，包含所有标题以及关于各条款预期内容的描述</td>
+</tr>
+<tr>
+<td>24.04.25</td>
+<td>V0.1.0</td>
+<td>提交给 TC DATA 供其接受作为进一步起草基础的初稿</td>
+</tr>
+<tr>
+<td>29.08.25</td>
+<td>V0.2.0</td>
+<td>提交供批准的最终草案 V0.2.0</td>
+</tr>
+<tr>
+<td>15.09.25</td>
+<td>V0.2.2</td>
+<td>纳入在 V0.2.0 远程共识阶段期间收到的意见</td>
+</tr>
+<tr>
+<td>06.10.25</td>
+<td>V0.2.2</td>
+<td>纳入收到的进一步意见</td>
+</tr>
+</tbody>
+</table>
+<p><strong>ETSI TR 104 410 V1.1.1 (2025-10)</strong><br />
+<strong>16</strong><br />
+<strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-17"><div class="side left"><span class="page-badge">P17</span><img class="orig" src="pages/page_0017.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译17</span><div class="translation-content"><h1>历史</h1>
+<h2>文档历史</h2>
+<table>
+<thead>
+<tr>
+<th>V1.1.1</th>
+<th>2025年10月</th>
+<th>发布</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>ETSI TR 104 410 V1.1.1 (2025-10)</strong></p>
+<p><strong>ETSI</strong></p>
+<p>17</p></div></div></div><script>document.querySelectorAll(".side.left img.orig").forEach(i=>i.addEventListener("click",function(){this.style.maxWidth=this.style.maxWidth==="none"?"100%":"none"}))</script></body></html>

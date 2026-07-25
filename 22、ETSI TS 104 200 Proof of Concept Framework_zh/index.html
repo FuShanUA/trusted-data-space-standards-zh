@@ -1,0 +1,780 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>22、ETSI TS 104 200 Proof of Concept Framework</title><style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,'PingFang SC',sans-serif;background:#1a1a1a}.toolbar{position:fixed;top:0;left:0;right:0;z-index:1000;background:#222;color:#eee;padding:8px 20px;display:flex;gap:16px;font-size:13px;border-bottom:1px solid #444}.toolbar a{color:#6cf;text-decoration:none}.page-pair{display:flex;min-height:calc(100vh-40px);border-bottom:1px solid #333}.side{width:50%;position:relative}.side.left{background:#2a2a2a;overflow:hidden;display:flex;align-items:flex-start;justify-content:center}.side.right{background:#fafafa;overflow-y:auto}.side.left img.orig{max-width:100%;height:auto;display:block;cursor:zoom-in}.page-badge{position:absolute;top:8px;left:8px;z-index:10;background:rgba(0,0,0,.7);color:#fff;padding:3px 10px;border-radius:4px;font-size:12px}.page-badge.right{background:rgba(0,100,200,.85)}.translation-content{padding:24px 28px;font-size:14px;line-height:1.9;color:#222}.translation-content h1{font-size:20px;margin-top:1.2em;border-left:4px solid #06c;padding-left:10px}.translation-content h2{font-size:17px;margin-top:1em}.translation-content h3{font-size:15px;margin-top:.8em}.translation-content p{margin-bottom:.6em}.translation-content ul,.translation-content ol{margin-left:1.8em;margin-bottom:.6em}.translation-content li{margin-bottom:.2em}.translation-content table{border-collapse:collapse;width:100%;margin:12px 0;font-size:13px}.translation-content th,.translation-content td{border:1px solid #ccc;padding:6px 10px}.translation-content th{background:#e8e8e8}.translation-content strong{font-weight:600}@media print{.toolbar{display:none}.page-pair{page-break-after:always;min-height:auto}.side.left{background:#fff}.side.right{overflow:visible}}@media(max-width:768px){.page-pair{flex-direction:column}.side{width:100%}}</style></head><body><div class="toolbar"><a href="../index.html">← 目录</a><span>22、ETSI TS 104 200 Proof of Concept Framework</span></div><div style="height:40px"></div><div class="page-pair" id="page-1"><div class="side left"><span class="page-badge">P1</span><img class="orig" src="pages/page_0001.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译1</span><div class="translation-content"><h1>ETSI TS 104 200 v1.1.1 (2025-11)</h1>
+<h2>技术规范</h2>
+<h3>数据解决方案 (DATA);</h3>
+<p>概念验证框架</p></div></div></div><div class="page-pair" id="page-2"><div class="side left"><span class="page-badge">P2</span><img class="orig" src="pages/page_0002.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译2</span><div class="translation-content"><h1>ETSI TS 104 200 V1.1.1 (2025-11)</h1>
+<hr />
+<h2>参考编号</h2>
+<p>DTS/DATA-00104200</p>
+<h2>关键词</h2>
+<p>互操作性，概念验证，测试</p>
+<hr />
+<h3>ETSI</h3>
+<p>650 Route des Lucioles<br />
+F-06921 Sophia Antipolis Cedex - 法国  </p>
+<p>电话：+33 4 92 94 42 00 传真：+33 4 93 65 47 16  </p>
+<p>Siret N° 348 623 562 00017 - APE 7112B<br />
+在<br />
+Grasse（06） Sous-Préfecture 注册的非营利性协会，注册号 w061004871</p>
+<hr />
+<h2>重要通知</h2>
+<p>本文档可从<br />
+<strong>ETSI Search &amp; Browse Standards</strong> 应用程序下载。</p>
+<p>本文档可提供电子版和/或印刷版。未经 ETSI 事先书面授权，不得修改任何电子版和/或印刷版本文档的内容。如这些版本和/或印刷版之间存在任何实际或看似差异，以在 <strong>ETSI deliver</strong> 仓库中以 PDF 格式公开提供的 ETSI 交付物版本为准。</p>
+<p>用户应注意，本文档可能会被修订或其状态可能发生变化，<br />
+此信息可在 <strong>Milestones listing</strong> 中获取。</p>
+<p>如发现本文档中存在错误，请将您的意见发送至<br />
+<strong>Committee Support Staff</strong> 下列出的相关部门。</p>
+<p>如发现本文档中存在安全漏洞，请通过我们的<br />
+<strong>Coordinated Vulnerability Disclosure (CVD)</strong> 计划进行报告。</p>
+<hr />
+<h2>免责声明与责任限制通知</h2>
+<p>本交付物中提供的信息仅面向具备相应经验程度、能够按照公认的工程或其他专业标准以及适用法规来理解并解释其内容的专业人士。</p>
+<p>不对任何产品和服务或供应商做出任何推荐，也不应暗示此类推荐。<br />
+不声明或保证本交付物在技术上是准确或充分的，或符合任何法律和/或政府规则和/或法规，此外，也不声明或保证其适销性或对任何特定用途的适用性，或不侵犯知识产权。<br />
+在任何情况下，ETSI 均不对利润损失或任何其他附带或后果性损害承担责任。</p>
+<p>本交付物中包含的任何软件均“按原样”提供，不附带任何明示或暗示的保证，包括但不限于适销性、特定用途适用性以及不侵犯知识产权的保证，且在任何情况下，对于因使用或无法使用该软件而引起或相关的任何损害（包括但不限于利润损失、业务中断、信息丢失或任何其他金钱损失），ETSI 概不承担责任。</p>
+<hr />
+<h2>版权声明</h2>
+<p>未经 ETSI 书面许可，不得以任何形式或任何方式（包括影印和微缩胶片）复制或利用本文档的任何部分。<br />
+未经 ETSI 书面授权，不得修改 PDF 版本的内容。<br />
+版权和上述限制适用于所有媒体的复制。</p>
+<p>© ETSI 2025。<br />
+保留所有权利。</p>
+<hr />
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-3"><div class="side left"><span class="page-badge">P3</span><img class="orig" src="pages/page_0003.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译3</span><div class="translation-content"><h1>目录</h1>
+<ul>
+<li>知识产权 5</li>
+<li>前言 5</li>
+<li>情态动词术语 5</li>
+<li>执行摘要 5</li>
+<li>引言 5</li>
+<li>1 范围 6</li>
+<li>2 规范性引用文件 6</li>
+<li>2.1 规范性引用文件 6</li>
+<li>2.2 资料性引用文件 6</li>
+<li>3 术语、符号和缩略语定义 6</li>
+<li>3.1 术语 6</li>
+<li>3.2 符号 7</li>
+<li>3.3 缩略语 7</li>
+<li>4 TC DATA PoC框架 7</li>
+<li>4.1 依据 7</li>
+<li>4.2 PoC征集 7</li>
+<li>4.3 TC DATA PoC提案提交 8</li>
+<li>4.4 TC DATA PoC提案评审 8<ul>
+<li>4.4.1 总体要求 8</li>
+<li>4.4.2 已接受的TC DATA PoC提案 8</li>
+<li>4.4.3 已拒绝的TC DATA PoC提案 8</li>
+</ul>
+</li>
+<li>4.5 TC DATA PoC提案接受标准 9</li>
+<li>4.6 TC DATA PoC报告 10</li>
+<li>5 PoC内的总体角色与活动 11</li>
+<li>5.1 总体要求 11</li>
+<li>5.2 ETSI CTI角色 11</li>
+<li>5.3 其他角色与职责 11</li>
+<li>5.4 PoC活动流程 12</li>
+<li><strong>附录A（规范性）：</strong> TC DATA - PoC提案模板 13</li>
+<li>A.1 PoC项目详情 13<ul>
+<li>A.1.1 PoC项目 13</li>
+<li>A.1.2 PoC团队成员 13</li>
+<li>A.1.3 PoC项目范围 13</li>
+<li>A.1.3.1 PoC目标 13</li>
+<li>A.1.3.2 PoC主题 13</li>
+<li>A.1.3.3 范围内的其他主题 14</li>
+<li>A.1.4 PoC项目阶段/里程碑 14</li>
+<li>A.1.5 补充详情 14</li>
+</ul>
+</li>
+<li>A.2 PoC技术详情 14<ul>
+<li>A.2.1 PoC概述 14</li>
+<li>A.2.2 PoC架构 14</li>
+<li>A.2.3 PoC成功标准 15</li>
+<li>A.2.4 补充信息 15</li>
+</ul>
+</li>
+<li><strong>附录B（规范性）：</strong> TC DATA PoC报告模板 16</li>
+<li>B.1 总体要求 16</li>
+<li>B.2 TC DATA PoC报告 16<ul>
+<li>B.2.1 PoC项目完成状态 16</li>
+<li>B.2.2 TC DATA PoC项目参与者 16</li>
+</ul>
+</li>
+</ul>
+<p>ETSI</p></div></div></div><div class="page-pair" id="page-4"><div class="side left"><span class="page-badge">P4</span><img class="orig" src="pages/page_0004.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译4</span><div class="translation-content"><h1>ETSI TS 104 200 V1.1.1 (2025-11)</h1>
+<ul>
+<li>B.2.3 PoC事件发生确认.......................................................16</li>
+<li>B.2.4 PoC目标状态报告..............................................................................17</li>
+<li>B.2.5 从第三方收到的PoC反馈（可选）.................................17</li>
+<li>B.3 TC DATA PoC技术报告（可选）...................................................17</li>
+<li>B.3.1 概述.....................................................................................................17</li>
+<li>B.3.2 PoC对TC DATA的贡献...............................................................17</li>
+<li>B.3.3 在TC DATA标准化中识别的差距....................................17</li>
+<li>B.3.4 PoC建议的行动项.....................................................................18</li>
+<li>B.3.5 给TC DATA的补充信息..........................................................18</li>
+<li>B.3.6 给网络运营商和服务提供商的补充信息 ...........18</li>
+<li>历史................................................................................................................19</li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-5"><div class="side left"><span class="page-badge">P5</span><img class="orig" src="pages/page_0005.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译5</span><div class="translation-content"><h1>知识产权</h1>
+<h2>必要专利</h2>
+<p>可能已向ETSI声明了与规范性交付物必要或潜在必要的知识产权。与这些必要知识产权相关的声明（如果有）已对<strong>ETSI成员及非成员</strong>公开，可在ETSI SR 000 314：《知识产权（IPR）；就ETSI标准向ETSI通知的必要或潜在必要的知识产权》中找到，该文件可从ETSI秘书处获取。最新更新可在<a href="https://www.etsi.org/ipr">ETSI IPR在线数据库</a>中获取。</p>
+<p>根据包括ETSI IPR政策在内的ETSI指令，ETSI未进行有关知识产权必要性的调查，包括知识产权检索。对于ETSI SR 000 314（或ETSI Web服务器上的更新）中未提及的其他知识产权，无法保证其是否存在、可能存在或可能成为本文件所必需的知识产权。</p>
+<h2>商标</h2>
+<p>本文件可能包含由其所有者声明和/或注册的商标和/或商号。ETSI对这些商标不主张任何所有权（被指明为ETSI财产的除外），且未授予任何使用或复制任何商标和/或商号的权利。本文件中提及这些商标不构成ETSI对与这些商标相关的产品、服务或组织的认可。</p>
+<p><strong>DECT™</strong>、<strong>PLUGTEST™</strong>、<strong>UMTS™</strong>和ETSI标志是为ETSI成员利益而注册的ETSI商标。<strong>3GPP™</strong>、<strong>LTE™</strong>和<strong>5G™</strong>标志是为ETSI成员及3GPP组织合作伙伴利益而注册的ETSI商标。<strong>oneM2M™</strong>标志是为ETSI成员及oneM2M合作伙伴利益而注册的ETSI商标。<strong>GSM®</strong>及GSM标志是由GSM协会注册并拥有的商标。</p>
+<h1>前言</h1>
+<p>本技术规范（TS）由ETSI技术委员会数据解决方案（DATA）制定。</p>
+<h1>情态动词术语</h1>
+<p>在本文件中，"shall"、"shall not"、"should"、"should not"、"may"、"need not"、"will"、"will not"、"can"和"cannot"应按照<a href="https://www.etsi.org/drafting-rules">ETSI起草规则</a>（表达规定的动词形式）第3.2条的描述进行解释。</p>
+<p>在ETSI交付物中不允许使用"<strong>must</strong>"和"<strong>must not</strong>"，除非用于直接引用。</p>
+<h1>执行摘要</h1>
+<p>本文件说明了如何推进概念验证项目。概念验证项目团队的知识产权属于团队内部，ETSI或ETSI成员不作要求。</p>
+<h1>引言</h1>
+<p>本文件规定了如何提出、报告进展及完成概念验证项目。各条款详述了流程以及何时向何人发送电子邮件。第4条为TC DATA PoC框架。第5条规定了角色与职责。附录提供了提案和最终报告的模板，用于在报告启动和完成时使用。</p></div></div></div><div class="page-pair" id="page-6"><div class="side left"><span class="page-badge">P6</span><img class="orig" src="pages/page_0006.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译6</span><div class="translation-content"><h1>1 范围</h1>
+<p>本文件规定了一个框架，供ETSI TC DATA使用，以协调和促进概念验证公开演示，验证TC DATA开发的关键技术组件。</p>
+<p>概念验证的目标是通过整合不同参与方的组件，建立商业意识和信心，并鼓励开放生态系统的开发。</p>
+<h1>2 参考资料</h1>
+<h2>2.1 规范性参考资料</h2>
+<p>参考资料分为特定（以出版日期和/或版次号或版本号标识）或非特定。对于特定参考资料，仅引用的版本适用。对于非特定参考资料，引用文件的最新版本（包括任何修订）适用。</p>
+<p>在预期位置无法公开获取的引用文件，可在<a href="https://docbox.etsi.org">ETSI docbox</a>中查找。</p>
+<p><strong>注：</strong>虽然本条款中包含的任何超链接在出版时有效，但ETSI无法保证其长期有效。</p>
+<p>以下引用文件是应用本文件所必需的。</p>
+<p>不适用。</p>
+<h2>2.2 资料性参考资料</h2>
+<p>参考资料分为特定（以出版日期和/或版次号或版本号标识）或非特定。对于特定参考资料，仅引用的版本适用。对于非特定参考资料，引用文件的最新版本（包括任何修订）适用。</p>
+<p><strong>注：</strong>虽然本条款中包含的任何超链接在出版时有效，但ETSI无法保证其长期有效。</p>
+<p>以下引用文件可能对实施ETSI交付件或增进读者理解有帮助，但并非符合本文件所必需的。</p>
+<p>[i.1] <a href="https://www.etsi.org/directives">ETSI指令版本51（2025年6月）</a></p>
+<h1>3 术语、符号和缩略语的定义</h1>
+<h2>3.1 术语</h2>
+<p>就本文件而言，以下术语适用：</p>
+<p><strong>DATA PoC提案：</strong>PoC项目的初始描述，在PoC项目开始前作为贡献提交，供TC DATA审查和接受</p>
+<p><strong>注：</strong>见附录A。</p>
+<p><strong>DATA PoC报告：</strong>PoC项目结果和发现的详细描述，在PoC项目完成后提交一次</p>
+<p><strong>PoC演示目标：</strong>PoC团队打算演示的一个特定方面及其实现方式的详细描述</p></div></div></div><div class="page-pair" id="page-7"><div class="side left"><span class="page-badge">P7</span><img class="orig" src="pages/page_0007.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译7</span><div class="translation-content"><h1>7</h1>
+<p>ETSI TS 104 200 V1.1.1 (2025-11)</p>
+<p><strong>PoC项目：</strong> 旨在根据本文件所述框架执行PoC的活动</p>
+<p><strong>PoC评审团队：</strong> 负责管理PoC活动流程的实体</p>
+<p><strong>PoC场景报告：</strong> PoC演示目标的集合</p>
+<p>注：见附录B。</p>
+<p><strong>PoC团队：</strong> 参与PoC项目的组织</p>
+<h2>3.2 符号</h2>
+<p>无。</p>
+<h2>3.3 缩略语</h2>
+<p>就本文件而言，适用以下缩略语：</p>
+<ul>
+<li>AI – 人工智能</li>
+<li>API – 应用程序编程接口</li>
+<li>CTI – 测试与互操作性中心</li>
+<li>EU – 欧盟</li>
+<li>F2F – 面对面</li>
+<li>ICT – 信息计算技术</li>
+<li>IoT – 物联网</li>
+<li>LD – 低延迟</li>
+<li>NGSI – 下一代服务接口</li>
+<li>PoC – 概念验证</li>
+<li>SAREF – 智能家电参考本体</li>
+<li>SDG – 软件开发组</li>
+<li>TG – 技术组</li>
+<li>ToR – 职权范围</li>
+<li>vMME – 虚拟移动性管理实体</li>
+</ul>
+<hr />
+<h1>4 TC DATA PoC框架</h1>
+<h2>4.1 理由</h2>
+<p>TC DATA考虑的分布式解决方案包括信息计算技术（ICT）领域的数据基础设施、数据产品、数据访问服务和应用程序接口（API），供机器、人类及其虚拟代表使用。这些解决方案涵盖分布式数据处理的三个维度，即连接性（传输中的数据）、存储（静态数据）和计算（处理中的数据）。</p>
+<p>概念验证（PoC）是展示DATA解决方案作为可行技术的重要工具。PoC的结果可通过提供关于互操作性和其他技术挑战的反馈来指导TC DATA的工作。公开展示这些DATA解决方案概念将有助于建立对此DATA解决方案方法的商业意识和信心，并发展一个多元化、开放的DATA解决方案生态系统。单次PoC演示将影响其直接受众，而一系列成功的PoC累积起来将为DATA解决方案概念提供行业动力。</p>
+<p>PoC应采用DATA解决方案用例作为工作基线，并使用[i.1]应对其中的技术挑战和方法。</p>
+<h2>4.2 PoC征集</h2>
+<p>ETSI TC DATA在其存续期间征集PoC提案。详细信息将在ETSI TC DATA门户网站上公开提供。</p>
+<p>ETSI</p></div></div></div><div class="page-pair" id="page-8"><div class="side left"><span class="page-badge">P8</span><img class="orig" src="pages/page_0008.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译8</span><div class="translation-content"><h1>4.3 TC DATA PoC 提案提交</h1>
+<p>PoC团队的组建不在TC DATA的职责范围内。PoC团队应根据A.1条款中的TC DATA PoC提案模板准备TC DATA PoC提案，并可咨询TC DATA PoC审查团队以协助完成此项工作。PoC提案应作为一份贡献上传至ETSI门户提交给TC DATA，并且DATA解决方案PoC审查团队应将指向该贡献的链接发送至专用邮件分发列表'DATA@LIST.ETSI.ORG'，邮件主题需包含[TC DATA PoC Proposal]。</p>
+<h1>4.4 TC DATA PoC 提案审查</h1>
+<h2>4.4.1 概述</h2>
+<p>TC DATA解决方案PoC审查团队负责管理此TC DATA PoC流程。TC DATA解决方案PoC审查团队应收集并分发TC DATA PoC提案，并根据4.5条款的TC DATA PoC接受标准对提案进行审查后，宣布被接受的TC DATA PoC提案。ETSI测试与互操作性中心（CTI）将根据接受标准与原则对PoC进行进一步评估，并按照4.5条款的要求，向DATA解决方案PoC审查团队提供满足接受标准（如5.1条款所示）的确认。</p>
+<p>PoC审查流程的时间表如下：</p>
+<p>1) DATA解决方案PoC审查团队将在收到TC DATA PoC提案后30天内向PoC团队提供回复。</p>
+<p>2) 如有需要，DATA解决方案PoC审查委员会可在首次审查期结束时提出额外的技术和澄清问题：</p>
+<p>a) PoC批准决定将予以搁置，等待额外审查。</p>
+<p>b) 应以书面形式答复TC DATA解决方案委员会的问题。</p>
+<p>c) 一旦这些答复提交给TC DATA解决方案PoC审查委员会，将开始为期15天的第二个审查期。</p>
+<p>d) 在TC DATA解决方案委员会收到答复后的15天内将做出最终决定。</p>
+<h2>4.4.2 被接受的 TC DATA PoC 提案</h2>
+<p>DATA解决方案PoC审查团队将向PoC团队发送电子邮件，确认接受TC DATA PoC提案。</p>
+<p>DATA解决方案PoC审查团队将向'DATA@LIST.ETSI.ORG'列表发送电子邮件，向TC DATA社区宣布每一项被接受的TC DATA PoC提案。在ETSI DATA解决方案Wiki页面上保留一份“被接受的提案列表”。</p>
+<p>DATA解决方案PoC审查团队将在可公开访问的ETSI TC DATA门户页面上发布被接受的TC DATA PoC提案。</p>
+<p>被接受的TC DATA PoC提案预期由PoC团队执行，并且预期PoC团队在完成时提交一份PoC报告。</p>
+<h2>4.4.3 被拒绝的 TC DATA PoC 提案</h2>
+<p>DATA解决方案PoC审查团队将向PoC团队发送电子邮件，通知他们TC DATA PoC提案已被拒绝，并说明基于4.5条款标准的拒绝理由。</p>
+<p>TC DATA对被拒绝的提案不会采取进一步行动。PoC团队可以提交修订后的TC DATA PoC提案供未来审议。</p>
+<p><strong>注：</strong>应将此事报告给DATA解决方案管理列表，并非正式地报告给下一次会议。</p></div></div></div><div class="page-pair" id="page-9"><div class="side left"><span class="page-badge">P9</span><img class="orig" src="pages/page_0009.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译9</span><div class="translation-content"><h1>4.5 TC DATA 概念验证提案接收标准</h1>
+<p>TC DATA 概念验证提案的接收标准如下：</p>
+<p>1) TC DATA 概念验证提案应包含 A.1 节的 TC DATA 概念验证提案模板格式中所要求的信息，并称为概念验证团队。这将由 ETSI CTI 和概念验证评审团队进行检查。</p>
+<p>2) 参与概念验证团队的组织应至少包括三个信息通信技术组织，以证明互操作性并确保规范的正确性（例如：技术提供商、技术用户、大学、研究机构等），其中至少一个参与组织是已注册到 TC DATA 邮件列表的 ETSI 成员。</p>
+<p>3) TC DATA 概念验证团队提案应涉及至少一个与 DATA 解决方案用例相关的 DATA 解决方案目标，和/或一个 TC DATA 解决方案需求（参见 A.1.3.1 节）。</p>
+<p>4) 概念验证的输出应向 TC DATA 提供反馈，以支持改进现有工作项的输出。需要与现有活动保持一致。</p>
+<p>5) 所有提议的 TC DATA 概念验证解决方案均应允许在测试和部署的所有阶段进行人工干预（分类和控制）能力。考虑到正常运行时间因素以及 DATA 解决方案的新兴监管环境，这被视为一项关键要求。</p>
+<p>6) TC DATA 概念验证应提供底层 DATA 基础设施和协议的定义与图解，并使用通用/可访问的编程语言。这将保证快速识别和解决技术问题所需的透明度水平。</p>
+<p>7) TC DATA 概念验证团队提案应说明将进行概念验证演示的地点（例如概念验证团队成员实验室、行业贸易展等）（参见 A.1.5 节）。</p>
+<p>8) 应提供概念验证团队项目时间表（参见 A.1.4 节）。</p>
+<p>9) 应说明测试方法的描述、执行方式以及带有预期度量值的具体测量过程。</p>
+<p><strong>注意：</strong> 概念验证团队应特别考虑最后这项要求/指南。每组测量均取决于上下文以及为每个概念验证提案描述的场景。</p>
+<p>任何满足这些必要要素的 TC DATA 概念验证提案都将被接收。</p>
+<p>TC DATA 解决方案能力范围的摘要如表 1 所示，参见 TC DATA 权限范围（ToR）的链接 <a href="#">DATA 权限范围</a>。</p>
+<h2>表 1：DATA 解决方案权限范围摘要</h2>
+<table>
+<thead>
+<tr>
+<th><strong>TC Data 范围</strong></th>
+<th><strong>级别 1</strong></th>
+<th><strong>级别 2</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>重点领域</td>
+<td>TC DATA 开发交付物，以支持用于数据收集、集成、共享和管理的分布式解决方案的部署和运行，包括安全和测试方面。</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>TC DATA 考虑的分布式解决方案包括信息通信技术领域中的数据基础设施、数据产品、数据访问服务和应用接口（APIs），供机器和人类及其虚拟表示使用。这些解决方案涵盖了分布式数据处理的三个维度，即连接（传输中的数据）、存储（静态数据）和计算（处理中的数据）。</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>TC DATA 还致力于应对欧洲政策和监管要求，包括数据互操作性、语义互操作性、本体和数据治理领域的标准化需求。</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>TC DATA 还与其他监管机构合作，以确保输出支持相关的全球、地区和国家要求。</td>
+</tr>
+</tbody>
+</table>
+<p>ETSI</p></div></div></div><div class="page-pair" id="page-10"><div class="side left"><span class="page-badge">P10</span><img class="orig" src="pages/page_0010.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译10</span><div class="translation-content"><h1>一级</h1>
+<h2>TC Data 活动</h2>
+<p>TC Data 的活动包括以下内容：</p>
+<ul>
+<li>与 ETSI 在此背景下的其他活动相协调，为 ETSI 提供数据基础设施、服务和应用领域的专业知识中心。</li>
+<li>这包括针对物联网、人类、电信系统和网络以及其他行业服务的数据解决方案。</li>
+<li>制定技术标准以支持数据互操作性和语义互操作性。</li>
+<li>在与 ETSI 其他任务组达成一致的前提下，维护和演进由其发布的与数据解决方案相关的规范。</li>
+<li>支持语义和数据模型的开发与维护，例如 SAREF（包括 SAREF 开放门户）和 NGSI-LD。</li>
+<li>支持将 oneM2M 的成果在 ETSI 中进行转换。</li>
+<li>支持相关行业数据标准的维护与演进，例如海事领域的数据模型。</li>
+<li>……这需要在 TC Data 的范围内可扩展。</li>
+</ul>
+<h1>二级</h1>
+<ul>
+<li>TC Data 负责就 ETSI 回应欧盟标准化请求及其他政府有关数据解决方案请求的技术方面提供意见。</li>
+<li>TC Data 还为 ETSI 与《欧洲数据法案》相关的交付物以及《欧洲人工智能法案》中与数据相关的内容提供相关技术内容。</li>
+<li>TC Data 与数据领域标准化相关的开源倡议合作，包括（但不限于）提供相关参考实现和互操作性测试规范的现有及未来的 ETSI SDG。</li>
+<li>TC Data 通过建立伙伴关系协议，与其他从事数据解决方案领域的欧洲及国际标准组织合作，以避免重复工作并促进协调一致。</li>
+<li>……这需要在 TC Data 的范围内可扩展。</li>
+</ul>
+<hr />
+<h2>4.6 TC Data PoC 报告</h2>
+<p>一旦 TC Data PoC 团队项目完成，应向 TC Data 提交一份包含 PoC 结果的 TC Data PoC 报告，作为对 TC Data 线下全体会议的贡献，或在“DATA@list.etsi.org”邮件列表上发布。ETSI 门户上的 PoC 维基板块也将通过 TC Data 主页上的链接展示该报告。</p>
+<p>TC Data PoC 报告应包含 B.1 节的 TC Data PoC 报告模板中所要求的信息，以通知 TC Data 该 PoC 团队已完成其 PoC 项目。鼓励 PoC 团队使用 B.2 节提供的报告格式，补充其 PoC 项目结果的其他技术细节。</p>
+<p>此外，还鼓励 PoC 团队成员根据已提交的 PoC 提案中的约定，将基于 PoC 结果的技术提案作为常规贡献提交至 TC Data 工作项流程中。</p>
+<p>TC Data PoC 评审团队将在对内容进行适当评估后，向全体会议提交所有 TC Data PoC 报告的清单。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-11"><div class="side left"><span class="page-badge">P11</span><img class="orig" src="pages/page_0011.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译11</span><div class="translation-content"><h1>5 概念验证中的总体角色与活动</h1>
+<h2>5.1 概述</h2>
+<p>TC DATA 参与者在组建概念验证团队和执行概念验证项目时的活动不在 TC DATA 的范围之内。TC DATA 不应管理单个概念验证项目，也不应参与组建概念验证团队或执行 TC DATA 概念验证提案。</p>
+<h2>5.2 ETSI CTI 角色</h2>
+<p>ETSI 测试与互操作性中心 (CTI) 在支持技术评估和互操作性活动的组织方面具有经验（在许多方面与概念验证相似）。此经验可能有助于协助概念验证团队进行行政和项目管理支持，包括：</p>
+<ul>
+<li>组建概念验证团队。</li>
+<li>准备 TC DATA 概念验证提案。</li>
+<li>制定 TC DATA 概念验证场景报告。</li>
+<li>在概念验证报告中收集并报告结果。</li>
+<li>向 TC 提供反馈。</li>
+<li>行政、后勤。</li>
+<li>等等。</li>
+</ul>
+<p>CTI 不是测试实验室。CTI 对 TC 成员免费提供协助。TC 成员可通过电子邮件联系 <strong>'CTI_Support@etsi.org'</strong> 请求 CTI 协助，邮件主题应包含 [TC DATA PoC]。</p>
+<p>概念验证团队成员无需使用 CTI 的支持。其他 TC 成员或商业实体可提供额外或类似的服务。</p>
+<h2>5.3 其他角色与职责</h2>
+<p><strong>TC DATA</strong>：TC DATA 关注概念验证项目的结果。在概念验证框架的背景下，其负责：</p>
+<ul>
+<li>确定概念验证主题。</li>
+<li>确定概念验证主题的预期贡献和时间表。</li>
+<li>处理概念验证团队就这些主题作出的贡献。</li>
+</ul>
+<p><strong>概念验证评审团队</strong>：负责管理概念验证活动流程的实体。其负责：</p>
+<ul>
+<li>维护并公开概念验证主题。</li>
+<li>在创建概念验证提案期间提供指导和支持。</li>
+<li>根据验收标准评审概念验证提案和概念验证报告。</li>
+<li>宣布每个概念验证的接受/拒绝。</li>
+<li>在 'DATA@list.etsi.org' 邮件列表中通知每个概念验证的接受/拒绝。</li>
+<li>汇编已接受的概念验证提案和报告，并将其提供给 TC DATA。</li>
+<li>监控概念验证项目时间表，并向概念验证团队发送适当的提醒（针对预期贡献、概念验证报告等）。</li>
+</ul>
+<p>ETSI</p></div></div></div><div class="page-pair" id="page-12"><div class="side left"><span class="page-badge">P12</span><img class="orig" src="pages/page_0012.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译12</span><div class="translation-content"><h1>12</h1>
+<p><strong>ETSI TS 104 200 V1.1.1 (2025-11)</strong></p>
+<h2>PoC团队：</h2>
+<p>参与一个PoC项目的组织群。PoC团队负责：<br />
+- 撰写PoC提案。<br />
+- 执行PoC并收集相关数据。<br />
+- 撰写PoC报告。<br />
+- 向TC DATA提交预期的贡献。</p>
+<h2>5.4 PoC活动流程</h2>
+<p>图1提供了对PoC活动流程的描述。</p>
+<h3>图1：PoC活动流程</h3>
+<ul>
+<li><strong>PoC团队</strong></li>
+<li><strong>PoC评审团队 / 专家组</strong></li>
+<li>
+<p><strong>TC DATA</strong></p>
+</li>
+<li>
+<p>新PoC主题识别<br />
+   → 新PoC主题<br />
+   → PoC主题列表维护</p>
+</li>
+<li>
+<p>PoC主题列表<br />
+   → PoC提案准备</p>
+</li>
+<li>
+<p>PoC提案准备<br />
+   → PoC提案<br />
+   → PoC提案评审</p>
+</li>
+<li>
+<p>PoC提案评审<br />
+   → 是否接受？  </p>
+</li>
+<li>否 → 意见 → PoC提案准备  </li>
+<li>
+<p>是 → PoC启动</p>
+</li>
+<li>
+<p>PoC启动<br />
+   → PoC项目周期</p>
+</li>
+<li>
+<p>PoC项目周期<br />
+   → PoC项目贡献<br />
+   → 反馈<br />
+   → PoC报告<br />
+   → PoC报告评审</p>
+</li>
+<li>
+<p>PoC贡献处理<br />
+   例如对系统架构的贡献</p>
+</li>
+<li>
+<p>PoC报告评审<br />
+   → 是否接受？  </p>
+</li>
+<li>否 → 意见 → PoC项目周期  </li>
+<li>
+<p>是 → PoC结束</p>
+</li>
+<li>
+<p>PoC结束</p>
+</li>
+</ul>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-13"><div class="side left"><span class="page-badge">P13</span><img class="orig" src="pages/page_0013.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译13</span><div class="translation-content"><h1>附录 A（规范性）：</h1>
+<h2>TC DATA - PoC 提案模板</h2>
+<h3>A.1 PoC 项目详情</h3>
+<h4>A.1.1 PoC 项目</h4>
+<p>PoC 编号（由 ETSI 分配）： …………………………………………………………………………………………………………<br />
+PoC 项目名称： ……………………………………………………………………………………………………………………………<br />
+PoC 项目主办方： ………………………………………………………………………………………………………………………………<br />
+简要描述： ………………………………………………………………………………………………………………………………</p>
+<h4>A.1.2 PoC 团队成员</h4>
+<p><strong>表 A.1</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>组织名称</th>
+<th>TC DATA 参与者（是/否）</th>
+<th>联系方式（电子邮件）</th>
+<th>PoC 联系人（见注 1）</th>
+<th>角色（见注 2）</th>
+<th>PoC 组件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>...</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>注 1：</strong> 用 X 标注 PoC 联系人。<br />
+<strong>注 2：</strong> 角色应为网络运营商/服务提供商、基础设施提供商、应用提供商或 ETSI 会员类别定义中给出的其他角色。</p>
+<p>上述列出的所有 PoC 团队成员声明，本提案中的信息符合他们截至该日期的计划，并承诺在 PoC 团队、范围或时间线发生变化时及时通知 ETSI。</p>
+<h4>A.1.3 PoC 项目范围</h4>
+<h5>A.1.3.1 PoC 目标</h5>
+<p>PoC 将演示第 4.5 条中的至少一个用例和/或第 4.5 条中的至少一项要求，并按照第 4.5 条和包含 PoC 提案模板的附录 A.1 中的描述，报告 PoC 结果的适用性。</p>
+<h5>A.1.3.2 PoC 主题</h5>
+<p>本条中确定的 PoC 主题需从 TC DATA 确定且公开可用的 PoC 主题列表中选取，即 TCDATA PoC 框架第 4.5 条中确定的三个主题。针对这些主题的 PoC 团队承诺及时提交预期的贡献。</p>
+<hr />
+<p><strong>ETSI</strong><br />
+<strong>ETS TS 104 200 V1.1.1 (2025-11)</strong><br />
+<strong>13</strong></p></div></div></div><div class="page-pair" id="page-14"><div class="side left"><span class="page-badge">P14</span><img class="orig" src="pages/page_0014.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译14</span><div class="translation-content"><h1>14</h1>
+<p>ETSI TS 104 200 V1.1.1 (2025-11)</p>
+<h2>表 A.2</h2>
+<table>
+<thead>
+<tr>
+<th>PoC主题描述（见注）</th>
+<th>相关WI</th>
+<th>预期贡献</th>
+<th>目标日期</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>注：</strong> 此列应根据表 A.1 的内容填写。</p>
+<h2>A.1.3.3 范围内的其他主题</h2>
+<p>在此列出PoC计划向TC DATA提供输入/反馈的任何其他主题。</p>
+<h3>表 A.3</h3>
+<table>
+<thead>
+<tr>
+<th>PoC主题描述</th>
+<th>相关WI</th>
+<th>预期贡献</th>
+<th>目标日期</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>A.1.4 PoC项目阶段/里程碑</h2>
+<h3>表 A.4</h3>
+<table>
+<thead>
+<tr>
+<th>PoC里程碑</th>
+<th>阶段/里程碑描述</th>
+<th>目标日期</th>
+<th>附加信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P.S</td>
+<td>PoC项目启动</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>P.D1</td>
+<td>PoC演示 1</td>
+<td></td>
+<td>地点，面对面 / 网络研讨会</td>
+</tr>
+<tr>
+<td>P.D1</td>
+<td>PoC演示 1</td>
+<td></td>
+<td>地点，面对面 / 网络研讨会</td>
+</tr>
+<tr>
+<td>...</td>
+<td>...</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>P.C1</td>
+<td>PoC预期贡献 1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>P.C2</td>
+<td>PoC预期贡献 2</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>...</td>
+<td>...</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>P.R</td>
+<td>PoC报告</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>P.E</td>
+<td>PoC项目结束</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>注：</strong> 里程碑需按时间顺序录入。</p>
+<h2>A.1.5 附加详情</h2>
+<p>例如，URL、计划发布的出版物、会议等。</p>
+<hr />
+<h2>A.2 PoC技术详情</h2>
+<h3>A.2.1 PoC概述</h3>
+<p>在此描述PoC。</p>
+<h3>A.2.2 PoC架构</h3>
+<p>包含一个概述不同PoC组件如何融入PoC架构的图示。</p>
+<p><strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-15"><div class="side left"><span class="page-badge">P15</span><img class="orig" src="pages/page_0015.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译15</span><div class="translation-content"><h1>A.2.3 概念验证成功标准</h1>
+<p>说明提案计划如何验证 A.1.2 条中提出的目标是否已实现。</p>
+<p><strong>示例：</strong><br />
+功能（是否正常运行），性能（每秒事务数、吞吐量、每秒处理量、每秒数据包数等），可扩展性，可用性，服务质量。</p>
+<h1>A.2.4 附加信息</h1>
+<p>包含有用的附加信息。</p>
+<hr />
+<p><strong>ETSI TS 104 200 V1.1.1 (2025-11)</strong><br />
+<strong>15</strong><br />
+<strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-16"><div class="side left"><span class="page-badge">P16</span><img class="orig" src="pages/page_0016.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译16</span><div class="translation-content"><h1>附录 B（规范性）：</h1>
+<h2>TC DATA 概念验证报告模板</h2>
+<h3>B.1 一般要求</h3>
+<p>概念验证报告的封面应包含以下规范性免责声明：</p>
+<blockquote>
+<p>"将本 TC DATA 概念验证报告作为对 TC DATA 的贡献提交，并不意味着 TC DATA 认可本报告的内容或其所涉及的任何概念验证活动。"</p>
+</blockquote>
+<hr />
+<h3>B.2 TC DATA 概念验证报告</h3>
+<h4>B.2.1 概念验证项目完成状态</h4>
+<p>说明概念验证项目状态。该概念验证是否可视为已完成？如果这是一个多阶段概念验证项目，请说明所报告阶段的状态以及未来项目阶段/里程碑的计划：</p>
+<ul>
+<li>概念验证项目整体完成状态：<strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong>_</li>
+<li>概念验证阶段完成状态（可选 - 仅适用于多阶段项目）：<strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong>_</li>
+</ul>
+<h4>B.2.2 TC DATA 概念验证项目参与者</h4>
+<p>指定概念验证团队；说明与 TC DATA 概念验证提案相比的任何变更：</p>
+<ul>
+<li>概念验证项目名称：<strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong>_</li>
+<li>概念验证成员 A：<strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><em> 联系方式：<strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong></em></li>
+<li>概念验证成员 B：<strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><em> 联系方式：<strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong></em></li>
+<li>其他成员：<strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><em> 联系方式：<strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong></em></li>
+</ul>
+<h4>B.2.3 概念验证事件发生确认</h4>
+<p>若要被视为已完成，概念验证应已进行实际演示，并提供从演示中提取的证据，即应提供以下信息：</p>
+<ul>
+<li>概念验证演示活动的场地和内容详情；</li>
+<li>图片和支持性文献（如有）；</li>
+<li>已达到的目标措施详情；</li>
+<li>出席演示活动的人员身份（可选）；</li>
+<li>概念验证演示活动详情。</li>
+</ul>
+<hr />
+<p><strong>ETSI</strong><br />
+<strong>ETSITS 104 200 V1.1.1 (2025-11)</strong><br />
+<strong>16</strong></p></div></div></div><div class="page-pair" id="page-17"><div class="side left"><span class="page-badge">P17</span><img class="orig" src="pages/page_0017.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译17</span><div class="translation-content"><h1>B.2.4 PoC目标状态报告</h1>
+<p>从TC DATA PoC提案（条款A.1.2）中指定PoC目标。指出与原始TC DATA PoC提案相比的任何变更，并说明做出这些变更的原因。指出每个目标的达成程度。为不熟悉PoC目标的人提供足够的信息，以了解已经实现和/或学到的内容：</p>
+<ul>
+<li>PoC项目目标#1：<strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong>_____</li>
+<li>目标状态（已演示/已达成？）<strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong>___</li>
+</ul>
+<p>列出其他（可选的）PoC项目目标（遵循相同格式）。</p>
+<h1>B.2.5 从第三方收到的PoC反馈（可选）</h1>
+<p>在适用的情况下，以自由文本形式提供从潜在客户、生态系统合作伙伴、活动受众和/或公众收到的反馈。</p>
+<hr />
+<h1>B.3 TC DATA PoC技术报告（可选）</h1>
+<h2>B.3.1 概述</h2>
+<p>鼓励PoC团队使用下方的PoC场景报告模板提供其PoC结果的技术细节。</p>
+<h2>B.3.2 对TC DATA的PoC贡献</h2>
+<p>使用表B.1列出本PoC项目对TC DATA的任何贡献。</p>
+<h3>表B.1</h3>
+<table>
+<thead>
+<tr>
+<th>贡献</th>
+<th>WG</th>
+<th>WI/文档参考</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Xxxxxx</td>
+<td></td>
+<td>ETSI TS 10x xxx</td>
+<td>即“涵盖不同类型工作负载并为可移植性模板提出附加参数的新测试提案”</td>
+</tr>
+<tr>
+<td>Yyyyy</td>
+<td></td>
+<td></td>
+<td>即“处理……的新WI提案”</td>
+</tr>
+<tr>
+<td>...</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>B.3.3 TC DATA标准化中识别的差距</h2>
+<p>使用表B.2指出本PoC团队识别的标准化差距，包括哪个或哪些论坛最适合致力于弥补该差距。在适用情况下，概述TC DATA应采取的任何行动。</p>
+<h3>表B.2</h3>
+<table>
+<thead>
+<tr>
+<th>识别的差距</th>
+<th>论坛（TC DATA、其他）</th>
+<th>受影响的WG</th>
+<th>WI/文档参考</th>
+<th>差距详情与状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Xxxxxx</td>
+<td>TC DATA</td>
+<td></td>
+<td>ETSI TS 10x xxx</td>
+<td>即“PoC表明，xxx中定义的服务链动态重配置未能满足vMME实施的需求。该差距由Mano WG解决”</td>
+</tr>
+<tr>
+<td>Yyyyy</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>...</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>ETSI</p></div></div></div><div class="page-pair" id="page-18"><div class="side left"><span class="page-badge">P18</span><img class="orig" src="pages/page_0018.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译18</span><div class="translation-content"><h1>B.3.4 概念验证建议的行动项</h1>
+<p>提供向 TC DATA 和/或外部论坛提出的建议行动项和/或后续所需工作。</p>
+<h1>B.3.5 给 TC DATA 的补充信息</h1>
+<p>以自由文本格式向 TC DATA 提供任何反馈。说明概念验证团队是否希望将任何特定信息予以发布或公开引用。</p>
+<h1>B.3.6 给网络运营商和服务提供商的补充信息</h1>
+<p>若适用，提供团队希望向网络运营商和服务提供商传达的任何具体请求/信息。</p>
+<hr />
+<p><strong>ETSI TS 104 200 V1.1.1 (2025-11)</strong><br />
+<strong>18</strong><br />
+<strong>ETSI</strong></p></div></div></div><div class="page-pair" id="page-19"><div class="side left"><span class="page-badge">P19</span><img class="orig" src="pages/page_0019.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译19</span><div class="translation-content"><h1>历史</h1>
+<h2>文档历史</h2>
+<table>
+<thead>
+<tr>
+<th>V1.1.1</th>
+<th>2025年11月</th>
+<th>发布</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>ETSI TS 104 200 V1.1.1 (2025-11)</p>
+<p>19</p>
+<p>ETSI</p></div></div></div><script>document.querySelectorAll(".side.left img.orig").forEach(i=>i.addEventListener("click",function(){this.style.maxWidth=this.style.maxWidth==="none"?"100%":"none"}))</script></body></html>

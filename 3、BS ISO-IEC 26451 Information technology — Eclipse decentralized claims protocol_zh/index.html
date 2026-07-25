@@ -1,0 +1,1380 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>3、BS ISO-IEC 26451 Information technology — Eclipse decentralized claims protocol</title><style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,'PingFang SC',sans-serif;background:#1a1a1a}.toolbar{position:fixed;top:0;left:0;right:0;z-index:1000;background:#222;color:#eee;padding:8px 20px;display:flex;gap:16px;font-size:13px;border-bottom:1px solid #444}.toolbar a{color:#6cf;text-decoration:none}.page-pair{display:flex;min-height:calc(100vh-40px);border-bottom:1px solid #333}.side{width:50%;position:relative}.side.left{background:#2a2a2a;overflow:hidden;display:flex;align-items:flex-start;justify-content:center}.side.right{background:#fafafa;overflow-y:auto}.side.left img.orig{max-width:100%;height:auto;display:block;cursor:zoom-in}.page-badge{position:absolute;top:8px;left:8px;z-index:10;background:rgba(0,0,0,.7);color:#fff;padding:3px 10px;border-radius:4px;font-size:12px}.page-badge.right{background:rgba(0,100,200,.85)}.translation-content{padding:24px 28px;font-size:14px;line-height:1.9;color:#222}.translation-content h1{font-size:20px;margin-top:1.2em;border-left:4px solid #06c;padding-left:10px}.translation-content h2{font-size:17px;margin-top:1em}.translation-content h3{font-size:15px;margin-top:.8em}.translation-content p{margin-bottom:.6em}.translation-content ul,.translation-content ol{margin-left:1.8em;margin-bottom:.6em}.translation-content li{margin-bottom:.2em}.translation-content table{border-collapse:collapse;width:100%;margin:12px 0;font-size:13px}.translation-content th,.translation-content td{border:1px solid #ccc;padding:6px 10px}.translation-content th{background:#e8e8e8}.translation-content strong{font-weight:600}@media print{.toolbar{display:none}.page-pair{page-break-after:always;min-height:auto}.side.left{background:#fff}.side.right{overflow:visible}}@media(max-width:768px){.page-pair{flex-direction:column}.side{width:100%}}</style></head><body><div class="toolbar"><a href="../index.html">← 目录</a><span>3、BS ISO-IEC 26451 Information technology — Eclips</span></div><div style="height:40px"></div><div class="page-pair" id="page-1"><div class="side left"><span class="page-badge">P1</span><img class="orig" src="pages/page_0001.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译1</span><div class="translation-content"><h1>公开征求意见草案</h1>
+<p>表格 36</p>
+<p>DPC: 26/30550721 DC</p>
+<p><strong>bsi.</strong></p>
+<p>BSI 集团总部<br />
+伦敦 Chiswick High 路 389 号 W4 4AL<br />
+电话：+44 (0)20 8996 9000<br />
+传真：+44 (0)20 8996 7400<br />
+www.bsigroup.com</p>
+<p>日期：2026 年 2 月 4 日<br />
+来源：国际</p>
+<hr />
+<p><strong>接收意见的最后日期：2026 年 3 月 30 日</strong><br />
+项目编号：2025/03908</p>
+<p>负责委员会：ICT/1 信息系统协调</p>
+<p>相关委员会：</p>
+<hr />
+<p><strong>标题：</strong> BS ISO/IEC 26451 草案 信息技术 — Eclipse 去中心化声明协议。</p>
+<p>如果您知道任何有助于澄清或识别本标准或本标准内容的关键词，请通知 <a href="mailto:admin.start@bsigroup.com">admin.start@bsigroup.com</a>：<br />
+i) 存在与第三方知识产权、专利或版权相关的任何问题<br />
+ii) 影响其他国家标准<br />
+iii) 需要额外的国家指南或信息</p>
+<hr />
+<p><strong>警告：这是一份草案，不得作为英国标准对待或使用。本草案在 2026 年 3 月 30 日之后无效</strong></p>
+<p>本草案的发布旨在允许相关方提出意见；在发布之前，将考虑所有意见。通常不会发送回执。<strong>有关提交意见的信息请见背面。</strong></p>
+<p>未经 BSI 事先书面许可，不得以任何形式复制本草案，但《1988 年版权、设计和专利法》允许的范围或为在指定组织内部传阅以供通报之用的情况除外。电子传阅仅限委员会成员在此类组织内通过电子邮件进行传播。</p>
+<p>可从 BSI 商店 <a href="http://shop.bsigroup.com">http://shop.bsigroup.com</a> 或 BSI 客户服务中心购买本草案的更多副本，电话：+44(0) 20 8996 9001 或电子邮件 cservices@bsigroup.com。英国、国际和国外标准也可从 BSI 客户服务中心获取。</p>
+<p>有关上述委员会中代表合作组织的信息，可从 <a href="https://standardsdevelopment.bsigroup.com/">https://standardsdevelopment.bsigroup.com/</a> 获取。</p>
+<hr />
+<p>电子邮件：<a href="mailto:admin.start@bsigroup.com">admin.start@bsigroup.com</a></p></div></div></div><div class="page-pair" id="page-2"><div class="side left"><span class="page-badge">P2</span><img class="orig" src="pages/page_0002.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译2</span><div class="translation-content"><h1>引言</h1>
+<p>本草案标准基于国内及国际范围的讨论制定。欢迎您对本草案提出意见，您的意见将有助于后续标准的编制工作。</p>
+<p>对于国际标准，意见将由英国相关国家委员会审查，随后将达成共识的英国投票结果及意见提交至国际委员会，由国际委员会决定采取的适当措施。若该国际标准获得批准，通常会将其文本作为英国标准发布。</p>
+<p>对于国家标准，意见将由英国相关国家委员会审查，由此产生的标准将作为英国标准发布。</p>
+<h1>英国投票</h1>
+<p>请说明您认为英国是否应对本草案提交反对（并附上支持性技术理由）或赞成票。如果您知悉任何不应将本草案标准作为英国标准发布的理由，请予以说明。</p>
+<hr />
+<h1>提交意见</h1>
+<ul>
+<li>不接受带有批注的草案，此类草案将被拒收。</li>
+<li>所有意见均应通过 <a href="https://standardsdevelopment.bsigroup.com/">https://standardsdevelopment.bsigroup.com/</a> 在线提交。您需要注册后方可发表意见。</li>
+</ul>
+<h1>意见与秘书处审查意见模板</h1>
+<table>
+<thead>
+<tr>
+<th>日期：xx/xx/20xx</th>
+<th>文件：ISO/DIS xxxx</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>1</th>
+<th>2</th>
+<th>(3)</th>
+<th>4</th>
+<th>5</th>
+<th>(6)</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>成员团体</td>
+<td>条款号/子条款号/附录（例如 3.1）</td>
+<td>段落/图/表/注</td>
+<td>意见类型</td>
+<td>成员团体提出的意见（修改理由）</td>
+<td>成员团体建议的修改</td>
+<td>秘书处对所提交各项意见的审查意见</td>
+</tr>
+<tr>
+<td></td>
+<td>3.1</td>
+<td>定义 1</td>
+<td>编辑性</td>
+<td>定义含糊不清，需要澄清。</td>
+<td>修改为：“……以便没有任何连接的电源连接器……”</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>6.4</td>
+<td>段落 2</td>
+<td>技术性</td>
+<td>不能支持将紫外光度计作为替代方案，因为其在英国的使用过程中遇到了严重问题。</td>
+<td>删除对紫外光度计的引用。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div></div></div><div class="page-pair" id="page-3"><div class="side left"><span class="page-badge">P3</span><img class="orig" src="pages/page_0003.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译3</span><div class="translation-content"><h1>草案</h1>
+<p>国际<br />
+标准  </p>
+<hr />
+<h2>ISO/IEC DIS 26451</h2>
+<h3>信息技术 — Eclipse 去中心化声明协议</h3>
+<p>ICS: 35.030  </p>
+<hr />
+<p><strong>ISO/IEC JTC 1</strong><br />
+秘书处：<strong>ANSI</strong><br />
+投票开始于：<br />
+<strong>2026-02-04</strong><br />
+投票截止于：<br />
+<strong>2026-04-29</strong>  </p>
+<hr />
+<p>本文件按委员会秘书处提供的原样进行传阅。</p>
+<hr />
+<p><strong>参考编号</strong><br />
+ISO/IEC DIS 26451:2026(en)</p>
+<hr />
+<p>本文件为征求意见及批准而传阅的草案。因此其内容可能发生更改，在正式作为国际标准发布之前，不得作为国际标准参考。  </p>
+<p>除了评估国际标准草案是否可接受用于工业、技术、商业和用户用途外，有时还需考虑其是否可能成为在国家法规中被引用的标准。  </p>
+<p>本草案的接收方请随同意见提交其所知的任何相关专利权通知，并提供支持性文件。  </p>
+<p>© ISO/IEC 2026</p></div></div></div><div class="page-pair" id="page-4"><div class="side left"><span class="page-badge">P4</span><img class="orig" src="pages/page_0004.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译4</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<hr />
+<p><img alt="" src="https://i.imgur.com/3QZvX9l.png" /><br />
+<strong>版权保护文档</strong></p>
+<p>© ISO/IEC 2026</p>
+<p>版权所有。除非另有规定或其实施过程中必须要求，未经事先书面许可，不得以任何形式或任何方式（电子或机械方式，包括影印，或发布在互联网或内部网上）复制或以其他方式使用本出版物的任何部分。可向下方地址的 ISO 或请求者所在国的 ISO 成员机构申请许可。</p>
+<p>ISO 版权办公室<br />
+CP 401 • Ch. de Blandonnet 8<br />
+CH-1214 Vernier, Geneva<br />
+电话: +41 22 749 01 11<br />
+电子邮件: copyright@iso.org<br />
+网址: <a href="http://www.iso.org">www.iso.org</a></p>
+<p>在瑞士出版</p>
+<p>© ISO/IEC 2026 – 版权所有<br />
+ii</p></div></div></div><div class="page-pair" id="page-5"><div class="side left"><span class="page-badge">P5</span><img class="orig" src="pages/page_0005.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译5</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>Eclipse Decentralized Claims Protocol</h2>
+<h3>v1.0</h3>
+<p><strong>2025年11月12日</strong></p>
+<blockquote>
+<p>▼ 关于本文档的更多详情</p>
+</blockquote>
+<p><strong>最新发布版本：</strong><br />
+https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/releases/tags/v1.0.1</p>
+<p><strong>最新编辑草案：</strong><br />
+https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/HEAD</p>
+<p><strong>历史记录：</strong><br />
+提交历史</p>
+<p><strong>编辑：</strong><br />
+Jim Marino (Metaform Systems)</p>
+<p><strong>作者：</strong><br />
+- Andrea Bertagnolli (Think-IT)<br />
+- Peter Koen (Microsoft)<br />
+- Maarten Kollenstart (TNO)<br />
+- Paul Latzelsperger (Metaform Systems)<br />
+- Jim Marino (Metaform Systems)<br />
+- Julia Pampus (Fraunhofer ISST)<br />
+- Rajiv Rajani (iSHARE Foundation)<br />
+- Enrico Risa (Metaform Systems)<br />
+- Marcel Ruland (Cofinity-X)<br />
+- Benjamin Scholtes (Amadeus)<br />
+- Niklas Schulte (Fraunhofer ISST)<br />
+- Markus Spiekermann (Huawei)<br />
+- Sebastian Steinbuss (IDSA)<br />
+- Arno Weiß (SAP)<br />
+- Hakan Yildiz (Accenture)</p>
+<p><strong>反馈：</strong><br />
+GitHub eclipse-dataspace-dcp/decentralized-claims-protocol（拉取请求、新建问题、开放问题）</p>
+<p>本文档根据 <strong>The Apache License, Version 2.0</strong> 获得许可。<br />
+版权所有 © 2025 The Eclipse Foundation AISBL</p>
+<hr />
+<p>© ISO/IEC 2026 – 保留所有权利</p></div></div></div><div class="page-pair" id="page-6"><div class="side left"><span class="page-badge">P6</span><img class="orig" src="pages/page_0006.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译6</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>摘要</h2>
+<p>数据空间需要具备通信参与者身份与凭证的能力，以保障数据访问安全。本规范定义了一组协议，用于声明参与者身份、颁发可验证凭证，以及采用去中心化架构进行验证与信任的前提下呈现可验证凭证。</p>
+<h2>本文档状态</h2>
+<p>本版本（v1.0）的 Decentralized Claims Protocol 规范是规范的一个发布版本，被视为稳定版本。后续变更不应影响一致性。对本规范的所有更改均可在 <a href="https://github.com">GitHub 仓库</a>中查阅。本规范隶属于 <a href="https://eclipse.org/dataspace">Eclipse Dataspace Working Group</a>。</p>
+<h2>目录</h2>
+<ul>
+<li><strong>摘要</strong></li>
+<li><strong>本文档状态</strong></li>
+<li><strong>1. 术语</strong></li>
+<li><strong>2. 数据空间生态系统概述</strong></li>
+<li>2.1 与 Dataspace Protocol 的相互关系</li>
+<li>2.2 系统<ul>
+<li>2.2.1 数据空间治理机构系统</li>
+<li>2.2.2 参与者代理系统</li>
+<li>2.2.3 凭证颁发者系统</li>
+</ul>
+</li>
+<li><strong>3. 信任模型与信息流架构</strong></li>
+<li>3.1 同意</li>
+<li>3.2 信任关系</li>
+<li>3.3 传输安全</li>
+<li><strong>4. 基础概念</strong></li>
+<li>4.1 去中心化</li>
+<li>4.2 身份</li>
+<li>4.3 自颁发 ID Token<ul>
+<li>4.3.1 可验证呈现访问令牌</li>
+<li>4.3.2 获取自颁发 ID Token</li>
+</ul>
+</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-7"><div class="side left"><span class="page-badge">P7</span><img class="orig" src="pages/page_0007.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译7</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<ul>
+<li>4.3.3 验证自签发 ID Token</li>
+<li>4.4 模式、上下文与消息处理</li>
+<li>4.4.1 去中心化声明协议上下文</li>
+<li>4.5 基础 URL</li>
+</ul>
+<h2>5. 可验证呈现协议</h2>
+<ul>
+<li>5.1 呈现流程</li>
+<li>5.2 凭证服务端点发现</li>
+<li>5.3 凭证服务安全</li>
+<li>5.3.1 提交访问令牌</li>
+<li>5.4 解析 API</li>
+<li>5.4.1 呈现查询消息</li>
+<li>5.4.2 呈现响应消息</li>
+<li>5.4.3 呈现验证</li>
+</ul>
+<h2>6. 凭证签发协议</h2>
+<ul>
+<li>6.1 签发流程</li>
+<li>6.2 签发方服务端点发现</li>
+<li>6.3 签发方服务基础 URL</li>
+<li>6.4 凭证请求 API</li>
+<li>6.4.1 凭证请求消息</li>
+<li>6.5 存储 API</li>
+<li>6.5.1 凭证消息</li>
+<li>6.5.2 凭证容器</li>
+<li>6.6 凭证提供 API</li>
+<li>6.6.1 凭证提供消息</li>
+<li>6.6.2 CredentialObject</li>
+<li>6.7 签发方元数据 API</li>
+<li>6.7.1 IssuerMetadata</li>
+<li>6.8 凭证请求状态 API</li>
+<li>6.8.1 CredentialStatus</li>
+<li>6.9 密钥轮换与撤销</li>
+<li>6.9.1 密钥轮换</li>
+<li>6.9.2 密钥撤销</li>
+<li>6.10 可验证凭证撤销</li>
+</ul>
+<h2>7. 一致性</h2>
+<h2>A. 去中心化声明协议的配置文件</h2>
+<ul>
+<li>A.1 DCP 配置文件定义</li>
+<li>A.1.1 同质性要求</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-8"><div class="side left"><span class="page-badge">P8</span><img class="orig" src="pages/page_0008.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译8</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>A.2 Profile 编写建议</h2>
+<h2>B. 注释</h2>
+<h3>B.1 图表清单</h3>
+<h2>C. 参考文献</h2>
+<h3>C.1 规范性参考文献</h3>
+<h3>C.2 资料性参考文献</h3>
+<hr />
+<h2>§ 1. 术语</h2>
+<p>以下术语用于描述本规范中的概念。</p>
+<ul>
+<li><strong>Claim</strong> - 关于<em>主体</em>作出的声明。</li>
+<li><strong>DID</strong> - 由<em>Decentralized Identifiers (DIDs) v1.0</em>定义的去中心化标识符。</li>
+<li><strong>持有者</strong> - 拥有一组身份资源的实体，由<em>所选 Profile 的 VC DataModel 版本</em>定义。持有者通常将是<em>可验证凭证</em>的主体。</li>
+<li><strong>颁发者</strong> - 通过向<em>持有者</em>颁发<em>可验证凭证</em>来断言关于一个或多个主体的<em>声明</em>的实体。</li>
+<li><strong>资源</strong> - 资源是由凭证服务管理的实体，例如<em>可验证凭证</em>或<em>可验证表达</em>。</li>
+<li><strong>主体</strong> - <em>可验证凭证</em>中包含的一组声明的目标，由<em>所选 Profile 的 VC DataModel 版本</em>定义。在数据空间中，主体将是一个参与者。</li>
+<li><strong>可验证凭证</strong> 一种防篡改的凭证，其作者身份可以通过加密方式进行验证，由<em>所选 Profile 的 VC DataModel 版本</em>定义。</li>
+<li><strong>可验证表达</strong> 一种防篡改的信息表达，其作者身份可以通过加密方式进行验证，由<em>所选 Profile 的 VC DataModel 版本</em>定义。</li>
+<li><strong>可验证数据注册表</strong> - 在数据空间中维护诸如<em>DID</em>和<em>可验证凭证</em>模式等标识符。</li>
+<li><strong>验证者</strong> - 接收<em>可验证凭证</em>的实体，该凭证可选择包含在<em>可验证表达</em>中，由<em>所选 Profile 的 VC DataModel 版本</em>定义。</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-9"><div class="side left"><span class="page-badge">P9</span><img class="orig" src="pages/page_0009.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译9</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>§ 2. 数据空间生态系统概述</h2>
+<p>本节描述与本规范相关的数据空间生态系统中的核心参与者和系统。它遵循 Dataspace Protocol [dsp-base] 定义的模型：</p>
+<ul>
+<li><strong>数据空间</strong>是两个或多个实体之间基于策略的数据共享环境。</li>
+<li><strong>数据空间治理机构</strong>负责<strong>数据空间</strong>的运营管理，包括<strong>参与者</strong>注册和信任凭证颁发者的指定。</li>
+<li><strong>参与者</strong>是<strong>数据空间</strong>的成员。成员可以承担不同的角色，这些角色由可验证凭证证明。</li>
+<li><strong>参与者代理</strong>执行发布目录或参与数据传输等任务。请注意，参与者代理是一个逻辑构造，不一定对应于单个运行时进程。</li>
+<li><strong>身份提供者</strong>是一项服务，用于生成身份令牌以验证<strong>参与者代理</strong>的身份。每个<strong>参与者</strong>将使用自己的身份提供者生成自签名身份令牌。</li>
+<li><strong>凭证颁发者</strong>颁发<strong>可验证凭证</strong>，供<strong>参与者代理</strong>使用以允许对资产的访问并验证使用控制。</li>
+</ul>
+<h2>§ 2.1 与 Dataspace Protocol 的相互关系</h2>
+<p>Dataspace Protocol (DSP) [dsp-base] 被设计为分层协议，独立于所使用的身份和信任系统。去中心化声明协议通过以去中心化的方式提供此类用于身份和信任的正交覆盖层来填补这一空白。</p>
+<h2>§ 2.2 系统</h2>
+<h3>§ 2.2.1 数据空间治理机构系统</h3>
+<p><strong>注册系统</strong></p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-10"><div class="side left"><span class="page-badge">P10</span><img class="orig" src="pages/page_0010.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译10</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<p>注册系统负责数据空间中的<strong>参与者</strong>注册、接入和管理。注册系统由<strong>数据空间治理机构</strong>运行，不在本规范的范围内。</p>
+<h2>§ 2.2.2 参与者代理系统</h2>
+<p><strong>参与者</strong>将运行一个或多个在数据空间中交互的代理系统。这些系统可以提供数据目录、执行数据传输或提供应用程序功能。<strong>参与者</strong>可以运行以下与身份相关的代理。请注意，这是一个逻辑描述，可能不代表实际的部署拓扑。</p>
+<h3>安全令牌服务 (STS)</h3>
+<p>STS 创建自签发的授权令牌，其中包含由同一<strong>参与者</strong>控制的<strong>参与者代理</strong>所使用的身份声明。</p>
+<h3>凭证服务 (CS)</h3>
+<p>CS 管理<strong>可验证凭证</strong>。这包括用于<strong>可验证表示</strong>和<strong>可验证凭证</strong>的读写端点。</p>
+<h3>DID 服务 (DIDS)</h3>
+<p>DIDS 创建、签署并发布 DID 文档。</p>
+<h2>§ 2.2.3 凭证发行者系统</h2>
+<h3>发行者服务 (IS)</h3>
+<p>发行者服务由信任锚运行，并管理数据空间中<strong>可验证凭证</strong>的生命周期。一个数据空间可以包含由不同信任锚运行的多个发行者服务。发行者服务：</p>
+<ul>
+<li>为数据空间<strong>参与者</strong>发行<strong>可验证凭证</strong>。</li>
+<li>基于 <strong>Verifiable Credentials Status List v2021</strong>，管理其发行的<strong>可验证凭证</strong>类型的吊销列表。</li>
+<li>提供用于验证<strong>可验证表示</strong>和<strong>可验证凭证</strong>的密码材料。</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-11"><div class="side left"><span class="page-badge">P11</span><img class="orig" src="pages/page_0011.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译11</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>§ 3. 信任模型与信息流架构</h2>
+<p>本规范基于所选配置文件的 <strong>VC DataModel 版本</strong>中所述的颁发者-持有者-验证者模型：</p>
+<hr />
+<h3><strong>颁发者</strong></h3>
+<p><em>颁发 VC</em></p>
+<p><strong>颁发凭证</strong></p>
+<h3><strong>持有者</strong></h3>
+<p><em>获取并出示 VC</em></p>
+<p><strong>出示凭证</strong></p>
+<h3><strong>验证者</strong></h3>
+<p><em>验证 VC</em></p>
+<p><strong>验证标识符并使用模式</strong></p>
+<p><strong>注册标识符并使用模式</strong></p>
+<h3><strong>可验证数据注册表</strong></h3>
+<p><em>维护标识符与模式</em></p>
+<p><strong>验证标识符并使用模式</strong></p>
+<hr />
+<p><em>图 1 颁发者-持有者-验证者模型</em></p>
+<p>在此模型中，<strong>颁发者</strong>创建<strong>可验证凭证</strong>并将其提供给<strong>持有者</strong>，<strong>持有者</strong>随后可向<strong>验证者</strong>出示该<strong>可验证凭证</strong>。</p>
+<p><strong>验证者</strong>决定其将接受哪些<strong>可验证凭证</strong>，<strong>持有者</strong>决定其将出示哪些<strong>可验证凭证</strong>。所有各方均依赖<strong>可验证数据注册表</strong>来获取标识符信息及有关<strong>可验证凭证</strong>的元数据（例如模式）。此外，各方使用 Dataspace Protocol 规范 [dsp-base] 及本规范中定义的协议相互通信。</p>
+<p>颁发者-持有者-验证者模型在本规范中映射至以下架构：</p>
+<hr />
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-12"><div class="side left"><span class="page-badge">P12</span><img class="orig" src="pages/page_0012.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译12</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>发行方</h2>
+<p><strong>发行 VC</strong></p>
+<h3>发行方服务</h3>
+<h2>持有方</h2>
+<p><strong>获取并出示 VC</strong></p>
+<h3>参与者代理</h3>
+<ul>
+<li>签发令牌</li>
+<li>验证令牌</li>
+</ul>
+<h3>STS</h3>
+<h3>凭证服务</h3>
+<ul>
+<li>DCP 签发</li>
+<li>更新 DID 文档</li>
+</ul>
+<h3>DID 服务</h3>
+<ul>
+<li>使用模式</li>
+<li>注册标识符</li>
+</ul>
+<h2>验证方</h2>
+<p><strong>验证 VC</strong></p>
+<h3>参与者代理</h3>
+<ul>
+<li>Dataspace Protocol</li>
+<li>DCP 出示</li>
+</ul>
+<h3>可验证数据注册表</h3>
+<p><strong>维护标识符和模式</strong></p>
+<p><em>验证标识符并使用模式</em></p>
+<hr />
+<h3>图 2 信息流架构</h3>
+<ul>
+<li>
+<p>在 Dataspace Protocol 消息交互 [dsp-base] 的上下文中，<strong>持有方</strong>和<strong>验证方</strong>之间交换身份和声明信息。这些消息将包含诸如要约和协议等元数据，这些元数据决定了<strong>持有方必须</strong>向<strong>验证方</strong>出示的<strong>可验证凭证</strong>。</p>
+</li>
+<li>
+<p><strong>发行方服务</strong>使用第 6 节 <strong>凭证发行协议</strong>中定义的协议向<strong>持有方的凭证服务</strong>发行凭证。作为此过程的一部分，<strong>发行方服务</strong>将使用<strong>可验证数据注册表</strong>验证<strong>持有方</strong>的标识符。由于在本规范中 DID 是强制性的，因此将使用注册表来解析<strong>持有方</strong>的 DID 文档和加密材料。</p>
+</li>
+<li>
+<p><strong>持有方</strong>运行三个逻辑服务：<strong>参与者代理</strong>、<strong>STS</strong> 和<strong>凭证服务</strong>。<strong>参与者代理</strong>与<strong>验证方</strong>代理进行数据空间通信 [dsp-base]。作为这些交互的一部分，<strong>参与者代理</strong>将包含第 4.3 节 <strong>自签发身份令牌</strong>中定义的自签发身份令牌。该令牌将从由<strong>持有方</strong>控制的 <strong>STS</strong> 获取。请注意，<strong>STS</strong> 是一个内部系统，因此不在当前规范的范围内。它<strong>可以</strong>是一个独立的服务，或者是<strong>参与者代理</strong>或<strong>凭证服务</strong>的一部分。自签发身份令牌将包含与<strong>验证方</strong>绑定的访问令牌，该访问令牌将用于请求<strong>可验证表述</strong>。<strong>持有方的凭证服务</strong>将使用 <strong>STS</strong> 验证该访问令牌。</p>
+</li>
+<li>
+<p><strong>验证方</strong>运行一个<strong>参与者代理</strong>，该代理与<strong>持有方</strong>代理进行数据空间消息交换 [dsp-base]。当它收到请求时，它将从<strong>可验证数据注册表</strong>解析<strong>持有方</strong>的 DID 文档。<strong>参与者代理</strong>将从 DID 文档中解析<strong>凭证服务</strong>端点。<strong>参与者代理</strong>将使用第 5 节 <strong>可验证表述协议</strong>中定义的协议向<strong>凭证服务</strong>发送对<strong>可验证表述</strong>的请求。此请求将包含作为声明中的访问令牌，该声明包含在</p>
+</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-13"><div class="side left"><span class="page-badge">P13</span><img class="orig" src="pages/page_0013.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译13</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<p>从<strong>持有者</strong>的代理接收到的自主签发ID令牌。随后，<strong>参与者代理</strong>会将<strong>可验证表达</strong>中返回的凭证与原始数据空间请求相关的策略约束进行匹配。</p>
+<h2>§ 3.1 授权同意</h2>
+<p>授权同意是<strong>持有者</strong>批准释放<strong>可验证表达</strong>且<strong>验证者</strong>同意允许访问受保护资源的过程。由于数据空间协议构建在机器对机器的消息交换模式之上，因此依赖终端用户（即人类）授权同意的展示协议并不适用。本规范中定义的协议通过以下方式建立授权同意：</p>
+<h3>持有者</h3>
+<ul>
+<li><strong>参与者代理</strong></li>
+<li>带有访问令牌的自主签发ID令牌</li>
+<li>授权同意</li>
+<li><strong>STS</strong></li>
+<li>验证令牌</li>
+<li><strong>凭证服务</strong></li>
+<li>策略到凭证的映射</li>
+</ul>
+<h3>验证者</h3>
+<ul>
+<li><strong>参与者代理</strong></li>
+<li>授权同意</li>
+<li><strong>DCP 展示</strong></li>
+<li>策略到凭证的映射</li>
+</ul>
+<h3>可验证数据注册表</h3>
+<ul>
+<li>维护标识符和模式</li>
+</ul>
+<h3>数据空间治理机构</h3>
+<ul>
+<li>定义策略和凭证</li>
+</ul>
+<h4>图例</h4>
+<ul>
+<li><strong>策略</strong></li>
+<li><strong>可验证凭证</strong></li>
+</ul>
+<blockquote>
+<p>图3 去中心化声明协议中的授权同意</p>
+</blockquote>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-14"><div class="side left"><span class="page-badge">P14</span><img class="orig" src="pages/page_0014.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译14</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<p>同意的处理首先是通过将 Dataspace Protocol Offer 和 Agreement 策略 [dsp-base] 映射到一组<strong>必需的可验证凭证</strong>来实现的。具体的映射是特定于数据空间的，因为策略和<strong>可验证凭证</strong>通常是为特定领域定义的。预期是这些映射由<strong>数据空间治理机构</strong>通过<strong>可验证数据注册表</strong>提供给<strong>参与者代理</strong>。在发送和接收 Dataspace Protocol 消息时，<strong>持有者</strong>和<strong>验证者参与者代理</strong>都会进行<strong>可验证凭证</strong>映射。</p>
+<p>在发送 Dataspace Protocol 消息时，<strong>持有者的参与者代理</strong>将确定<strong>必需的可验证凭证</strong>，并向<strong>STS</strong>发起自签发 ID 令牌请求，其中包含允许<strong>验证者</strong>通过<strong>凭证服务</strong>访问的凭证列表。返回的自签发 ID 令牌将包含如上所述的绑定到<strong>验证者</strong>的访问令牌。此访问令牌作为<strong>凭证服务</strong>用于确定同意并向<strong>验证者</strong>释放凭证的可验证机制。</p>
+<p><strong>验证者</strong>在初始 Dataspace Protocol 请求期间通过执行从元数据到一组<strong>可验证凭证</strong>的相同映射来建立同意。此时，<strong>验证者参与者代理</strong>可以向<strong>凭证服务</strong>查询<strong>可验证表述</strong>。如果它与<strong>必需的</strong>凭证相匹配，<strong>验证者</strong>可以同意并授予对相关受保护资源的访问权限。</p>
+<h2>§ 3.2 信任关系</h2>
+<p>在发行者-持有者-验证者模型中，信任在每个实体之间以不同方式建立。本节明确了这些信任关系的关键方面。</p>
+<h3>所有实体</h3>
+<p>所有实体期望：</p>
+<ul>
+<li><strong>可验证数据注册表</strong>具有防篡改证据，并正确反映由所有实体控制的数据。这<strong>可以</strong>通过使用密码学资源来实现。</li>
+<li>所有<strong>可验证凭证</strong>和<strong>可验证表述</strong>是防篡改的，并支持撤销。</li>
+<li>Dataspace Protocol 交互以及本规范中定义的交互是安全的，并使用传输层安全。</li>
+</ul>
+<h3>发行者</h3>
+<p><strong>发行者</strong>期望：</p>
+<ul>
+<li><strong>凭证服务</strong>的完整性，即<strong>可验证凭证</strong>被安全存储，且服务不会向未经授权的各方透露数据。</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-15"><div class="side left"><span class="page-badge">P15</span><img class="orig" src="pages/page_0015.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译15</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>持有者</h2>
+<p><strong>持有者</strong>期望：</p>
+<ul>
+<li><strong>数据空间治理机构</strong>提供可信<strong>颁发者DID</strong>的安全列表。如何提供此列表不在当前规范的范围内，但<strong>可以</strong>是<strong>可验证数据注册表</strong>的一部分。</li>
+<li><strong>数据空间治理机构</strong>提供参与者<strong>DID</strong>的安全列表。如何提供此列表不在当前规范的范围内，但<strong>可以</strong>是<strong>可验证数据注册表</strong>的一部分。</li>
+<li><strong>凭证服务</strong>维护完整性，并且不向未授权方发布数据。</li>
+<li><strong>颁发者</strong>正确颁发凭证，包括以防篡改的方式将其绑定到持有者，并维护凭证完整性。</li>
+<li><strong>验证者</strong>不向第三方泄露信息。</li>
+</ul>
+<h2>验证者</h2>
+<p><strong>验证者</strong>期望：</p>
+<ul>
+<li><strong>数据空间治理机构</strong>提供可信<strong>颁发者DID</strong>的安全列表。如何提供此列表不在当前规范的范围内，但<strong>可以</strong>是<strong>可验证数据注册表</strong>的一部分。<strong>验证者</strong>可以识别多个<strong>数据空间治理机构</strong>。</li>
+<li><strong>颁发者</strong>正确颁发凭证，包括以防篡改的方式将其绑定到持有者，并维护凭证完整性。</li>
+</ul>
+<h3>§ 3.3 传输安全</h3>
+<p>所有参与者<strong>必须</strong>通过HTTPS [rfc9110]进行通信。</p>
+<h3>§ 4. 基础概念</h3>
+<p>本节定义了当前规范使用的核心身份概念。</p>
+<h3>§ 4.1 去中心化</h3>
+<p>通过以下方式实现去中心化：</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-16"><div class="side left"><span class="page-badge">P16</span><img class="orig" src="pages/page_0016.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译16</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<ul>
+<li>
+<p><strong>自签发身份令牌</strong> - 每个<em>参与者</em>负责创建并对其自身的身份令牌进行加密签名。因此不需要中心化身份提供者，从而消除了潜在的网络故障源。</p>
+</li>
+<li>
+<p><strong>参与者可验证凭证与加密材料管理</strong> - 每个<em>参与者</em>负责存储<em>可验证凭证</em>，并将其作为<em>可验证展示</em>进行出示。<em>参与者</em>还负责存储其加密材料并将其提供给<em>验证者</em>。本规范定义了如何无需第三方验证服务即可展示和验证<em>可验证凭证</em>。</p>
+</li>
+<li>
+<p><strong>多个信任锚点</strong> - <em>参与者可验证凭证</em>由作为信任锚点的第三方<em>颁发者</em>使用加密证明进行签名。本规范允许在数据空间中存在多个信任锚点。</p>
+</li>
+</ul>
+<h2>§ 4.2 身份</h2>
+<p>数据空间协议规范要求所有参与者拥有一个稳定的标识符（参与者标识）。本规范规定参与者标识<strong>必须</strong>是一个<em>DID</em>。</p>
+<h2>§ 4.3 自签发身份令牌</h2>
+<p><em>参与者</em>使用<em>自签发身份令牌</em>向<em>验证者</em>进行身份验证，并出示自我声明。自签发身份令牌表示为由参与者控制的私钥签名的JSON Web Token [<em>rfc7519</em>]。</p>
+<p>自签发身份令牌中<strong>必须</strong>包含以下声明：</p>
+<ul>
+<li><em>iss</em>和<em>sub</em>声明<strong>必须</strong>相等，并设置为持有者（参与者）的<em>DID</em>。</li>
+<li><em>aud</em> <strong>必须</strong>设置为<em>验证者DID</em>。</li>
+<li><em>jti</em>声明<strong>必须</strong>用于防范重放攻击。</li>
+<li><em>exp</em>声明<strong>必须</strong>用于表示过期时间，在达到或超过该时间后，<em>验证者</em><strong>不得</strong>接受该身份令牌。实现者<strong>可以</strong>提供一定的容错时间以应对时钟偏差。其值为一个JSON [<em>rfc8259</em>]数字，表示自1970-01-01T00:00:00Z起以UTC计算到指定日期/时间的秒数。</li>
+<li><em>iat</em>声明<strong>必须</strong>用于指定JWT的签发时间。其值为一个JSON数字，表示自1970-01-01T00:00:00Z起以UTC计算到指定日期/时间的秒数。</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-17"><div class="side left"><span class="page-badge">P17</span><img class="orig" src="pages/page_0017.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译17</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>§ 4.3.1 可验证表述访问令牌</h2>
+<p>自签发ID令牌<strong>可以</strong>包含一个访问令牌作为令牌声明，该访问令牌可由<strong>验证方</strong>用于从参与者的<strong>凭证服务</strong>获取<strong>可验证表述</strong>。令牌的格式由具体实现决定，因此<strong>应</strong>被<strong>验证方</strong>视为不透明字符串。</p>
+<h2>§ 4.3.2 获取自签发ID令牌</h2>
+<p><em>本节为非规范性内容。</em></p>
+<p>如何从<strong>安全令牌服务</strong>获取自签发ID令牌由具体实现决定。<strong>STS</strong>可以支持多种API，包括OAuth 2。</p>
+<h3>§ 4.3.2.1 使用OAuth 2客户端凭证许可</h3>
+<p>可以通过向<strong>安全令牌服务</strong>端点执行<strong>OAuth 2.0授权框架</strong>中定义的客户端凭证许可来获取自签发ID令牌。<strong>参与者代理</strong>如何获取<strong>STS</strong>端点地址由具体实现决定，且超出了本规范的范围。</p>
+<p>如果要求在自签发ID令牌中包含令牌，则<strong>参与者代理</strong>需要为访问令牌请求作用域。这取决于用于获取自签发ID令牌的API。<strong>STS</strong>实现<strong>可以</strong>使用<strong>OAuth 2.0授权框架</strong>中定义的端点参数来传达创建令牌声明所必需的元数据。在这种情况下，自签发ID令牌请求<strong>可以</strong>包含一个<code>bearer_access_scope</code>授权请求参数，该参数设置为令牌声明将被启用的以空格分隔的作用域列表。如果不存在<code>bearer_access_scope</code>参数，则不应包含令牌声明。</p>
+<hr />
+<p><strong>注</strong></p>
+<p>提供了实现客户端凭证流程的<strong>STS</strong>的非规范性OpenAPI规范，见<a href="#">此处</a></p>
+<hr />
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-18"><div class="side left"><span class="page-badge">P18</span><img class="orig" src="pages/page_0018.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译18</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>§ 4.3.3 验证自签发 ID Token</h2>
+<p><strong>验证方</strong>必须按照以下步骤验证自签发 ID Token：</p>
+<ol>
+<li>
+<p><strong>验证方</strong>必须断言 <code>iss</code> 和 <code>sub</code> 声明具有相同的 DID 值。</p>
+</li>
+<li>
+<p><strong>验证方</strong>必须断言 <code>aud</code> 声明被设置为<strong>验证方 DID</strong>。</p>
+</li>
+<li>
+<p><strong>验证方</strong>必须使用从解析后的 sub DID 文档中获取的密钥，验证自签发 ID Token 的签名。<strong>DID</strong> 解析是根据 sub 声明指定的 <strong>DID</strong> 方法执行的。对解析后的 DID 文档进行处理，以检索 <code>verificationMethod</code> 属性的值。</p>
+</li>
+<li>签名密钥必须与该 DID 具有 <code>capabilityInvocation</code> 验证关系。</li>
+<li>如果未指定 <code>kid</code> token 头部，且 <code>verificationMethod</code> 属性仅包含一个条目，并且该条目具有 <code>capabilityInvocation</code> 验证关系，则使用该验证方法。</li>
+<li>如果未指定 <code>kid</code> token 头部，且 <code>verificationMethod</code> 属性包含多个条目，则拒绝该 token。</li>
+<li>如果指定了 <code>kid</code> token 头部，则使用与该 <code>kid</code> token 头部对应的条目中的验证材料。此外，该验证材料必须具有 <code>capabilityInvocation</code> 验证关系。</li>
+<li>
+<p>如果未找到匹配的条目，则拒绝该 token。</p>
+</li>
+<li>
+<p><strong>验证方</strong>必须断言 <code>sub</code> 声明的值等于 DID 文档中的 <code>id</code> 属性。</p>
+</li>
+<li>
+<p>如果存在 <code>nbf</code> 声明，<strong>验证方</strong>必须对其进行断言。<strong>验证方</strong>可以允许一定的宽限期以应对时钟偏差。</p>
+</li>
+<li>
+<p><strong>验证方</strong>必须断言当前时间早于 <code>exp</code> 声明所表示的时间。<strong>验证方</strong>可以允许一定的宽限期以应对时钟偏差。<code>iat</code> 声明可用于拒绝过早于当前时间签发的 token，从而限制 <code>jti</code> 值需要存储的时间长度。</p>
+</li>
+<li>
+<p><strong>验证方</strong>必须断言 <code>jti</code> 声明的值此前未被使用过。</p>
+</li>
+</ol>
+<h2>§ 4.4 模式、上下文与消息处理</h2>
+<p>所有协议消息均由 [json-schema] 进行规范性定义。本规范还使用了 <strong>JSON-LD 1.1</strong>，并提供了一个 Json-Ld 上下文，用于序列化数据结构和消息类型</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-19"><div class="side left"><span class="page-badge">P19</span><img class="orig" src="pages/page_0019.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译19</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<p>有助于扩展性。Json-Ld 上下文旨在通过压缩生成消息序列化，并针对给定消息类型根据 Json Schema 进行验证。这使得实现可以选择将消息作为普通 Json 或 Json-Ld 进行处理，并保持这些方法之间的互操作性。鼓励使用 Json-Ld 的扩展提供类似的上下文，以促进这种实现互操作性的方法。</p>
+<h2>§ 4.4.1 去中心化声明协议上下文</h2>
+<p>本规范的 <strong>JSON-LD 1.1</strong> 上下文 URI 为：<code>https://w3id.org/dspace-dcp/v1.0/dcp.jsonld</code>。未来的规范发布版本<strong>应当</strong>根据<strong>语义化版本</strong>定义重用版本架构，并连接至 vMAJOR.MINOR 编号。当前规范使用 <strong>1.0</strong> 版本。</p>
+<h2>§ 4.5 基础 URL</h2>
+<p>本规范中的所有端点 URL 均为相对路径。基础 URL<strong>必须</strong>使用 HTTPS 方案。基础 URL 取决于具体实现，<strong>可以</strong>包含额外的上下文信息，例如用于区分持有者的子路径。</p>
+<h2>§ 5. 可验证呈现协议</h2>
+<p>本节定义了用于存储和呈现<strong>可验证凭证</strong>及其他身份相关资源的协议。可验证呈现协议涵盖以下方面：</p>
+<ul>
+<li>用于在<strong>凭证服务</strong>中存储属于<strong>持有者</strong>的身份资源的端点和消息类型</li>
+<li>用于解析身份<strong>资源</strong>的端点和消息类型</li>
+<li>用于限制对<strong>凭证服务</strong>端点访问的安全令牌交换</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-20"><div class="side left"><span class="page-badge">P20</span><img class="orig" src="pages/page_0020.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译20</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>注记</h2>
+<p>可验证表示协议旨在解决当<strong>可验证表示</strong>和其他声明无法作为客户端请求的一部分传递时的解析问题。例如，由于大小限制，它们通常无法作为HTTP消息头的一部分包含在内。该协议为<strong>验证方</strong>提供了一种安全的机制来解析与凭证相关的资源。该协议还提供了一种用于存储已签发的<strong>可验证凭证</strong>的机制。</p>
+<hr />
+<h2>§ 5.1 表示流程</h2>
+<p>以下顺序图描绘了一个非规范性的流程，其中客户端与<strong>验证方</strong>交互以出示<strong>可验证凭证</strong>：</p>
+<h3>图 4 表示流程</h3>
+<ul>
+<li><strong>客户端</strong></li>
+<li><strong>安全令牌服务</strong></li>
+<li><strong>DID服务</strong></li>
+<li><strong>凭证服务</strong></li>
+<li><strong>验证方实体</strong></li>
+<li>
+<p><strong>验证方</strong></p>
+</li>
+<li>
+<p><strong>请求</strong></p>
+</li>
+<li><strong>响应（包含访问令牌）</strong></li>
+<li><strong>请求（包含自签发ID令牌和访问令牌）</strong></li>
+<li><strong>解析DID</strong></li>
+<li><strong>DID文档响应</strong></li>
+<li><strong>请求（包含自签发ID令牌和访问令牌）</strong></li>
+<li><strong>VP响应</strong></li>
+<li>
+<p><strong>响应</strong></p>
+</li>
+<li>
+<p>客户端向其<strong>安全令牌服务</strong>发送请求，以获取包含访问令牌的<strong>自签发ID令牌</strong>。用于发出此请求的API是特定于实现的。客户端<strong>可以</strong>包含一组作用域，用于定义客户端希望<strong>验证方</strong>有权访问的<strong>可验证表示</strong>。这组作用域是在带外确定的，并且<strong>可以</strong>派生自<strong>验证方</strong>先前提供给客户端的元数据。</p>
+</li>
+<li>
+<p><strong>安全令牌服务</strong>以<strong>自签发ID令牌</strong>作为响应，该令牌<strong>可以</strong>在令牌声明中包含访问令牌。</p>
+</li>
+<li>
+<p>客户端向<strong>验证方</strong>请求受保护资源，并包含带有访问令牌的<strong>自签发ID令牌</strong>。</p>
+</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-21"><div class="side left"><span class="page-badge">P21</span><img class="orig" src="pages/page_0021.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译21</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<ol>
+<li>
+<p><strong>验证方</strong>基于<strong>自签发 ID 令牌</strong>的 sub 声明值解析客户端的 <strong>DID</strong>。</p>
+</li>
+<li>
+<p><strong>DID 服务</strong>返回 DID 文档。<strong>验证方</strong>按照<strong>4.3.3 验证自签发 ID 令牌</strong>章节的规定验证<strong>自签发 ID 令牌</strong>。</p>
+</li>
+<li>
+<p><strong>验证方</strong>按照<strong>5.2 凭证服务端点发现</strong>章节的描述，使用 DID 文档获取客户端的<strong>凭证服务</strong>端点地址。随后，<strong>验证方</strong>向<strong>凭证服务</strong>发起一个携带其自身<strong>自签发 ID 令牌</strong>的请求。如果客户端最初的<strong>自签发 ID 令牌</strong>中存在访问令牌，则该访问令牌<strong>必须</strong>包含在<strong>凭证签发方的自签发 ID 令牌</strong>的 token 声明中。</p>
+</li>
+<li>
+<p><strong>凭证服务</strong>验证<strong>自签发 ID 令牌</strong>，并在存在时验证访问令牌。它返回一个包含所请求凭证的<strong>可验证表达</strong>。</p>
+</li>
+</ol>
+<h2>§ 5.2 凭证服务端点发现</h2>
+<p>客户端的 <strong>DID 服务必须</strong>将<strong>凭证服务</strong>作为服务条目（<strong>Decentralized Identifiers (DIDs) v1.0</strong>，第 5.4 节）提供在由其 <strong>DID</strong> 解析出的 DID 文档中。该服务条目的 type 属性<strong>必须</strong>为 <code>CredentialService</code>。<code>serviceEndpoint</code> 属性<strong>必须</strong>被验证方解释为<strong>凭证服务</strong>的基础 URL。以下是一个非规范性的凭证服务条目示例：</p>
+<h3>示例 1：DID 文档中的凭证服务条目</h3>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://www.w3.org/ns/did/v1&quot;,
+    &quot;https://w3id.org/dspace-dcp/v1.0/dcp.jsonld&quot;
+  ],
+  &quot;service&quot;: [
+    {
+      &quot;id&quot;: &quot;did:example:123#identity-hub&quot;,
+      &quot;type&quot;: &quot;CredentialService&quot;,
+      &quot;serviceEndpoint&quot;: &quot;https://cs.example.com&quot;
+    }
+  ]
+}
+</code></pre>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-22"><div class="side left"><span class="page-badge">P22</span><img class="orig" src="pages/page_0022.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译22</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>§ 5.3 凭证服务安全</h2>
+<p>如前述展示流程所述，<strong>凭证服务</strong>在处理来自<strong>验证方</strong>的请求时可能要求提供访问令牌。访问令牌的格式未作定义。<strong>凭证服务</strong>中如何定义访问控制属于特定实现细节。例如，实现可以提供对资源访问进行选择性限制的能力。</p>
+<h2>§ 5.4.1 提交访问令牌</h2>
+<p>支持访问控制的实现需要访问令牌。为了给<strong>凭证服务</strong>实现提供执行占有证明的机会，访问令牌必须包含在第 <strong>4.3 自签发 ID 令牌</strong> 节所定义的自签发 ID 令牌的令牌声明中。<strong>自签发 ID 令牌</strong>必须在请求的 HTTP Authorization 标头中提交，并带有 Bearer 前缀。</p>
+<h2>§ 5.4 解析 API</h2>
+<p>解析 API 定义了<strong>凭证服务</strong>用于查询凭证并返回一组<strong>可验证展示</strong>的端点。</p>
+<p>如果客户端未获得端点请求的授权，<strong>凭证服务</strong>应返回 4xx 客户端错误。确切的错误码由具体实现决定。</p>
+<table>
+<thead>
+<tr>
+<th>发送方</th>
+<th>验证方</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HTTP 方法</td>
+<td>POST</td>
+</tr>
+<tr>
+<td>URL 路径</td>
+<td>/presentations/query</td>
+</tr>
+<tr>
+<td>请求</td>
+<td>PresentationQueryMessage</td>
+</tr>
+<tr>
+<td>响应</td>
+<td>PresentationResponseMessage HTTP 2xx 或 HTTP 4xx</td>
+</tr>
+</tbody>
+</table>
+<h2>§ 5.4.1 展示查询消息</h2>
+<p><strong>模式</strong>：JSON Schema</p>
+<p><strong>必需</strong> - @context：指定有效的 Json-Ld 上下文（[json-ld11]，第 3.1 节）</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-23"><div class="side left"><span class="page-badge">P23</span><img class="orig" src="pages/page_0023.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译23</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<ul>
+<li>type：指定 PresentationQueryMessage 类型的字符串。</li>
+</ul>
+<p><strong>可选</strong> - scope：对应第 <strong>5.4.1.2 节 Scopes</strong> 的非空 scopes 数组。</p>
+<ul>
+<li>presentationDefinition：符合 [presentation-ex] 的非空、有效的 Presentation Definition。</li>
+</ul>
+<p>PresentationQueryMessage <strong>必须</strong>包含 presentationDefinition 或 scope 参数。如果这两个参数同时存在，则为错误，服务器<strong>必须</strong>返回 HTTP 400 BAD REQUEST 响应。</p>
+<p>以下是 JSON 主体的非规范性示例：</p>
+<hr />
+<h3>示例 2：带有 scope 的 PresentationQueryMessage</h3>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace-dcp/v1.0/dcp.jsonld&quot;
+  ],
+  &quot;type&quot;: &quot;PresentationQueryMessage&quot;,
+  &quot;scope&quot;: [
+    &quot;presentation1&quot;,
+    &quot;presentation2&quot;
+  ]
+}
+</code></pre>
+<hr />
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-24"><div class="side left"><span class="page-badge">P24</span><img class="orig" src="pages/page_0024.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译24</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>示例 3：带有 presentationDefinition 的 PresentationQueryMessage</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace-dcp/v1.0/dcp.jsonld&quot;
+  ],
+  &quot;type&quot;: &quot;PresentationQueryMessage&quot;,
+  &quot;presentationDefinition&quot;: {
+    &quot;id&quot;: &quot;presentation1&quot;,
+    &quot;input_descriptors&quot;: [
+      {
+        &quot;id&quot;: &quot;organization credential&quot;,
+        &quot;format&quot;: {
+          &quot;ldp_vc&quot;: {
+            &quot;proof_type&quot;: [
+              &quot;Ed25519Signature2018&quot;
+            ]
+          }
+        },
+        &quot;constraints&quot;: {
+          &quot;fields&quot;: [
+            {
+              &quot;path&quot;: [
+                &quot;$.type&quot;
+              ],
+              &quot;filter&quot;: {
+                &quot;type&quot;: &quot;string&quot;,
+                &quot;pattern&quot;: &quot;OrganizationCredential&quot;
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
+</code></pre>
+<h3>§ 5.4.1.1 呈现定义</h3>
+<p>实现<strong>可以</strong>支持 presentationDefinition 参数。如果不支持，它<strong>必须</strong>返回 501 Not Implemented。presentationDefinition 参数包含一个有效的</p>
+<p>© ISO/IEC 2026 – 版权所有，保留所有权利</p></div></div></div><div class="page-pair" id="page-25"><div class="side left"><span class="page-badge">P25</span><img class="orig" src="pages/page_0025.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译25</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<p>根据<strong>演示交换规范</strong>的演示定义。<strong>凭证服务</strong>将使用该演示定义，以该定义所指定的格式返回一组匹配的 VP。</p>
+<h2>§ 5.4.1.2 作用域</h2>
+<p>实现<strong>可以</strong>支持使用一组作用域值来请求<strong>可验证凭证</strong>的演示。作用域是一个明确定义的演示定义的别名。特定的作用域值以及它与其各自演示定义之间的映射不在本规范的范围内。该数组<strong>必须</strong>包含至少一个值。如果该数组为空，<strong>凭证服务必须</strong>返回 HTTP 4xx。如果该数组包含客户端无权获取的作用域，<strong>凭证服务必须</strong>返回 HTTP 2xx，并且 <strong>PresentationResponseMessage</strong> 的演示数组中包含的条目数将少于所请求的数量。</p>
+<p>作用域是以下形式的字符串值：</p>
+<pre><code>[alias]:[discriminator]
+</code></pre>
+<p><code>[alias]</code> 值<strong>可以</strong>是特定于实现的。</p>
+<h2>§ org.eclipse.dspace.dcp.vc.type 别名</h2>
+<p><strong>必须</strong>支持 <code>vc.type</code> 别名值，该值用于按类型指定对可验证凭证的访问。例如：</p>
+<pre><code>org.eclipse.dspace.dcp.vc.type:Member
+</code></pre>
+<p>表示对 VC 类型 Member 的只读访问，并且<strong>可以</strong>用于请求 VC 或 VP。</p>
+<h2>§ org.eclipse.dspace.dcp.vc.id 别名</h2>
+<p><strong>必须</strong>支持 <code>org.eclipse.dspace.dcp.vc.id</code> 别名值，该值用于按 id 指定对可验证凭证的访问。例如：</p>
+<pre><code>org.eclipse.dspace.dcp.vc.id:8247b87d-8d72-47e1-8128-9ce47e3d829d
+</code></pre>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-26"><div class="side left"><span class="page-badge">P26</span><img class="orig" src="pages/page_0026.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译26</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<p>表示对由 8247b87d-8d72-47e1-8128-9ce47e3d829d 标识的 VC 的只读访问权限，并且可用于请求<strong>可验证凭证</strong>。</p>
+<h2>§ 5.4.2 呈现响应消息</h2>
+<h3>模式</h3>
+<p><strong>JSON 模式</strong></p>
+<h4>必选</h4>
+<ul>
+<li><code>@context</code>：指定有效的 Json-Ld 上下文（[json-ld11]，第 3.1 节）。</li>
+<li><code>type</code>：指定 PresentationResponseMessage 类型的字符串。</li>
+<li><code>presentation</code>：<strong>可验证呈现</strong>的数组。根据格式的不同，<strong>可验证呈现</strong>可以是字符串、JSON 对象或两者的组合。</li>
+</ul>
+<h4>可选</h4>
+<ul>
+<li><code>presentationSubmission</code>：根据 [presentation-ex] 的有效呈现提交。</li>
+</ul>
+<p>PresentationResponseMessage 应仅包含有效（未过期、未撤销、未暂停）的凭证。以下是 JSON 响应体的非规范性示例：</p>
+<hr />
+<h3>示例 4：呈现响应消息</h3>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace-dcp/v1.0/dcp.jsonld&quot;
+  ],
+  &quot;type&quot;: &quot;PresentationResponseMessage&quot;,
+  &quot;presentation&quot;: [
+    &quot;presentation1&quot;,
+    &quot;presentation2&quot;
+  ]
+}
+</code></pre>
+<hr />
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-27"><div class="side left"><span class="page-badge">P27</span><img class="orig" src="pages/page_0027.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译27</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>示例 5：带有表示提交的表示响应消息</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace-dcp/v1.0/dcp.jsonld&quot;
+  ],
+  &quot;type&quot;: &quot;PresentationResponseMessage&quot;,
+  &quot;presentation&quot;: [
+    &quot;jwtPresentation&quot;
+  ],
+  &quot;presentationSubmission&quot;: {
+    &quot;id&quot;: &quot;Presentation example 2&quot;,
+    &quot;definition_id&quot;: &quot;Example with multiple VPs&quot;,
+    &quot;descriptor_map&quot;: [
+      {
+        &quot;id&quot;: &quot;id_credential&quot;,
+        &quot;format&quot;: &quot;jwt_vp&quot;,
+        &quot;path&quot;: &quot;$.presentation[0]&quot;,
+        &quot;path_nested&quot;: {
+          &quot;id&quot;: &quot;id_nested_credential&quot;,
+          &quot;format&quot;: &quot;jwt_vc&quot;,
+          &quot;path&quot;: &quot;$.vp.verifiableCredential[0]&quot;
+        }
+      }
+    ]
+  }
+}
+</code></pre>
+<hr />
+<h3>§ 5.4.2.1 表示提交</h3>
+<p>支持 presentationDefinition 参数的实现，在 <strong>5.4.1 表示查询消息</strong>中提供了 presentationDefinition 时，<strong>必须</strong>在 <strong>5.4.2 表示响应消息</strong>中包含带有有效<strong>表示提交</strong>的 presentationSubmission 参数。</p>
+<hr />
+<h3>§ 5.4.3 表示验证</h3>
+<p><strong>验证方应当</strong>通过以下方式验证<strong>可验证表示</strong>：</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-28"><div class="side left"><span class="page-badge">P28</span><img class="orig" src="pages/page_0028.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译28</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<ol>
+<li>
+<p><strong>验证方必须</strong>断言<strong>可验证表述</strong>是根据scope或presentationDefinition创建的。</p>
+</li>
+<li>
+<p><strong>验证方必须</strong>使用从<strong>可验证表述</strong>解析出的VerificationMethod中获取的密钥，验证<strong>可验证表述</strong>的签名。DID解析根据<strong>可验证表述</strong>的VerificationMethod中<strong>DID</strong>部分指定的<strong>DID方法</strong>执行。</p>
+</li>
+<li>
+<p><strong>验证方必须</strong>验证<strong>可验证表述</strong>的VerificationMethod具有身份验证<strong>验证关系</strong>。</p>
+</li>
+<li>
+<p><strong>验证方必须</strong>断言<strong>可验证凭证</strong>的VerificationMethod中的<strong>DID</strong>与<strong>可验证凭证</strong>的颁发者具有相同的值。</p>
+</li>
+<li>
+<p><strong>验证方必须</strong>使用从<strong>可验证凭证</strong>解析出的VerificationMethod中获取的密钥，验证<strong>可验证凭证</strong>的签名。DID解析根据<strong>可验证表述</strong>的VerificationMethod中<strong>DID</strong>部分指定的<strong>DID方法</strong>执行。</p>
+</li>
+<li>
+<p>如果<strong>可验证凭证</strong>包含撤销机制，例如StatusList2021，<strong>验证方必须</strong>根据该撤销机制验证<strong>可验证凭证</strong>的状态。</p>
+</li>
+<li>
+<p>如果<strong>可验证表述</strong>包含关于其expiryDate或有效性的任何声明，<strong>验证方必须</strong>验证这些声明。</p>
+</li>
+<li>
+<p>如果任何步骤失败，<strong>验证方必须</strong>认为<strong>可验证表述</strong>无效。</p>
+</li>
+</ol>
+<p>此外，如果数据空间和凭证的特定语义需要密码学持有者绑定，<strong>验证方必须</strong>断言<strong>可验证凭证</strong>中的credentialSubject.id与<strong>可验证表述</strong>的VerificationMethod中的<strong>DID</strong>部分具有相同的值。</p>
+<h2>§ 6. 凭证颁发协议</h2>
+<p>凭证颁发协议定义了用于向<strong>凭证颁发者</strong>请求<strong>可验证凭证</strong>的端点和消息类型。该协议旨在处理可自动颁发凭证以及需要手动工作流的用例。</p>
+<h3>§ 6.1 颁发流程</h3>
+<p>以下时序图描绘了客户端与<strong>凭证颁发者</strong>交互以颁发<strong>可验证凭证</strong>的非规范性流程：</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-29"><div class="side left"><span class="page-badge">P29</span><img class="orig" src="pages/page_0029.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译29</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>客户端实体</h2>
+<ul>
+<li>客户端</li>
+<li>安全令牌服务</li>
+<li>DID 服务</li>
+<li>凭证服务</li>
+</ul>
+<h3>序列：</h3>
+<ol>
+<li>请求  </li>
+<li>包含访问令牌的响应  </li>
+<li>携带自签发ID令牌及访问令牌请求凭证  </li>
+<li>解析DID  </li>
+<li>DID文档响应  </li>
+<li>确认  </li>
+<li>（异步）使用自签发ID令牌访问令牌写入凭证  </li>
+<li>验证令牌并存储凭证  </li>
+</ol>
+<h2>发证方实体</h2>
+<ul>
+<li>发证服务</li>
+</ul>
+<p><em>图 5 签发流程</em></p>
+<ol>
+<li>
+<p>客户端向其<strong>安全令牌服务</strong>发送请求，以获取包含访问令牌的<strong>自签发ID令牌</strong>。用于发起此请求的API由具体实现决定。客户端<strong>可以</strong>包含一组作用域，用于定义希望<strong>发证服务</strong>提供的<strong>可验证凭证</strong>。此作用域集合在带外确定，<strong>可以</strong>派生自<strong>凭证发证方</strong>先前提供给客户端的元数据。</p>
+</li>
+<li>
+<p><strong>安全令牌服务</strong>响应返回<strong>自签发ID令牌</strong>，该令牌<strong>可以</strong>在令牌声明中包含访问令牌。</p>
+</li>
+<li>
+<p>客户端向<strong>发证服务</strong>发起请求以获取一个或多个<strong>可验证凭证</strong>，并包含携带该访问令牌的<strong>自签发ID令牌</strong>。</p>
+</li>
+<li>
+<p><strong>发证服务</strong>根据<strong>自签发ID令牌</strong>sub声明的值解析客户端<strong>DID</strong>。</p>
+</li>
+<li>
+<p><strong>DID 服务</strong>返回DID文档。<strong>发证服务</strong>遵循第4.3.3节“验证自签发ID令牌”的要求对<strong>自签发ID令牌</strong>进行验证。</p>
+</li>
+<li>
+<p><strong>发证服务</strong>拒绝该请求或确认接收。</p>
+</li>
+<li>
+<p>此后，如果<strong>可验证凭证</strong>请求获批，<strong>发证服务</strong>将使用已解析的DID文档获取客户端的<strong>凭证服务</strong>端点（如第5.2节“凭证服务端点发现”所述），并将<strong>可验证凭证</strong>发送至<strong>凭证服务</strong>。该发送操作相对于客户端请求异步执行。<strong>凭证发证方</strong>通过在CredentialMessage中添加其自身的<strong>自签发ID令牌</strong>来进行身份验证。如果客户端初始的<strong>自签发ID令牌</strong>中存在访问令牌，则该访问令牌<strong>必须</strong>包含在<strong>凭证发证方的自签发ID令牌</strong>的令牌声明中。</p>
+</li>
+</ol>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-30"><div class="side left"><span class="page-badge">P30</span><img class="orig" src="pages/page_0030.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译30</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<ol>
+<li><strong>凭证服务</strong>验证<strong>自签发ID令牌</strong>以及（如果存在）访问令牌。它存储<strong>可验证凭证</strong>。</li>
+</ol>
+<h2>§ 6.2 签发方服务端点发现</h2>
+<p>客户端 <strong>DID服务必须</strong>将<strong>签发方服务</strong>作为一个服务条目（<strong>Decentralized Identifiers (DIDs) v1.0</strong>，第5.4节）在由其DID解析的DID文档中提供。该服务条目的type属性<strong>必须</strong>为IssuerService。</p>
+<p><strong>serviceEndpoint</strong>属性<strong>必须</strong>被客户端解释为<strong>签发方服务</strong>的基础URL。以下是一个签发方服务条目的非规范性示例：</p>
+<h3>示例 6：DID文档中的凭证服务条目</h3>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://www.w3.org/ns/did/v1&quot;,
+    &quot;https://w3id.org/dspace-dcp/v1.0/dcp.jsonld&quot;
+  ],
+  &quot;service&quot;: [
+    {
+      &quot;id&quot;: &quot;did:example:123#issuer-service&quot;,
+      &quot;type&quot;: &quot;IssuerService&quot;,
+      &quot;serviceEndpoint&quot;: &quot;https://issuer.example.com&quot;
+    }
+  ]
+}
+</code></pre>
+<h2>§ 6.3 签发方服务基础URL</h2>
+<p>所有端点地址都定义为相对于<strong>签发方服务</strong>基础URL的地址。<strong>凭证签发方</strong>将在其签发的所有<strong>可验证凭证</strong>中，将基础URL用于issuer字段，具体由<strong>所选配置文件的VC DataModel版本</strong>的issuer属性所定义。</p>
+<p>对基础URL不作任何假设，例如，它是域名、子域名还是包含路径。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-31"><div class="side left"><span class="page-badge">P31</span><img class="orig" src="pages/page_0031.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译31</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>§ 6.4 凭证请求 API</h2>
+<p>凭证请求 API 定义了用于请求<em>可验证凭证</em>的<strong>必需</strong> <em>签发者服务</em> 端点。</p>
+<p>请求<strong>必须</strong>在 HTTP Authorization 标头中包含以 Bearer 为前缀的 ID Token，如<strong>4.3.1 可验证呈现访问令牌</strong>中所定义。签发者声明可由<em>凭证服务</em>用于解析客户端的 <em>DID</em>，以获取用于验证和凭证绑定的加密材料。</p>
+<p>ID Token <strong>可以</strong>包含一个令牌声明，该声明是一个持有者令牌，授予对客户端凭证服务中所请求<em>可验证凭证</em>的写入权限，如<strong>5. 可验证呈现协议</strong>中所定义。如果存在该令牌声明，<em>签发者服务</em><strong>必须</strong>使用它。</p>
+<p>持有者令牌<strong>也可以</strong>由<em>签发者服务</em>用于解析客户端<strong>被要求</strong>持有的<em>可验证呈现</em>，以便签发所请求的<em>可验证凭证</em>。</p>
+<p>如果签发者支持预授权码流程，客户端<strong>必须</strong>使用自签发 ID Token 中的 pre-authorized_code 声明向签发者提供预授权码。</p>
+<p><strong>发送方</strong><br />
+作为潜在<em>持有者</em>的客户端</p>
+<p><strong>HTTP 方法</strong><br />
+POST</p>
+<p><strong>URL 路径</strong><br />
+/credentials</p>
+<p><strong>请求</strong><br />
+<em>CredentialRequestMessage</em></p>
+<p><strong>响应</strong><br />
+HTTP 201 或 HTTP 4xx 客户端错误</p>
+<hr />
+<h2>§ 6.4.1 凭证请求消息</h2>
+<p><strong>模式</strong><br />
+<em>JSON Schema</em></p>
+<p><strong>必需</strong> - @context：指定有效的 Json-Ld 上下文（[json-ld11]，第 3.1 节）。<br />
+- type：指定 CredentialRequestMessage 类型的字符串。<br />
+- holderPid：与持有者侧的请求 id 对应的字符串。<br />
+- credentials：具有 id 属性的对象数组，每个对象均引用<strong>6.6.2 CredentialObject</strong>。</p>
+<p>以下是 CredentialRequestMessage 的非规范性示例：</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-32"><div class="side left"><span class="page-badge">P32</span><img class="orig" src="pages/page_0032.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译32</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>示例 7：CredentialRequestMessage</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace-dcp/v1.0/dcp.jsonld&quot;
+  ],
+  &quot;type&quot;: &quot;CredentialRequestMessage&quot;,
+  &quot;holderPid&quot;: &quot;holderPid&quot;,
+  &quot;credentials&quot;: [
+    {
+      &quot;id&quot;: &quot;d5c77b0e-7f4e-4fd5-8c5f-28b5fc3f96d1&quot;
+    },
+    {
+      &quot;id&quot;: &quot;c0f81e68-6d35-4f9d-bc04-51e511b2e46c&quot;
+    }
+  ]
+}
+</code></pre>
+<p>credentials 数组中的每个 ID <strong>必须</strong>是 <strong>6.7 Issuer Metadata API</strong> 返回的 credentialsSupported 中某个对象的 id 值之一。在处理时，**Issuer Service 必须将该字符串值解析为相应的对象。</p>
+<p>成功接收请求后，<strong>Issuer Service 必须以 <code>201 CREATED</code> 予以响应，并将 <code>Location</code> 标头设置为请求状态的位置（</strong>6.8 Credential Request Status API**）。</p>
+<p>如果请求未获授权，**Issuer Service 可以响应 <code>401 Not Authorized</code>，或使用其他 HTTP 状态码指示异常情况。</p>
+<p>如果请求获得批准，签发者端点将向客户端发送确认。当<strong>可验证凭证准备就绪时，</strong>Issuer Service 将使用 <strong>6.5 Storage API</strong> 中定义的 Storage API 异步向客户端的 **Credential Service 发出写入请求。</p>
+<hr />
+<h2>§ 6.5 Storage API</h2>
+<p>Storage API 定义了<strong>必需的 Credential Service</strong> 端点，用于写入已签发的凭证，通常由 <strong>Issuer Service</strong> 调用。</p>
+<p>如果客户端未获授权进行端点请求，**Credential Service 应返回 <code>4xx 客户端错误</code>。确切的错误代码视具体实现而定。</p>
+<p><strong>发送方</strong>  <strong>Issuer Service</strong></p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-33"><div class="side left"><span class="page-badge">P33</span><img class="orig" src="pages/page_0033.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译33</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<p><strong>HTTP 方法</strong> POST<br />
+<strong>URL 路径</strong> /credentials<br />
+<strong>请求</strong> 凭证消息<br />
+<strong>响应</strong> HTTP 2xx 或 HTTP 4xx 客户端错误</p>
+<h2>§ 6.5.1 凭证消息</h2>
+<p><strong>模式</strong> JSON 模式</p>
+<p><strong>必填</strong> - @context：指定一个有效的 Json-Ld 上下文（[json-ld11]，第 3.1 节）。<br />
+- type：指定 CredentialMessage 类型的字符串。<br />
+- issuerPid：与颁发者侧的颁发标识对应的字符串。<br />
+- status：说明请求是成功（ISSUED）还是被拒绝（REJECTED）的字符串。</p>
+<p><strong>可选</strong> - credentials：如下定义的凭证容器 Json 对象数组。<br />
+- holderPid：与持有者侧的颁发标识对应的字符串。<br />
+- rejectionReason：包含请求被拒绝原因的附加信息的字符串。可以为空。</p>
+<p>以下是凭证消息 JSON 体的非规范性示例：</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-34"><div class="side left"><span class="page-badge">P34</span><img class="orig" src="pages/page_0034.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译34</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>示例 8：凭证消息（已签发）</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace-dcp/v1.0/dcp.jsonld&quot;
+  ],
+  &quot;type&quot;: &quot;CredentialMessage&quot;,
+  &quot;credentials&quot;: [
+    {
+      &quot;credentialType&quot;: &quot;MembershipCredential&quot;,
+      &quot;payload&quot;: &quot;&quot;,
+      &quot;format&quot;: &quot;jwt&quot;
+    },
+    {
+      &quot;credentialType&quot;: &quot;OrganizationCredential&quot;,
+      &quot;payload&quot;: &quot;&quot;,
+      &quot;format&quot;: &quot;json-ld&quot;
+    }
+  ],
+  &quot;issuerPid&quot;: &quot;issuerPid&quot;,
+  &quot;holderPid&quot;: &quot;holderPid&quot;,
+  &quot;status&quot;: &quot;ISSUED&quot;
+}
+</code></pre>
+<p>以下示例展示了一个被拒绝的凭证请求 JSON 体：</p>
+<h2>示例 9：凭证消息（已拒绝）</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace-dcp/v1.0/dcp.jsonld&quot;
+  ],
+  &quot;type&quot;: &quot;CredentialMessage&quot;,
+  &quot;issuerPid&quot;: &quot;issuerPid&quot;,
+  &quot;holderPid&quot;: &quot;holderPid&quot;,
+  &quot;status&quot;: &quot;REJECTED&quot;,
+  &quot;rejectionReason&quot;: &quot;final approval not granted&quot;
+}
+</code></pre>
+<p>请注意，<strong>status</strong> 适用于整个请求，即如果有至少一个凭证无法签发，则该请求被视为<em>被拒绝</em>。<strong>status</strong> 的允许值为<em>"ISSUED"</em>和<em>"REJECTED"</em>。<strong>rejectionReason</strong> 字段为<strong>可选</strong>，并且<strong>不应</strong>披露任何机密信息。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-35"><div class="side left"><span class="page-badge">P35</span><img class="orig" src="pages/page_0035.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译35</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>§ 6.5.2 凭证容器</h2>
+<p><strong>凭证消息</strong>的 credentials 属性包含一个 CredentialContainer 对象数组。<strong>凭证容器</strong>对象包含以下属性：</p>
+<h3>架构</h3>
+<p><strong>JSON Schema</strong></p>
+<h4>必需</h4>
+<ul>
+<li>credentialType：指定凭证类型的单一字符串。分别参见 <strong>VC DataModel 1.1</strong> 或 <strong>VC DataModel 2.0</strong>。</li>
+<li>payload：一个 Json 字面量（[json-ld11]，第 4.2.2 节），包含由<strong>所选配置文件的 VC DataModel 版本</strong>定义的<strong>可验证凭证</strong>。</li>
+<li>format：一个 JSON 字符串，描述要颁发的凭证格式。</li>
+</ul>
+<h2>§ 6.6 凭证提供 API</h2>
+<p>某些场景涉及<strong>凭证颁发者</strong>进行初始提供。例如，带外流程<strong>可以</strong>产生一个凭证提供。或者，<strong>凭证颁发者可以</strong>启动密钥轮换流程，该流程<strong>要求</strong>重新颁发<strong>可验证凭证</strong>。在这种情况下，<strong>凭证颁发者</strong>可以在密钥轮换期间主动提示<strong>持有者</strong>请求新的<strong>可验证凭证</strong>。</p>
+<p>凭证提供 API 定义了通知<strong>持有者</strong><strong>可验证凭证</strong>提供的<strong>必需</strong><strong>凭证服务</strong>端点。</p>
+<ul>
+<li><strong>发送方</strong>：<strong>凭证颁发者</strong></li>
+<li><strong>HTTP 方法</strong>：POST</li>
+<li><strong>URL 路径</strong>：/offers</li>
+<li><strong>请求</strong>：<strong>CredentialOfferMessage</strong></li>
+<li><strong>响应</strong>：HTTP 200 或 HTTP 4xx 客户端错误</li>
+</ul>
+<h2>§ 6.6.1 凭证提供消息</h2>
+<h3>架构</h3>
+<p><strong>JSON Schema</strong></p>
+<h4>必需</h4>
+<ul>
+<li>@context：指定一个有效的 Json-Ld 上下文（[json-ld11]，第 3.1 节）。</li>
+<li>type：指定 CredentialOfferMessage 类型的字符串。</li>
+<li>issuer：<strong>凭证颁发者</strong>的 DID。</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-36"><div class="side left"><span class="page-badge">P36</span><img class="orig" src="pages/page_0036.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译36</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<ul>
+<li><strong>credentials</strong>：一个非空 JSON 数组，其中每一项都是一个类型为 <strong>6.6.2 CredentialObject</strong> 的 JSON 对象。</li>
+</ul>
+<p>如果 <strong>credentials</strong> 属性中的条目是<em>稀疏</em>的，即仅包含一个 <strong>id</strong>，则 <strong>6.6.2 CredentialObject</strong> 的所有其他属性的值必须取自 <strong>6.7 Issuer Metadata API</strong> 返回的 <strong>credentialsSupported</strong> 列表。在处理时，<strong>Credential Service</strong> 必须将该字符串值解析为相应的对象。</p>
+<p>以下是凭证提供请求的非规范性示例：</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-37"><div class="side left"><span class="page-badge">P37</span><img class="orig" src="pages/page_0037.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译37</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>示例 10：CredentialOfferMessage</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace-dcp/v1.0/dcp.jsonld&quot;
+  ],
+  &quot;type&quot;: &quot;CredentialOfferMessage&quot;,
+  &quot;issuer&quot;: &quot;issuer&quot;,
+  &quot;credentials&quot;: [
+    {
+      &quot;id&quot;: &quot;d5c77b0e-7f4e-4fd5-8c5f-28b5fc3f96d1&quot;,
+      &quot;type&quot;: &quot;CredentialObject&quot;,
+      &quot;credentialType&quot;: &quot;CompanyCredential&quot;,
+      &quot;offerReason&quot;: &quot;reissue&quot;,
+      &quot;bindingMethods&quot;: [
+        &quot;did:web&quot;
+      ],
+      &quot;profile&quot;: &quot;vc10-s12021/jwt&quot;,
+      &quot;issuancePolicy&quot;: {
+        &quot;id&quot;: &quot;Scalable trust example&quot;,
+        &quot;input_descriptors&quot;: [
+          {
+            &quot;id&quot;: &quot;pd-id&quot;,
+            &quot;constraints&quot;: {
+              &quot;fields&quot;: [
+                {
+                  &quot;path&quot;: [
+                    &quot;$.vc.type&quot;
+                  ],
+                  &quot;filter&quot;: {
+                    &quot;type&quot;: &quot;string&quot;,
+                    &quot;pattern&quot;: &quot;^AttestationCredential$&quot;
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
+</code></pre>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-38"><div class="side left"><span class="page-badge">P38</span><img class="orig" src="pages/page_0038.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译38</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>§ 6.6.2 CredentialObject</h2>
+<h3>模式</h3>
+<p><strong>JSON Schema</strong></p>
+<h4>必选</h4>
+<ul>
+<li><strong>type</strong>: 指定 CredentialObject 类型的字符串。</li>
+<li><strong>id</strong>: 定义此 CredentialObject 唯一且稳定标识符的字符串。</li>
+<li><strong>@context</strong>: 指定有效的 Json-Ld 上下文（[json-ld11]，第3.1节）。由于 credentialObject 通常是被嵌入的，其上下文由包裹它的对象提供。</li>
+</ul>
+<h4>可选</h4>
+<ul>
+<li><strong>credentialType</strong>: 指定所提供凭证类型的单个字符串。</li>
+<li><strong>bindingMethods</strong>: 定义已签发凭证所绑定密钥材料的字符串数组。</li>
+<li><strong>credentialSchema</strong>: 指向 VC 的 credentialSubject 属性中对象凭证模式的 URL。</li>
+<li><strong>profile</strong>: 包含配置文件别名的字符串，例如 "vc20-bss1/jwt"。</li>
+<li><strong>issuancePolicy</strong>: 表示签发所需必选可验证表达式的展示定义 [presentation-ex]。</li>
+<li><strong>offerReason</strong>: 作为字符串的提供理由。有效值可包括重新签发和密钥证明撤销。</li>
+</ul>
+<p>以下是 CredentialObject 的非规范性示例：</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-39"><div class="side left"><span class="page-badge">P39</span><img class="orig" src="pages/page_0039.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译39</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>示例 11：CredentialObject</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace-dcp/v1.0/dcp.jsonld&quot;
+  ],
+  &quot;id&quot;: &quot;d5c77b0e-7f4e-4fd5-8c5f-28b5fc3f96d1&quot;,
+  &quot;type&quot;: &quot;CredentialObject&quot;,
+  &quot;credentialType&quot;: &quot;CompanyCredential&quot;,
+  &quot;credentialSchema&quot;: &quot;https://example.com/credentials/credentialSchema&quot;,
+  &quot;offerReason&quot;: &quot;reissue&quot;,
+  &quot;bindingMethods&quot;: [
+    &quot;did:web&quot;
+  ],
+  &quot;profile&quot;: &quot;vc20-bssl/jwt&quot;,
+  &quot;issuancePolicy&quot;: {
+    &quot;id&quot;: &quot;Scalable trust example&quot;,
+    &quot;input_descriptors&quot;: [
+      {
+        &quot;id&quot;: &quot;pd-id&quot;,
+        &quot;constraints&quot;: {
+          &quot;fields&quot;: [
+            {
+              &quot;path&quot;: [
+                &quot;$.vc.type&quot;
+              ],
+              &quot;filter&quot;: {
+                &quot;type&quot;: &quot;string&quot;,
+                &quot;pattern&quot;: &quot;^AttestationCredential$&quot;
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
+</code></pre>
+<hr />
+<h2>§ 6.7 颁发者元数据 API</h2>
+<p>颁发者元数据 API 定义了<strong>必需的</strong><a href="#issuer-service">颁发者服务</a>端点，用于传达<a href="#credential-issuer">凭证颁发者</a>所支持的可验证凭证类型。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-40"><div class="side left"><span class="page-badge">P40</span><img class="orig" src="pages/page_0040.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译40</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<p><strong>发送方</strong><br />
+客户端</p>
+<p><strong>HTTP方法</strong> GET</p>
+<p><strong>URL路径</strong><br />
+/metadata</p>
+<p><strong>响应</strong><br />
+<a href="#671-issuermetadata">6.7.1 发行者元数据</a> HTTP 200</p>
+<hr />
+<h2>§ 6.7.1 发行者元数据</h2>
+<p><strong>模式</strong><br />
+<a href="#json-schema">JSON Schema</a></p>
+<p><strong>必需</strong> - <code>@context</code>：指定一个有效的 Json-Ld 上下文（[json-ld11]，第 3.1 节）。<br />
+- <code>type</code>：一个指定发行者元数据类型的字符串。<br />
+- <code>issuer</code>：一个包含<a href="#credential-issuer">凭证发行者</a> DID 的字符串。</p>
+<p><strong>可选</strong> - <code>credentialsSupported</code>：一个包含 <a href="#662-credentialobject">6.6.2 凭证对象</a> 元素的 JSON 数组。</p>
+<p>以下是发行者元数据响应对象的非规范性示例：</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-41"><div class="side left"><span class="page-badge">P41</span><img class="orig" src="pages/page_0041.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译41</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>示例 12：IssuerMetadata</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace-dcp/v1.0/dcp.jsonld&quot;
+  ],
+  &quot;type&quot;: &quot;IssuerMetadata&quot;,
+  &quot;issuer&quot;: &quot;did:web:issuer-url&quot;,
+  &quot;credentialsSupported&quot;: [
+    {
+      &quot;id&quot;: &quot;d5c77b0e-7f4e-4fd5-8c5f-28b5fc3f96d1&quot;,
+      &quot;type&quot;: &quot;CredentialObject&quot;,
+      &quot;credentialType&quot;: &quot;CompanyCredential&quot;,
+      &quot;offerReason&quot;: &quot;reissue&quot;,
+      &quot;credentialSchema&quot;: &quot;https://example.com/company-credential-schema.json&quot;,
+      &quot;bindingMethods&quot;: [
+        &quot;did:web&quot;
+      ],
+      &quot;profile&quot;: &quot;vc10-s12021/jwt&quot;,
+      &quot;issuancePolicy&quot;: {
+        &quot;id&quot;: &quot;Scalable trust example&quot;,
+        &quot;input_descriptors&quot;: [
+          {
+            &quot;id&quot;: &quot;pd-id&quot;,
+            &quot;constraints&quot;: {
+              &quot;fields&quot;: [
+                {
+                  &quot;path&quot;: [
+                    &quot;$.vc.type&quot;
+                  ],
+                  &quot;filter&quot;: {
+                    &quot;type&quot;: &quot;string&quot;,
+                    &quot;pattern&quot;: &quot;^AttestationCredential$&quot;
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
+</code></pre>
+<p>© ISO/IEC 2026 – 版权所有，保留所有权利</p></div></div></div><div class="page-pair" id="page-42"><div class="side left"><span class="page-badge">P42</span><img class="orig" src="pages/page_0042.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译42</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<p>credentialsSupported 数组中的每个 CredentialObject 必须包含 <a href="#6.6.2-CredentialObject">6.6.2 CredentialObject</a> 中定义的所有<strong>可选</strong>属性。</p>
+<hr />
+<h2>§ 6.8 凭证请求状态 API</h2>
+<p>凭证请求状态 API 定义了<strong>必需的</strong> <a href="#Issuer-Service">颁发者服务</a> 端点，用于传达 <a href="#Verifiable-Credential">可验证凭证</a> 请求的状态。</p>
+<p><strong>发送方</strong><br />
+客户端</p>
+<p><strong>HTTP 方法</strong><br />
+GET</p>
+<p><strong>URL 路径</strong><br />
+<code>/requests/&lt;request_id&gt;</code>，其中请求 ID 对应于为 <a href="#6.4.1-Credential-Request-Message">6.4.1 凭证请求消息</a> 返回的 location 标头中标识的 ID</p>
+<p><strong>响应</strong><br />
+<a href="#6.8.1-CredentialStatus">6.8.1 凭证状态</a> HTTP 200</p>
+<p><a href="#Issuer-Service">颁发者服务</a> <strong>必须</strong>实现访问控制，使得只有发起请求的客户端<strong>可以</strong>访问特定的请求状态。必须在请求的 HTTP Authorization 标头中提交以 Bearer 为前缀的 <a href="#Self-Issued-ID-Token">自颁发 ID 令牌</a>。</p>
+<hr />
+<h2>§ 6.8.1 凭证状态</h2>
+<p><strong>模式</strong><br />
+<a href="#JSON-Schema">JSON 模式</a></p>
+<p><strong>必需的</strong> - <code>@context</code>：指定一个有效的 Json-Ld 上下文（<a href="#json-ld11">json-ld11</a>，第 3.1 节）。<br />
+- <code>type</code>：指定凭证状态类型的字符串。<br />
+- <code>issuerPid</code>：对应于颁发者侧颁发 ID 的字符串。<br />
+- <code>holderPid</code>：对应于持有者侧颁发 ID 的字符串。<br />
+- <code>status</code>：值为 RECEIVED、REJECTED 或 ISSUED 的字符串。</p>
+<p>以下是凭证状态响应对象的非规范性示例：</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-43"><div class="side left"><span class="page-badge">P43</span><img class="orig" src="pages/page_0043.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译43</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>示例 13：CredentialStatus</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace-dcp/v1.0/dcp.jsonld&quot;
+  ],
+  &quot;type&quot;: &quot;CredentialStatus&quot;,
+  &quot;issuerPid&quot;: &quot;issuerPid&quot;,
+  &quot;holderPid&quot;: &quot;holderPid&quot;,
+  &quot;status&quot;: &quot;RECEIVED&quot;
+}
+</code></pre>
+<hr />
+<h2>§ 6.9 密钥轮换与吊销</h2>
+<p><strong>Issuer Service</strong>实现<strong>应当</strong>支持用于创建<strong>Verifiable Credential</strong>证明的密钥的轮换与吊销。</p>
+<hr />
+<h2>§ 6.9.1 密钥轮换</h2>
+<p>密钥轮换<strong>可以</strong>通过以下方式支持：</p>
+<ol>
+<li>
+<p>在规定的密码使用期之后，启动轮换，生成新的密钥对，并将公钥添加到<strong>Credential Issuer</strong> DID 文档中的 verificationMethod 中。新的私钥用于对新签发的<strong>Verifiable Credential</strong>证明进行签名。</p>
+</li>
+<li>
+<p>旧的私钥停止使用（归档或销毁）。但是，<strong>Credential Issuer</strong> DID 文档中的 verificationMethod 将被保留，以便可以验证已签发的<strong>Verifiable Credential</strong>。</p>
+</li>
+<li>
+<p>在已签发的<strong>Verifiable Credential</strong>到期之前的某个时间点，<strong>Credential Issuer</strong> <strong>可以</strong>向<strong>Holders</strong>提供新的<strong>Verifiable Credential</strong>的要约，并带有 offerReason = reissue 属性。</p>
+</li>
+<li>
+<p>在规定的时间之后，轮换后密钥的 verificationMethod 将从<strong>Credential Issuer</strong> DID 文档中移除。此时间<strong>必须</strong>至少延续到最后一个签发凭证的到期日。此时，任何由旧的（现已轮换的）密钥签名的现有<strong>Verifiable Credential</strong>证明都将变为无效。</p>
+</li>
+</ol>
+<p>遵循此序列的实现者<strong>应当</strong>将已签发的<strong>Verifiable Credential</strong>的 expirationDate/validUntil 属性设置为小于用于对其证明进行签名的密钥的轮换周期。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-44"><div class="side left"><span class="page-badge">P44</span><img class="orig" src="pages/page_0044.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译44</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<p>已轮换的密钥<strong>不应</strong>被停用，直到所有使用它签名的凭证都已过期。</p>
+<h2>§ 6.9.2 密钥撤销</h2>
+<p>密钥撤销<strong>可以</strong>通过以下方式支持：</p>
+<ol>
+<li>在撤销启动后，生成新的密钥对，并将公钥添加到<a href="https://www.w3.org/TR/did-core/#dfn-credential-issuer">凭证发行者</a> DID文档中的<code>verificationMethod</code>中。新的私钥用于对最新签发的<a href="https://www.w3.org/TR/vc-data-model/#dfn-verifiable-credential">可验证凭证</a>证明进行签名。</li>
+<li>旧的私钥被停用（归档或销毁），并且<a href="https://www.w3.org/TR/did-core/#dfn-credential-issuer">凭证发行者</a> DID文档中的<code>verificationMethod</code>被移除。</li>
+<li><a href="https://www.w3.org/TR/did-core/#dfn-credential-issuer">凭证发行者</a><strong>可以</strong>使用<code>offerReason = proof-key-revocation</code>属性，向<a href="https://www.w3.org/TR/vc-data-model/#dfn-holder">持有者</a>提供新的<a href="https://www.w3.org/TR/vc-data-model/#dfn-verifiable-credential">可验证凭证</a>的要约。</li>
+</ol>
+<p>在密钥对撤销时，所有已签发并使用该密钥证明的凭证将立即失效。</p>
+<h2>§ 6.10 可验证凭证撤销</h2>
+<p><a href="https://www.w3.org/TR/vc-data-model/#dfn-verifiable-credential">可验证凭证</a>撤销<strong>必须</strong>使用<a href="https://www.w3.org/TR/verifiable-credentials-status-list-2021/">可验证凭证状态列表 v2021</a>规范来支持。请注意，实现<strong>可以</strong>支持多个列表。</p>
+<h2>§ 7. 一致性</h2>
+<p>除了标记为非规范性的章节外，本规范中的所有编写指南、图表、示例和注释均为非规范性内容。本规范中的所有其他内容均为规范性内容。</p>
+<p>本文档中的关键词<strong>可以</strong>、<strong>必须</strong>、<strong>禁止</strong>、<strong>可选</strong>、<strong>要求</strong>、<strong>应</strong>、<strong>应</strong>和<strong>不应</strong>，当且仅当它们以全大写形式出现时（如此处所示），须按照 BCP 14 [RFC2119] [RFC8174] 中的描述进行解释。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-45"><div class="side left"><span class="page-badge">P45</span><img class="orig" src="pages/page_0045.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译45</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>§ A. 去中心化声明协议配置文件</h2>
+<p>可验证凭证数据模型、撤销系统和证明栈的不同变体使得互操作性变得复杂。DCP 规范的配置文件有助于缩小这些可能性。</p>
+<p>本规范定义了两个配置文件，分别通过一个别名来引用。</p>
+<h2>§ A.1 DCP 配置文件定义</h2>
+<table>
+<thead>
+<tr>
+<th>别名</th>
+<th>VC 数据模型</th>
+<th>撤销系统</th>
+<th>证明栈</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>vc20- bssl/jwt</td>
+<td><a href="https://www.w3.org/TR/vc-data-model/">VC Data Model 2.0</a></td>
+<td><a href="https://w3c.github.io/vc-status-lists/#bitstringstatuslist">BitStringStatusList</a> 使用 JWT/JOSE 的证明</td>
+<td>封装式</td>
+<td>忽略 ttl，使用 validUntil (*)。不支持 JWE。未指定具体的签名算法，因为预期实现者会处理所有广为人知的加密算法，如 RSA、EC 和 EdDSA</td>
+</tr>
+<tr>
+<td>vc11- sl2021/jwt</td>
+<td><a href="https://www.w3.org/TR/vc-data-model/">VC Data Model 1.1</a></td>
+<td><a href="https://w3c.github.io/vc-status-lists/#statuslist2021">StatusList2021</a></td>
+<td>使用 JWT 的外部证明</td>
+<td>不支持 JWE。未指定具体的签名算法，因为预期实现者会处理所有广为人知的加密算法，如 RSA、EC 和 EdDSA</td>
+</tr>
+</tbody>
+</table>
+<p>(<em>) 就其当前形式而言，BitStringStatusList 凭证数据模型与 VC Data Model 2.0 </em><em>存在冲突</em>*，特别是在有效期方面（ttl 与 validUntil）。</p>
+<h2>§ A.1.1 同质性要求</h2>
+<p>可验证凭证<strong>必须</strong>是<em>同质的</em>。这意味着凭证和演示<strong>必须</strong>使用相同的数据模型版本和证明机制。例如，使用 JOSE 封装的证明来保护的可验证凭证（<a href="https://www.w3.org/TR/vc-data-model/">VC Data Model 2.0</a>）会包含在一个同样由 JWT/JOSE 保护的可验证演示中。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-46"><div class="side left"><span class="page-badge">P46</span><img class="orig" src="pages/page_0046.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译46</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<p>异构的可验证凭证集合<strong>必须</strong>封装在多个展示中，使得每个展示仅包含相同数据模型和证明机制的可验证凭证。</p>
+<h2>§ A.2 配置文件编写建议</h2>
+<p>本非规范性章节旨在为希望定义自己的配置文件定义的编写者提供指导。</p>
+<p>至少<strong>必须</strong>定义以下配置文件方面：</p>
+<ul>
+<li>可验证凭证数据模型。</li>
+<li>撤销系统。指定如何检查可验证凭证的有效性和过期时间。</li>
+<li>证明栈。指定如何提供可验证凭证的数据完整性。</li>
+</ul>
+<p>此外，配置文件<strong>可以</strong>被进一步约束，例如，通过限制可接受的密码算法数量。</p>
+<p>在定义配置文件时，如果可能，<strong>应该</strong>使用单一的凭证格式。</p>
+<h2>§ B. 注释</h2>
+<h3>§ B.1 图表清单</h3>
+<ul>
+<li>图 1 发行方-持有方-验证方模型</li>
+<li>图 2 信息流架构</li>
+<li>图 3 去中心化声明协议中的同意</li>
+<li>图 4 展示流程</li>
+<li>图 5 发行流程</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-47"><div class="side left"><span class="page-badge">P47</span><img class="orig" src="pages/page_0047.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译47</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<h2>§ C. 参考文献</h2>
+<h3>§ C.1 规范性引用文件</h3>
+<ul>
+<li>
+<p><strong>[did-core]</strong><br />
+<em>去中心化标识符（DID）v1.0</em>。Manu Sporny；Amy Guy；Markus Sabadello；Drummond Reed。W3C。2022年7月19日。W3C 推荐标准。URL：<br />
+  https://www.w3.org/TR/did-core/</p>
+</li>
+<li>
+<p><strong>[dsp-base]</strong><br />
+<em>数据空间协议 2024-1</em>。Eclipse 数据空间工作组。非官方。URL：<br />
+  https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/</p>
+</li>
+<li>
+<p><strong>[json-ld11]</strong><br />
+<em>JSON-LD 1.1</em>。Gregg Kellogg；Pierre-Antoine Champin；Dave Longley。W3C。2020年7月16日。W3C 推荐标准。URL：https://www.w3.org/TR/json-ld11/</p>
+</li>
+<li>
+<p><strong>[json-schema]</strong><br />
+<em>JSON Schema：一种用于描述 JSON 文档的媒体类型</em>。Austin Wright；Henry Andrews；Ben Hutton；Greg Dennis。互联网工程任务组（IETF）。2022年6月10日。互联网草案。URL：https://datatracker.ietf.org/doc/html/draft-bhutton-json-schema</p>
+</li>
+<li>
+<p><strong>[presentation-ex]</strong><br />
+<em>展示交换 2.1.1</em>。去中心化身份基金会。非官方。URL：<br />
+  https://identity.foundation/presentation-exchange/spec/v2.1.1/</p>
+</li>
+<li>
+<p><strong>[RFC2119]</strong><br />
+<em>用于在 RFC 中指示要求级别的关键词</em>。S. Bradner。IETF。1997年3月。当前最佳实践。URL：https://www.rfc-editor.org/rfc/rfc2119</p>
+</li>
+<li>
+<p><strong>[rfc7519]</strong><br />
+<em>JSON Web Token (JWT)</em>。M. Jones；J. Bradley；N. Sakimura。IETF。2015年5月。提议标准。URL：https://www.rfc-editor.org/rfc/rfc7519</p>
+</li>
+<li>
+<p><strong>[RFC8174]</strong><br />
+<em>RFC 2119 关键词中大写与小写的歧义</em>。B. Leiba。IETF。2017年5月。当前最佳实践。URL：https://www.rfc-editor.org/rfc/rfc8174</p>
+</li>
+<li>
+<p><strong>[rfc9110]</strong><br />
+<em>HTTP 语义</em>。R. Fielding，编；M. Nottingham，编；J. Reschke，编。IETF。2022年6月。互联网标准。URL：https://httpwg.org/specs/rfc9110.html</p>
+</li>
+<li>
+<p><strong>[vc-bitstring-status-list-20230427]</strong><br />
+<em>可验证凭证状态列表 v2021</em>。Manu Sporny；Dave Longley；Orie Steele；Mahmoud Alkhraishi；Michael Prorock。W3C。2023年4月27日。首份公开工作草案。URL：</p>
+</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-48"><div class="side left"><span class="page-badge">P48</span><img class="orig" src="pages/page_0048.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译48</span><div class="translation-content"><h1>ISO/IEC DIS 26451:2026(en)</h1>
+<p>https://www.w3.org/TR/2023/WD-vc-status-list-20230427/</p>
+<h2>§ C.2 资料性引用</h2>
+<h3>[rfc6749]</h3>
+<p><strong>OAuth 2.0 授权框架</strong>。D. Hardt，编。IETF。2012年10月。建议标准。URL: https://www.rfc-editor.org/rfc/rfc6749</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-49"><div class="side left"><span class="page-badge">P49</span><img class="orig" src="pages/page_0049.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译49</span><div class="translation-content"><p>（此页面为空白，无任何文字内容。）</p></div></div></div><div class="page-pair" id="page-50"><div class="side left"><span class="page-badge">P50</span><img class="orig" src="pages/page_0050.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译50</span><div class="translation-content"><p>（空白页面，无文字内容）</p></div></div></div><script>document.querySelectorAll(".side.left img.orig").forEach(i=>i.addEventListener("click",function(){this.style.maxWidth=this.style.maxWidth==="none"?"100%":"none"}))</script></body></html>

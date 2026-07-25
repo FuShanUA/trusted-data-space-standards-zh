@@ -1,0 +1,3100 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>2、BS ISO-IEC 26450 Information technology — Eclipse Dataspace Protocol (DSP)</title><style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,'PingFang SC',sans-serif;background:#1a1a1a}.toolbar{position:fixed;top:0;left:0;right:0;z-index:1000;background:#222;color:#eee;padding:8px 20px;display:flex;gap:16px;font-size:13px;border-bottom:1px solid #444}.toolbar a{color:#6cf;text-decoration:none}.page-pair{display:flex;min-height:calc(100vh-40px);border-bottom:1px solid #333}.side{width:50%;position:relative}.side.left{background:#2a2a2a;overflow:hidden;display:flex;align-items:flex-start;justify-content:center}.side.right{background:#fafafa;overflow-y:auto}.side.left img.orig{max-width:100%;height:auto;display:block;cursor:zoom-in}.page-badge{position:absolute;top:8px;left:8px;z-index:10;background:rgba(0,0,0,.7);color:#fff;padding:3px 10px;border-radius:4px;font-size:12px}.page-badge.right{background:rgba(0,100,200,.85)}.translation-content{padding:24px 28px;font-size:14px;line-height:1.9;color:#222}.translation-content h1{font-size:20px;margin-top:1.2em;border-left:4px solid #06c;padding-left:10px}.translation-content h2{font-size:17px;margin-top:1em}.translation-content h3{font-size:15px;margin-top:.8em}.translation-content p{margin-bottom:.6em}.translation-content ul,.translation-content ol{margin-left:1.8em;margin-bottom:.6em}.translation-content li{margin-bottom:.2em}.translation-content table{border-collapse:collapse;width:100%;margin:12px 0;font-size:13px}.translation-content th,.translation-content td{border:1px solid #ccc;padding:6px 10px}.translation-content th{background:#e8e8e8}.translation-content strong{font-weight:600}@media print{.toolbar{display:none}.page-pair{page-break-after:always;min-height:auto}.side.left{background:#fff}.side.right{overflow:visible}}@media(max-width:768px){.page-pair{flex-direction:column}.side{width:100%}}</style></head><body><div class="toolbar"><a href="../index.html">← 目录</a><span>2、BS ISO-IEC 26450 Information technology — Eclips</span></div><div style="height:40px"></div><div class="page-pair" id="page-1"><div class="side left"><span class="page-badge">P1</span><img class="orig" src="pages/page_0001.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译1</span><div class="translation-content"><h1>公开征求意见草案</h1>
+<p>表格 36</p>
+<p>DPC: 26/30550718 DC</p>
+<p><strong>bsi.</strong></p>
+<p>BSI 集团总部<br />
+389 Chiswick High Road London W4 4AL<br />
+电话: +44 (0)20 8996 9000<br />
+传真: +44 (0)20 8996 7400<br />
+www.bsigroup.com</p>
+<p>日期: 2026年2月4日<br />
+来源: 国际</p>
+<hr />
+<p><strong>接收意见的最晚日期: 2026年3月30日</strong><br />
+项目编号: 2025/03907</p>
+<p>负责委员会: ICT/1 信息系统协调</p>
+<p>相关委员会:</p>
+<hr />
+<p><strong>标题:</strong> BS ISO/IEC 26450 草案 信息技术 — Eclipse Dataspace Protocol (DSP).</p>
+<p>如果您了解任何可能有助于澄清或识别该标准的关键词，或了解本标准的以下内容，请通知 <a href="mailto:admin.start@bsigroup.com">admin.start@bsigroup.com</a>：</p>
+<p>i) 存在任何与第三方 IPR、专利或版权相关的问题<br />
+ii) 影响其他国家标准<br />
+iii) 需要额外的国家指南或信息</p>
+<hr />
+<p><strong>警告：这是草案，不得作为英国标准对待或使用。本草案在2026年3月30日之后不再有效</strong></p>
+<p>发布本草案是为了允许利益相关方提出意见；所有意见将在发布前予以考虑。通常不会发送确认收妥的通知。<strong>关于提交意见的信息见反面。</strong></p>
+<p>未经 BSI 事先书面许可，不得以任何形式复制本草案，但《1988年版权、设计和专利法》允许的情况除外，或者为了在提名组织内部传阅以作说明之用的情况除外。电子形式的传阅仅限于由委员会成员通过电子邮件在此类组织内部进行传播。</p>
+<p>可从 BSI 商店 <a href="http://shop.bsigroup.com">http://shop.bsigroup.com</a> 或 BSI 客户服务部购买本草案的更多副本，电话：+44(0) 20 8996 9001 或电子邮件 cservices@bsigroup.com。英国、国际和国外标准也可向 BSI 客户服务部索取。</p>
+<p>关于上述委员会中所代表合作组织的信息，可从 <a href="https://standardsdevelopment.bsigroup.com/">https://standardsdevelopment.bsigroup.com/</a> 获取。</p>
+<hr />
+<p>电子邮件: <a href="mailto:admin.start@bsigroup.com">admin.start@bsigroup.com</a></p></div></div></div><div class="page-pair" id="page-2"><div class="side left"><span class="page-badge">P2</span><img class="orig" src="pages/page_0002.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译2</span><div class="translation-content"><h1>引言</h1>
+<p>本标准草案基于国内与国际层面的讨论制定。欢迎您对本草案提出意见，您的意见将有助于后续正式标准的编制工作。</p>
+<p>对于国际标准，意见将由相关的英国国家委员会审议，随后将达成共识的英国投票结果及意见提交至国际委员会，由其决定后续的适当处理措施。若该国际标准获得批准，其文本通常会作为英国标准发布。</p>
+<p>对于国家标准，意见将由相关的英国国家委员会审议，最终编制的标准将作为英国标准发布。</p>
+<h1>英国投票</h1>
+<p>请指出您是否认为英国应就此草案提交反对（并附上技术理由作为支持）或赞成票。若您知晓本标准草案不应作为英国标准发布的任何原因，请一并指出。</p>
+<hr />
+<h1>意见提交</h1>
+<ul>
+<li>不接受带批注的草案，此类文件将被退回。</li>
+<li>所有意见均应通过 <a href="https://standardsdevelopment.bsigroup.com/">https://standardsdevelopment.bsigroup.com/</a> 在线提交。您需要先完成注册才能发表意见。</li>
+</ul>
+<h1>意见与秘书处意见模板</h1>
+<table>
+<thead>
+<tr>
+<th>日期：xx/xx/20xx</th>
+<th>文件：ISO/DIS xxxx</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>1</th>
+<th>2</th>
+<th>(3)</th>
+<th>4</th>
+<th>5</th>
+<th>(6)</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>成员团体</td>
+<td>条款号/子条款号/附录（如 3.1）</td>
+<td>段落/图/表/注</td>
+<td>意见类型</td>
+<td>成员团体提出的意见（修改理由）</td>
+<td>成员团体建议的修改</td>
+<td>秘书处对所提交每条意见的评审意见</td>
+</tr>
+<tr>
+<td></td>
+<td>3.1</td>
+<td>定义 1</td>
+<td>编辑性</td>
+<td>定义含糊不清，需要澄清。</td>
+<td>修改为：“……以便未连接的电源连接器……”</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>6.4</td>
+<td>第2段</td>
+<td>技术性</td>
+<td>不能支持将UV光度计作为替代方案，因为其在英国的使用过程中遇到了严重问题。</td>
+<td>删除对UV光度计的引用。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div></div></div><div class="page-pair" id="page-3"><div class="side left"><span class="page-badge">P3</span><img class="orig" src="pages/page_0003.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译3</span><div class="translation-content"><h1>草案</h1>
+<p>国际<br />
+标准  </p>
+<hr />
+<h2>ISO/IEC DIS 26450</h2>
+<h3>信息技术 — Eclipse</h3>
+<p>数据空间协议 (DSP)  </p>
+<p>ICS: 35.030  </p>
+<hr />
+<p><strong>ISO/IEC JTC 1</strong><br />
+秘书处：<strong>ANSI</strong><br />
+投票开始日期：<br />
+<strong>2026-02-04</strong><br />
+投票截止日期：<br />
+<strong>2026-04-29</strong>  </p>
+<hr />
+<p>本文件按委员会秘书处收到的原文进行传阅。</p>
+<hr />
+<p>参考编号<br />
+ISO/IEC DIS 26450:2026(en)</p>
+<hr />
+<p>本文件为征求意见和批准而传阅的草案。<br />
+因此，其内容可能会有所更改，<br />
+在正式作为国际标准发布之前，<br />
+不得作为国际标准引用。  </p>
+<p>除了评估国际标准草案是否适用于<br />
+工业、技术、商业和用户目的外，<br />
+有时还需结合其可能成为<br />
+国家法规引用标准的<br />
+潜力来加以考虑。  </p>
+<p>鼓励本草案收件人在提交<br />
+意见时，一并通知其所知的<br />
+任何相关专利权利，并提供<br />
+支持性证明文件。  </p>
+<p>© ISO/IEC 2026</p></div></div></div><div class="page-pair" id="page-4"><div class="side left"><span class="page-badge">P4</span><img class="orig" src="pages/page_0004.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译4</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<hr />
+<p><img alt="" src="https://i.imgur.com/1.png" /><br />
+<strong>受版权保护的文件</strong></p>
+<p>© ISO/IEC 2026</p>
+<p>版权所有。除非另有规定或实施上下文所需，未经事先书面许可，不得以任何形式或任何方式（包括复印、发布到互联网或内部网）复制或以其他方式使用本出版物的任何部分。可向以下地址的 ISO 或申请者所在国的 ISO 成员机构申请许可。</p>
+<p>ISO 版权办公室<br />
+CP 401 • Ch. de Blandonnet 8<br />
+CH-1214 Vernier, Geneva<br />
+电话：+41 22 749 01 11<br />
+电子邮件：copyright@iso.org<br />
+网址：<a href="http://www.iso.org">www.iso.org</a></p>
+<p>在瑞士出版</p>
+<p>© ISO/IEC 2026 – 版权所有<br />
+ii</p></div></div></div><div class="page-pair" id="page-5"><div class="side left"><span class="page-badge">P5</span><img class="orig" src="pages/page_0005.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译5</span><div class="translation-content"><h1>数据空间协议 2025-1</h1>
+<p><strong>2025年11月12日</strong></p>
+<blockquote>
+<p>▼ 关于本文档的更多详情</p>
+</blockquote>
+<p><strong>最新发布版本：</strong><br />
+https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/2025-1-err1</p>
+<p><strong>最新编辑草案：</strong><br />
+https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/</p>
+<p><strong>历史：</strong><br />
+提交历史</p>
+<p><strong>编辑：</strong><br />
+Sebastian Steinbuss（国际数据空间协会）</p>
+<p><strong>作者：</strong><br />
+Peter Koen（Microsoft）<br />
+Maarten Kollenstart（TNO）<br />
+James Marino（Metaform Systems）<br />
+Julia Pampus（Fraunhofer ISST）<br />
+Anil Turkmayali（国际数据空间协会）<br />
+Sebastian Steinbuss（国际数据空间协会）<br />
+Arno Weiß（SAP）</p>
+<p><strong>反馈：</strong><br />
+GitHub eclipse-dataspace-protocol-base/DataspaceProtocol（拉取请求、新问题、未解决的问题）</p>
+<p>本文档基于 Apache License, Version 2.0 许可证授权。<br />
+版权所有 © 2025 The Eclipse Foundation AISBL。</p>
+<hr />
+<h2>摘要</h2>
+<p>数据空间协议是一项规范，旨在促进受使用控制管理且基于 Web 技术的实体之间进行可互操作的数据共享。本规范定义了实体发布数据、协商协议以及访问数据所需的架构和协议，作为被称为数据空间的技术系统联邦的一部分。</p>
+<h2>本文档的状态</h2>
+<p>此版本（2025-1）的数据空间协议规范是规范的发布版本，被认为是稳定的。后续的更改不应影响合规性。对规范所做的所有更改均可在 GitHub 仓库中查阅——包括 2024-1 在内及之前的版本由国际数据空间协会管理，此后由 Eclipse 数据空间工作组管理。</p>
+<h2>目录</h2>
+<ul>
+<li><strong>摘要</strong></li>
+<li><strong>本文档的状态</strong></li>
+<li>
+<ol>
+<li>引言</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>范围</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>术语和定义</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>通用要求</li>
+</ol>
+</li>
+<li>4.1 授权</li>
+<li>4.2 架构与上下文</li>
+<li>4.3 版本暴露<ul>
+<li>4.3.1 HTTPS 绑定</li>
+</ul>
+</li>
+<li>4.4 服务端点发现</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-6"><div class="side left"><span class="page-badge">P6</span><img class="orig" src="pages/page_0006.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译6</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>5. 目录协议</h2>
+<h3>5.1 引言</h3>
+<h3>5.2 消息类型</h3>
+<ul>
+<li>5.2.1 目录请求消息</li>
+<li>5.2.2 数据集请求消息</li>
+</ul>
+<h3>5.3 响应类型</h3>
+<ul>
+<li>5.3.1 ACK - 目录</li>
+<li>5.3.2 ACK - 数据集</li>
+<li>5.3.3 ERROR - 目录错误</li>
+</ul>
+<h3>5.4 技术考量</h3>
+<ul>
+<li>5.4.1 查询与过滤表达式</li>
+<li>5.4.2 复制协议</li>
+<li>5.4.3 安全</li>
+<li>5.4.4 目录代理</li>
+</ul>
+<h2>6. 目录 HTTPS 绑定</h2>
+<h3>6.1 引言</h3>
+<ul>
+<li>6.1.1 前置条件</li>
+<li>6.1.2 目录错误</li>
+</ul>
+<h3>6.2 路径绑定</h3>
+<ul>
+<li>6.2.1 目录请求端点</li>
+<li>6.2.2 数据集请求端点</li>
+</ul>
+<h3>6.3 技术考量</h3>
+<ul>
+<li>6.3.1 分页</li>
+<li>6.3.2 压缩</li>
+</ul>
+<h2>7. 合约协商协议</h2>
+<h3>7.1 引言</h3>
+<ul>
+<li>7.1.1 状态</li>
+<li>7.1.2 状态机</li>
+</ul>
+<h3>7.2 消息类型</h3>
+<ul>
+<li>7.2.1 合约请求消息</li>
+<li>7.2.2 合约提供消息</li>
+<li>7.2.3 合约协议消息</li>
+<li>7.2.4 合约协议验证消息</li>
+<li>7.2.5 合约协商事件消息</li>
+<li>7.2.6 合约协商终止消息</li>
+</ul>
+<h3>7.3 响应类型</h3>
+<ul>
+<li>7.3.1 ACK - 合约协商</li>
+<li>7.3.2 ERROR - 合约协商错误</li>
+</ul>
+<h2>8. 合约协商 HTTPS 绑定</h2>
+<h3>8.1 引言</h3>
+<ul>
+<li>8.1.1 前置条件</li>
+<li>8.1.2 合约协商错误</li>
+<li>8.1.3 授权</li>
+</ul>
+<h3>8.2 提供者路径绑定</h3>
+<ul>
+<li>8.2.1 合约协商端点</li>
+<li>8.2.2 合约请求端点（初始化）</li>
+<li>8.2.3 合约请求端点</li>
+<li>8.2.4 合约协商事件端点</li>
+<li>8.2.5 合约协议验证端点</li>
+<li>8.2.6 合约协商终止端点</li>
+</ul>
+<h3>8.3 消费者路径绑定</h3>
+<ul>
+<li>8.3.1 前置条件</li>
+<li>8.3.2 合约协商端点</li>
+<li>8.3.3 合约提供端点（初始化）</li>
+<li>8.3.4 合约提供端点</li>
+<li>8.3.5 合约协议端点</li>
+<li>8.3.6 合约协商事件端点</li>
+<li>8.3.7 合约协商终止端点</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-7"><div class="side left"><span class="page-badge">P7</span><img class="orig" src="pages/page_0007.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译7</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>9. 传输流程协议</h2>
+<h3>9.1 引言</h3>
+<ul>
+<li>9.1.1 前提条件</li>
+<li>9.1.2 状态</li>
+<li>9.1.3 状态机</li>
+</ul>
+<h3>9.2 消息类型</h3>
+<ul>
+<li>9.2.1 传输请求消息</li>
+<li>9.2.2 传输启动消息</li>
+<li>9.2.3 传输暂停消息</li>
+<li>9.2.4 传输完成消息</li>
+<li>9.2.5 传输终止消息</li>
+</ul>
+<h3>9.3 响应类型</h3>
+<ul>
+<li>9.3.1 确认 - 传输流程</li>
+<li>9.3.2 错误 - 传输错误</li>
+</ul>
+<h2>10. 传输流程 HTTPS 绑定</h2>
+<h3>10.1 引言</h3>
+<ul>
+<li>10.1.1 前提条件</li>
+<li>10.1.2 传输错误</li>
+</ul>
+<h3>10.2 提供方路径绑定</h3>
+<ul>
+<li>10.2.1 传输流程端点</li>
+<li>10.2.2 传输请求端点</li>
+<li>10.2.3 传输启动端点</li>
+<li>10.2.4 传输完成端点</li>
+<li>10.2.5 传输终止端点</li>
+<li>10.2.6 传输暂停端点</li>
+</ul>
+<h3>10.3 消费方回调路径绑定</h3>
+<ul>
+<li>10.3.1 前提条件</li>
+<li>10.3.2 传输启动端点</li>
+<li>10.3.3 传输完成端点</li>
+<li>10.3.4 传输终止端点</li>
+<li>10.3.5 传输暂停端点</li>
+</ul>
+<h2>11. 一致性</h2>
+<h3>A. 底层类型定义</h3>
+<h3>B. 注释</h3>
+<ul>
+<li>B.1 图表清单</li>
+</ul>
+<h3>C. 参考文献</h3>
+<ul>
+<li>C.1 规范性引用文件</li>
+<li>C.2 资料性引用文件</li>
+</ul>
+<hr />
+<h1>§ 1. 引言</h1>
+<p><strong>数据空间协议</strong>用于<strong>数据空间</strong>环境中，其描述和定义见后续章节，目的是支持<strong>互操作性</strong>。在此背景下，本规范为<strong>数据空间中的参与方</strong>提供基础的技术互操作性。</p>
+<p>本规范建立在位于 <strong>ISO OSI 模型</strong> (ISO/IEC 7498-1:1994) 各层中的协议之上，例如超文本传输协议 (HTTP)。本规范的目的在于定义独立于此类协议的系统间交互，但描述如何以明确且可扩展的方式实现此类交互。为此，本规范描述了在此过程中交换的消息，并基于<strong>数据空间</strong>的关键术语和概念，将状态及其转换规定为状态机。在此基础之上，描述了与<strong>数据传输协议</strong>（例如安全超文本传输协议 (HTTPS)）的绑定。</p>
+<p><em>注：</em>本规范不涵盖数据传输本身。虽然这由<strong>传输流程协议</strong>控制（例如传输通道的启动或其退役），但数据传输本身，特别是技术异常的处理，是传输协议的责任。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-8"><div class="side left"><span class="page-badge">P8</span><img class="orig" src="pages/page_0008.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译8</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<p>本规范中使用的类和定义尽可能复用不同的标准和规范，特别是数据目录词汇表（DCAT）[vocab-dcat-3]和开放数字权利语言（ODRL）[odrl-model]。然而，由于外部定义允许不同的解释或提供了超出需求的属性，本规范利用原始定义的<strong>配置文件</strong>，而非完整的原始表达能力。但是，并非每个符合标准的类都可能符合<strong>数据空间配置文件</strong>。它们不是独立的工件，而是隐式包含在本规范<strong>消息类型</strong>的JavaScript对象表示法（JSON）模式中。</p>
+<p>本规范由以下文档组织而成：<br />
+- <strong>3. 术语和定义</strong>文档定义了关键术语。<br />
+- <strong>4. 通用要求</strong>声明了横切功能，例如本协议支持版本的声明和通用数据处理规则。<br />
+- <strong>5. 目录协议</strong>和<strong>6. 目录HTTPS绑定</strong>分别定义了如何将<strong>目录</strong>作为HTTPS端点发布和访问。<br />
+- <strong>7. 合同协商协议</strong>和<strong>8. 合同协商HTTPS绑定</strong>文档定义了如何通过HTTPS端点进行和请求<strong>合同协商</strong>。<br />
+- <strong>9. 传输过程协议</strong>和<strong>10. 传输过程HTTPS绑定</strong>文档定义了如何通过HTTPS端点管理使用给定<strong>数据传输协议</strong>的<strong>传输过程</strong>。</p>
+<h2>§ 2. 范围</h2>
+<p>在自治实体之间共享数据，需要提供元数据，以便通过使用数据传输（或应用层）协议来促进<strong>数据集</strong>的传输。</p>
+<p>本文件提供了如何提供此元数据的指南：<br />
+- 本文件规定了如何通过<strong>目录</strong>公布<strong>数据集</strong>（复用[vocab-dcat-3]的术语）。<br />
+- 本文件规定了如何将数据使用要求表达为<strong>策略</strong>（复用[odrl-model]词汇表的术语）。<br />
+- 本文件规定了在<strong>合同协商</strong>期间，管理数据使用的<strong>协议</strong>如何进行语法表达和电子协商。<br />
+- 本文件规定了如何使用<strong>传输过程协议</strong>访问<strong>数据集</strong>。</p>
+<p>本文件不适用于<strong>数据传输协议</strong>。</p>
+<h2>§ 3. 术语和定义</h2>
+<p>以下术语和定义介绍了支撑<strong>数据空间</strong>及其通信协议的核心概念、实体和关系。并非所有的<strong>数据空间</strong>实体都有具体的<em>技术</em>物化；有些实体<em>可以</em>作为纯逻辑结构存在。</p>
+<h3>协议</h3>
+<p>与特定<strong>数据集</strong>相关的具体<strong>策略</strong>，已由<strong>提供方</strong>和<strong>消费方</strong>达成一致。它是<strong>合同协商</strong>的结果，定义了针对<strong>数据集</strong>达成的<strong>策略</strong>。</p>
+<h3>目录</h3>
+<p>代表<strong>提供方</strong>公布的<strong>要约</strong>的条目集合。</p>
+<h3>目录协议</h3>
+<p>用于从<strong>目录服务</strong>请求<strong>目录</strong>的一组允许的<strong>消息类型</strong>。</p>
+<h3>目录服务</h3>
+<p>向<strong>参与者</strong>提供并使其可访问<strong>目录</strong>的<strong>参与者代理</strong>。</p>
+<h3>连接器（数据服务）</h3>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-9"><div class="side left"><span class="page-badge">P9</span><img class="orig" src="pages/page_0009.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译9</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<p>一个通过实现<strong>数据空间协议</strong>与其他<strong>连接器</strong>执行<strong>合约协商</strong>和<strong>传输过程</strong>操作的<strong>参与者代理</strong>。它生成<strong>协议</strong>并管理<strong>数据集</strong>共享。</p>
+<h2>消费者</h2>
+<p>请求访问所提供<strong>数据集</strong>的<strong>参与者</strong>。</p>
+<h2>合约协商</h2>
+<p>在<strong>提供者</strong>和<strong>消费者</strong>之间建立<strong>协议</strong>的一系列交互。它是<strong>合约协商协议</strong>状态机的一个实例化。合约协商的结果<strong>可能</strong>是生成一份<strong>协议</strong>。</p>
+<h2>合约协商协议</h2>
+<p>定义为状态机的一系列允许的<strong>消息类型</strong>序列。</p>
+<h2>数据集</h2>
+<p>可由<strong>参与者</strong>共享的数据或技术服务。</p>
+<h2>数据空间</h2>
+<p>治理框架和支持服务，用于建立可信赖性，并通过一致同意的<strong>策略</strong>集合、语义模型、协议和流程实现数据共享</p>
+<p>[来源：待发布的 ISO/IEC 20151]</p>
+<p>注1：本规范仅涵盖基于技术服务促进实体间可互操作的<strong>数据集</strong>共享的协议。数据空间的总体概念和特征在 ISO/IEC 20151 中描述。</p>
+<h2>数据空间协议</h2>
+<p>实现<strong>数据空间</strong>中<strong>参与者代理</strong>之间交互的消息和消息序列的集合。这可能需要额外的概念，这些概念不在本规范自身的范围内。</p>
+<h2>数据传输协议</h2>
+<p>通过定义格式、错误处理和流控制来规定数据如何通过网络传输的一组规则和约定。示例包括 HTTP、FTP、MQTT 和 AMQP。</p>
+<h2>消息类型</h2>
+<p>消息结构的定义。</p>
+<h2>要约</h2>
+<p>与特定<strong>数据集</strong>关联的具体<strong>策略</strong>。</p>
+<h2>参与者</h2>
+<p>一个或多个<strong>数据空间</strong>的成员，提供和/或消费<strong>数据集</strong>。它注册代表其执行任务的<strong>参与者代理</strong>。</p>
+<h2>参与者代理</h2>
+<p>代表<strong>参与者</strong>在<strong>数据空间</strong>中执行操作和交互的技术系统，例如发布<strong>目录</strong>或参与<strong>传输过程</strong>。它是一个逻辑构造，不一定对应于单个运行时进程。虽然大多数交互发生在所谓的<strong>连接器</strong>之间，但仍需要与其他系统进行一些交互。</p>
+<h2>策略</h2>
+<p>定义<strong>数据集</strong>使用条款的一组规则、职责和义务。</p>
+<h2>配置文件</h2>
+<p>规范的约束或子集，强制要求外部定义类的每次出现均符合原始定义。</p>
+<h2>提供者</h2>
+<p>提供<strong>数据集</strong>的<strong>参与者</strong>。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-10"><div class="side left"><span class="page-badge">P10</span><img class="orig" src="pages/page_0010.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译10</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>传输流程</h2>
+<p><strong>提供方</strong>与<strong>消费方</strong>之间的一组交互，旨在根据<strong>协议</strong>条款授予对<strong>数据集</strong>的访问权限。它是<strong>传输流程协议</strong>状态机的一个实例化。</p>
+<h2>传输流程协议</h2>
+<p>定义为状态机的一组允许的<strong>消息类型</strong>序列。</p>
+<hr />
+<h2>§ 4. 通用要求</h2>
+<h3>§ 4.1 授权</h3>
+<p>对 HTTPS 端点的所有请求<strong>应当</strong>使用 <strong>Authorization</strong> 标头来包含授权令牌。此类令牌的语义不属于本规范的范围。如果<strong>连接器</strong>不需要授权，则 <strong>Authorization</strong> HTTP 标头是<strong>可选的</strong>。</p>
+<hr />
+<h3>§ 4.2 模式与上下文</h3>
+<p>所有协议消息均通过 <strong>[json-schema]</strong> 进行规范性定义。本规范还使用 JSON-LD 1.1，并提供了一个 JSON-LD 上下文用于序列化数据结构和<strong>消息类型</strong>，因为这有助于扩展性。JSON-LD 上下文旨在通过压缩生成消息序列化，这些序列化能够通过给定<strong>消息类型</strong>对应的 JSON Schema 验证。这使得实现可以选择将消息作为纯 JSON 或 JSON-LD 进行处理，并在这两种方法之间保持互操作性。鼓励使用 JSON-LD 的配置文件提供类似的上下文，以促进这种实现互操作性的方法。由于本规范的 JSON-LD 对象是 @protected 的，建议<strong>配置文件</strong>作者将其自定义术语定义为受保护的，以便尽早发现术语重定义。</p>
+<hr />
+<h3>§ 4.3 版本暴露</h3>
+<p>实现 <strong>Dataspace Protocol M4Y</strong> 的<strong>连接器</strong>在不同的版本和绑定上运行。因此，它们必须能够可靠且明确地发现此类信息。每个<strong>连接器必须</strong>提供一个以统一资源标识符 (URI) 片段 <code>/well-known/dspace-version</code> 结尾的版本元数据端点。此端点的位置<strong>应当</strong>遵循 <strong>[rfc8615]</strong>。</p>
+<p><strong>连接器必须</strong>通过返回包含至少一个项目的 <strong>VersionResponse</strong> 来响应相应的 HTTPS 请求。</p>
+<h4>VersionResponse</h4>
+<p>| protocolVersions | 必需 | array[Version] |</p>
+<p>该项将版本标签（version 属性）与端点的路径连接起来。path 属性的语义由每个协议绑定指定。<strong>serviceId</strong> 是 <strong>Data Service</strong> 的唯一标识符，允许对不同 <strong>Data Services</strong> 跨版本公开的 <strong>Dataspace Protocol</strong> 端点进行分组。<strong>binding</strong> 描述 <strong>Dataspace Protocol</strong> 绑定，例如 HTTPS。<strong>identifierType</strong> 描述用于在协议通信中指代参与者的标识符类型。</p>
+<h4>Version</h4>
+<table>
+<thead>
+<tr>
+<th>binding</th>
+<th>必需</th>
+<th>string</th>
+<th>必须为以下之一：HTTPS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>path</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td>version</td>
+<td>必需</td>
+<td>any</td>
+<td></td>
+</tr>
+<tr>
+<td>auth</td>
+<td>可选</td>
+<td>Auth</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-11"><div class="side left"><span class="page-badge">P11</span><img class="orig" src="pages/page_0011.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译11</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<table>
+<thead>
+<tr>
+<th>identifierType</th>
+<th><strong>可选</strong></th>
+<th>string</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>serviceId</td>
+<td><strong>可选</strong></td>
+<td>string</td>
+</tr>
+</tbody>
+</table>
+<p>auth 描述了如何通过协议、版本字符串和 profile 数组来保护 <strong>Dataspace Protocol</strong> 端点。</p>
+<hr />
+<h3>Auth</h3>
+<table>
+<thead>
+<tr>
+<th>protocol</th>
+<th><strong>必需</strong></th>
+<th>string</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>version</td>
+<td><strong>必需</strong></td>
+<td>string</td>
+</tr>
+<tr>
+<td>profile</td>
+<td><strong>可选</strong></td>
+<td>array</td>
+</tr>
+</tbody>
+</table>
+<p>此数据对象<strong>必须</strong>符合 <strong>JSON schema</strong>。发起请求的 <strong>Connector 可以</strong>从响应中的端点中进行选择。如果 <strong>Connector</strong> 无法识别匹配的 <strong>Dataspace Protocol</strong> 版本，则<strong>必须</strong>终止通信。版本端点<strong>必须</strong>是无版本且无需认证的。</p>
+<hr />
+<h2>§ 4.3.1 HTTPS 绑定</h2>
+<p>使用 <strong>Dataspace Protocol</strong> HTTPS 绑定时，path 属性是一个绝对统一资源定位符 (URL) 路径段，需将其追加到 <code>&lt;root&gt;</code> 以发现该版本的所有端点。<code>&lt;root&gt;</code> 与 path 的拼接结果即为 <code>&lt;base&gt;</code>。</p>
+<p>以下示例展示了一个 <strong>Connector</strong> 在 <code>&lt;root&gt;/some/path/2024-1</code> 提供 2024-1 版本的 HTTPS 绑定，在 <code>&lt;root&gt;/some/path/2025-1</code> 提供 2025-1 版本的端点，以及另一个 <strong>Connector</strong> 在同一根 URL 下的 <code>&lt;root&gt;/different/path/2025-1</code> 提供端点——其中部分端点会标示相关的认证协议覆盖层。在以下示例中，<code>&lt;root&gt;</code> 分别为 <code>https://provider.com</code> 或 <code>https://provider.com/path-to-root/</code>。</p>
+<hr />
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-12"><div class="side left"><span class="page-badge">P12</span><img class="orig" src="pages/page_0012.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译12</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>示例 1：不同根路径下的知名版本端点 (HTTPS)</h2>
+<p>GET https://provider.com/.well-known/dspace-version</p>
+<p>或者</p>
+<p>GET https://provider.com/path-to-root/.well-known/dspace-version</p>
+<pre><code class="language-json">{
+  &quot;protocolVersions&quot;: [
+    {
+      &quot;version&quot;: &quot;2025-1&quot;,
+      &quot;path&quot;: &quot;/some/path/2025-1&quot;,
+      &quot;binding&quot;: &quot;HTTPS&quot;,
+      &quot;serviceId&quot;: &quot;service-asdf&quot;,
+      &quot;identifierType&quot;: &quot;did:web&quot;
+    },
+    {
+      &quot;version&quot;: &quot;2024-1&quot;,
+      &quot;path&quot;: &quot;/some/path/2024-1&quot;,
+      &quot;binding&quot;: &quot;HTTPS&quot;,
+      &quot;auth&quot;: {
+        &quot;protocol&quot;: &quot;OAuth&quot;,
+        &quot;version&quot;: &quot;2&quot;,
+        &quot;profile&quot;: [
+          &quot;authorization_code&quot;,
+          &quot;refresh_token&quot;
+        ]
+      },
+      &quot;serviceId&quot;: &quot;service-asdf&quot;,
+      &quot;identifierType&quot;: &quot;D-U-N-S&quot;
+    },
+    {
+      &quot;version&quot;: &quot;2025-1&quot;,
+      &quot;path&quot;: &quot;/different/path/2025-1&quot;,
+      &quot;binding&quot;: &quot;HTTPS&quot;,
+      &quot;auth&quot;: {
+        &quot;protocol&quot;: &quot;DCP&quot;,
+        &quot;version&quot;: &quot;1.0&quot;,
+        &quot;profile&quot;: [
+          &quot;vc11-s12021/jwt&quot;
+        ]
+      },
+      &quot;serviceId&quot;: &quot;service-qwerty&quot;
+    }
+  ]
+}
+</code></pre>
+<h2>§ 4.4 服务端点的发现</h2>
+<p>参与者<strong>可以</strong>通过去中心化标识符（DID）文档发布其数据服务（即连接器）或目录服务，参见 [did-core]。在这种情况下，参与者<strong>必须</strong>在 DID 文档的服务数组中添加至少一个符合相应 JSON 模式的条目。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-13"><div class="side left"><span class="page-badge">P13</span><img class="orig" src="pages/page_0013.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译13</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>示例 2：目录服务 DID 服务示例</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;,
+    &quot;https://www.w3.org/ns/did/v1&quot;
+  ],
+  &quot;id&quot;:&quot;some-id&quot;,
+  &quot;type&quot;: &quot;CatalogService&quot;,
+  &quot;serviceEndpoint&quot;: &quot;https://bar.example.com/some/path/catalog&quot;
+}
+</code></pre>
+<h2>示例 3：数据服务 DID 服务示例</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;,
+    &quot;https://www.w3.org/ns/did/v1&quot;
+  ],
+  &quot;id&quot;:&quot;some-id&quot;,
+  &quot;type&quot;: &quot;DataService&quot;,
+  &quot;serviceEndpoint&quot;: &quot;https://bar.example.com/some/path/.well-known/dspace-version&quot;
+}
+</code></pre>
+<h1>§ 5. 目录协议</h1>
+<h2>§ 5.1 引言</h2>
+<p><strong>目录协议</strong>定义了<strong>消费者</strong>如何使用抽象的消息交换格式从<strong>目录服务</strong>请求<strong>目录</strong>。具体的消息交换传输格式在绑定中定义。</p>
+<p><strong>目录协议</strong>复用了 DCAT 和 ODRL 词汇表中的属性，并带有本规范中定义的限制。这是通过使用作为<strong>数据空间协议</strong>一部分的 JSON 模式和 JSON-LD 上下文隐式完成的。服务器可以处理不属于这些模式的属性。</p>
+<h2>§ 5.2 消息类型</h2>
+<h3>§ 5.2.1 目录请求消息</h3>
+<ul>
+<li><strong>发送方</strong>：消费者</li>
+<li><strong>导致状态</strong>：已终止</li>
+<li><strong>响应</strong>：确认或错误</li>
+<li><strong>模式</strong>：JSON 模式</li>
+<li><strong>示例</strong>：消息</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>属性</th>
+<th>CatalogRequestMessage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>@context</td>
+<td>必需</td>
+</tr>
+<tr>
+<td>@type</td>
+<td>必需</td>
+</tr>
+<tr>
+<td>filter</td>
+<td>可选</td>
+</tr>
+</tbody>
+</table>
+<p>© ISO/IEC 2026 – 保留所有权利</p></div></div></div><div class="page-pair" id="page-14"><div class="side left"><span class="page-badge">P14</span><img class="orig" src="pages/page_0014.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译14</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<p>目录请求消息由<strong>消费者</strong>发送给<strong>目录服务</strong>。<strong>目录服务必须</strong>返回一个符合上述链接架构的<strong>目录</strong>。</p>
+<ul>
+<li>该消息<strong>可以</strong>包含一个 <code>filter</code> 属性，该属性包含 <strong>目录服务</strong> 所支持的特定于实现的查询或过滤表达式类型。</li>
+<li><strong>目录服务可以</strong>需要授权令牌。包含该令牌的详细信息可在协议绑定中找到，例如，<strong>目录 HTTPS 绑定</strong>。类似地，分页<strong>可以</strong>在协议绑定中定义。</li>
+</ul>
+<h2>§ 5.2.2 数据集请求消息</h2>
+<p><strong>发送方</strong><br />
+<strong>消费者</strong></p>
+<p><strong>结果状态</strong><br />
+已终止</p>
+<p><strong>响应</strong><br />
+<strong>确认</strong> 或 <strong>错误</strong></p>
+<p><strong>架构</strong><br />
+<strong>JSON 架构</strong></p>
+<p><strong>示例</strong><br />
+<strong>消息</strong></p>
+<table>
+<thead>
+<tr>
+<th>属性</th>
+<th>DatasetRequestMessage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>@context</code></td>
+<td>必需的 数组[字符串]</td>
+</tr>
+<tr>
+<td><code>@type</code></td>
+<td>必需的 字符串</td>
+</tr>
+<tr>
+<td><code>dataset</code></td>
+<td>必需的 字符串</td>
+</tr>
+</tbody>
+</table>
+<p>数据集请求消息由<strong>消费者</strong>发送给<strong>目录服务</strong>。<strong>目录服务必须</strong>返回一个符合上述链接架构的<strong>数据集</strong>。</p>
+<ul>
+<li>该消息<strong>必须</strong>包含一个 <code>dataset</code> 属性，该属性包含<strong>数据集</strong>的标识符。</li>
+<li><strong>目录服务可以</strong>需要授权令牌。包含该令牌的详细信息可在协议绑定中找到，例如，<strong>目录 HTTPS 绑定</strong>。</li>
+</ul>
+<h2>§ 5.3 响应类型</h2>
+<p><strong>确认</strong> 和 <strong>错误</strong> 响应类型被映射到如 HTTPS 等协议上。错误描述<strong>可以</strong>以依赖于协议的形式提供，例如，用于 HTTPS 绑定中的请求体或响应体。</p>
+<h3>§ 5.3.1 确认 - 目录</h3>
+<p><strong>发送方</strong><br />
+<strong>提供方</strong></p>
+<p><strong>架构</strong><br />
+<strong>JSON 架构</strong></p>
+<p><strong>示例</strong><br />
+<strong>目录示例</strong></p>
+<p><strong>属性</strong></p>
+<table>
+<thead>
+<tr>
+<th>RootCatalog</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>@context</code></td>
+</tr>
+<tr>
+<td><code>@id</code></td>
+</tr>
+<tr>
+<td><code>@type</code></td>
+</tr>
+<tr>
+<td><code>participantId</code></td>
+</tr>
+<tr>
+<td><code>catalog</code></td>
+</tr>
+<tr>
+<td><code>dataset</code></td>
+</tr>
+</tbody>
+</table>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-15"><div class="side left"><span class="page-badge">P15</span><img class="orig" src="pages/page_0015.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译15</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<table>
+<thead>
+<tr>
+<th>distribution</th>
+<th><strong>可选</strong></th>
+<th>array[Distribution]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>service</td>
+<td><strong>可选</strong></td>
+<td>array[DataService]</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>一个<strong>目录必须</strong>包含零个到多个<strong>数据集</strong>。（注：由于目录可以基于请求参与方的凭证动态生成，因此它可能包含 0 个匹配的<strong>数据集</strong>。）</li>
+<li>一个<strong>目录必须</strong>包含一个到多个<strong>数据服务</strong>，这些<strong>数据服务</strong>引用了一个可以获取<strong>数据集</strong>的<strong>连接器</strong>。</li>
+</ul>
+<h2>5.3.2 确认 - 数据集</h2>
+<p><strong>发送方</strong> 提供方<br />
+<strong>模式</strong> JSON Schema<br />
+<strong>示例</strong> 数据集示例  </p>
+<h3>RootDataset</h3>
+<table>
+<thead>
+<tr>
+<th>属性</th>
+<th>@context</th>
+<th><strong>必需</strong></th>
+<th>array[string]</th>
+<th>必须包含以下内容：https://w3id.org/dspace/2025/1/context.jsonld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>@id</td>
+<td><strong>必需</strong></td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>distribution</td>
+<td><strong>必需</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>hasPolicy</td>
+<td><strong>必需</strong></td>
+<td>array[Offer]</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>一个<strong>数据集必须</strong>至少包含一个 <code>hasPolicy</code> 属性，该属性包含一个<strong>要约</strong>，用于定义与该<strong>数据集</strong>关联的<strong>策略</strong>。</li>
+<li>一个<strong>数据集必须</strong>在 <code>distribution</code> 属性中至少持有一个<strong>分发</strong>对象。</li>
+<li>每个<strong>分发</strong>对象<strong>必须</strong>至少包含一个<strong>数据服务</strong>，用于指定获取该分发的地址。具体而言，<strong>数据服务</strong>指定了用于启动<strong>合约协商</strong>和<strong>传输过程</strong>的端点。</li>
+<li><strong>DataService.endpointURL</strong> 属性包含<strong>合约协商</strong>端点所扩展的服务的 URL。该端点的<strong>数据空间协议</strong>版本<strong>必须</strong>与提供<strong>目录</strong>对象时所使用的版本一致。</li>
+</ul>
+<p>一个<strong>要约</strong>包含以下属性：</p>
+<ul>
+<li>一个<strong>要约必须</strong>具有一个作为唯一标识符的 <code>@id</code>。</li>
+<li>一个<strong>要约</strong>对于<strong>数据集必须是</strong>唯一的，因为<strong>要约</strong>的目标派生自其所在的上下文。</li>
+<li><strong>要约可以</strong>包含任意 <code>target</code> 属性。<code>target</code> 属性的值<strong>必须</strong>是该<strong>数据集</strong>标识符。（注：如果<strong>要约</strong>被用在包含它的<strong>目录</strong>或<strong>数据集</strong>中，则<strong>不得</strong>设置任何 <code>target</code> 属性。）</li>
+</ul>
+<h2>5.3.3 错误 - 目录错误</h2>
+<p><strong>发送方</strong> 消费方，提供方<br />
+<strong>模式</strong> JSON Schema<br />
+<strong>示例</strong> 错误  </p>
+<h3>属性</h3>
+<table>
+<thead>
+<tr>
+<th>CatalogError</th>
+<th>@context</th>
+<th><strong>必需</strong></th>
+<th>array[string]</th>
+<th>必须包含以下内容：https://w3id.org/dspace/2025/1/context.jsonld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>@type</td>
+<td><strong>必需</strong></td>
+<td>string</td>
+<td>值必须为 CatalogError</td>
+</tr>
+<tr>
+<td></td>
+<td>code</td>
+<td><strong>可选</strong></td>
+<td>string</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-16"><div class="side left"><span class="page-badge">P16</span><img class="orig" src="pages/page_0016.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译16</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<table>
+<thead>
+<tr>
+<th>原因</th>
+<th><strong>可选</strong></th>
+<th>数组</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>当在<strong>目录请求消息</strong>或<strong>数据集请求消息</strong>之后发生错误，且<strong>提供方</strong>无法向请求方提供其<strong>目录</strong>时，使用目录错误。</p>
+<h2>§ 5.4 技术考量</h2>
+<h3>§ 5.4.1 查询与过滤表达式</h3>
+<p><strong>目录服务可</strong>支持<strong>目录</strong>查询或过滤表达式，作为特定于实现的功能。然而，<strong>消费方</strong>的查询能力<strong>必须</strong>针对<strong>目录请求消息</strong>的结果来实现。可以通过定期爬取<strong>提供方的目录服务</strong>、缓存结果，并针对本地存储的<strong>目录</strong>执行查询来实现客户端查询的扩展。</p>
+<h3>§ 5.4.2 复制协议</h3>
+<p><strong>目录协议</strong>旨在供联邦服务使用，而无需复制协议。每个<strong>消费方</strong>负责向1到N个<strong>目录服务</strong>发起请求，并管理结果。因此，不需要特定的复制协议，或者更确切地说，每个<strong>消费方</strong>通过发起<strong>目录请求消息</strong>来从<strong>目录服务</strong>复制数据。</p>
+<p>特定<strong>数据空间</strong>所采用的发现协议定义了<strong>消费方</strong>如何发现<strong>目录服务</strong>。</p>
+<h3>§ 5.4.3 安全</h3>
+<p><strong>目录服务应当</strong>实现访问控制。<strong>目录</strong>以及各个<strong>数据集可</strong>被限制为仅对受信任方开放。因此，<strong>目录服务可</strong>要求<strong>消费方</strong>在发送<strong>目录请求消息</strong>时附带安全令牌。有关如何执行此操作的具体细节可在相关协议绑定（例如<strong>目录 HTTPS 绑定</strong>）中找到。此类令牌的语义不属于本规范的一部分。</p>
+<h4>§ 5.4.3.1 证明元数据端点</h4>
+<p>如果<strong>目录</strong>包含受保护的<strong>数据集</strong>，<strong>提供方</strong>有两个选项：在<strong>目录</strong>响应中包含所有<strong>数据集</strong>，并在协商<strong>策略</strong>时限制访问；或者在发起<strong>目录请求</strong>时要求一个或多个证明，并相应地过滤<strong>数据集</strong>。后一选项需要一种机制，使客户端能够发现在请求时<strong>可以</strong>出示的证明类型。证明类型以及在<strong>目录</strong>请求期间出示证明的具体细节超出了<strong>数据空间协议</strong>的范围。然而，<strong>目录协议</strong>绑定<strong>应当</strong>定义一个证明数据端点以获取此信息。</p>
+<h3>§ 5.4.4 目录代理</h3>
+<p><strong>数据空间可</strong>包含目录代理。<strong>目录代理</strong>是一个<strong>消费方</strong>，它对1到N个上游<strong>目录服务</strong>拥有受信任的访问权限，并将它们各自的<strong>目录</strong>作为单个<strong>目录服务</strong>对外发布。<strong>目录代理应当</strong>遵守上游访问控制要求（<strong>策略</strong>）。</p>
+<h2>§ 6. 目录 HTTPS 绑定</h2>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-17"><div class="side left"><span class="page-badge">P17</span><img class="orig" src="pages/page_0017.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译17</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>§ 6.1 引言</h2>
+<p>此绑定通过 HTTPS 为<strong>目录协议</strong>定义了一个 RESTful 应用程序编程接口（API）。</p>
+<h2>§ 6.1.1 前置条件</h2>
+<ol>
+<li>
+<p><code>&lt;base&gt;</code> 标记表示<strong>目录服务</strong>端点的基础 URL。例如，如果基础<strong>目录 URL</strong> 为 <code>api.example.com</code>，则 URL <code>https://&lt;base&gt;/catalog/request</code> 将映射到 <code>https://api.example.com/catalog/request</code>。</p>
+</li>
+<li>
+<p>所有请求和响应消息<strong>必须</strong>使用 <code>application/json</code> 媒体类型。</p>
+</li>
+</ol>
+<h2>§ 6.1.2 目录错误</h2>
+<p>如果发生请求错误，<strong>目录服务必须</strong>在响应体中返回适当的 HTTP 代码和<strong>目录错误</strong>。</p>
+<h2>§ 6.2 路径绑定</h2>
+<table>
+<thead>
+<tr>
+<th>端点</th>
+<th>方法</th>
+<th>描述</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>https://provider.com/catalog/request</code></td>
+<td>POST</td>
+<td>6.2.1 目录请求端点</td>
+</tr>
+<tr>
+<td><code>https://provider.com/catalog/datasets/:id</code></td>
+<td>GET</td>
+<td>6.2.2 数据集请求端点</td>
+</tr>
+</tbody>
+</table>
+<h2>§ 6.2.1 目录请求端点</h2>
+<h3>请求</h3>
+<p><strong>目录请求消息</strong>对应于 POST <code>https://&lt;base&gt;/catalog/request</code>：</p>
+<hr />
+<p><strong>示例 4：目录请求消息请求</strong></p>
+<pre><code>POST https://provider.com/catalog/request
+Authorization: ...
+
+{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;CatalogRequestMessage&quot;,
+  &quot;filter&quot;: []
+}
+</code></pre>
+<ul>
+<li>如果<strong>目录服务</strong>不需要授权，则 <strong>Authorization</strong> 标头是<strong>可选的</strong>。如果存在，<strong>Authorization</strong> 标头的内容在<strong>授权部分</strong>中详细说明。</li>
+<li><strong>filter</strong> 属性是<strong>可选的</strong>。如果存在，<strong>filter</strong> 属性<strong>可以</strong>包含特定于实现的过滤器表达式或查询，作为<strong>目录</strong>请求的一部分执行。如果实现不支持过滤器表达式，它<strong>必须</strong>返回 HTTP 400（错误请求）响应。</li>
+</ul>
+<h3>响应</h3>
+<p>如果请求成功，<strong>目录服务必须</strong>返回 HTTP 200（成功），并在响应体中包含<strong>目录</strong>。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-18"><div class="side left"><span class="page-badge">P18</span><img class="orig" src="pages/page_0018.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译18</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>示例 5：目录响应</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@id&quot;: &quot;urn:uuid:3afeadd8-ed2d-569e-d634-8394a8836d57&quot;,
+  &quot;@type&quot;: &quot;Catalog&quot;,
+  &quot;participantId&quot;: &quot;urn:example:DataProviderA&quot;,
+  &quot;service&quot;: [
+    {
+      &quot;@id&quot;: &quot;urn:uuid:4aa2dcc8-4d2d-569e-d634-8394a8834d77&quot;,
+      &quot;@type&quot;: &quot;DataService&quot;,
+      &quot;endpointURL&quot;: &quot;https://provider-a.com/connector&quot;
+    }
+  ],
+  &quot;dataset&quot;: [
+    {
+      &quot;@id&quot;: &quot;urn:uuid:3dd1add8-4d2d-569e-d634-8394a8836a88&quot;,
+      &quot;@type&quot;: &quot;Dataset&quot;,
+      &quot;hasPolicy&quot;: [
+        {
+          &quot;@id&quot;: &quot;urn:uuid:3dd1add8-4d2d-569e-d634-8394a8836a88&quot;,
+          &quot;@type&quot;: &quot;Offer&quot;,
+          &quot;permission&quot;: [
+            {
+              &quot;action&quot;: &quot;use&quot;,
+              &quot;constraint&quot;: [
+                {
+                  &quot;leftOperand&quot;: &quot;spatial&quot;,
+                  &quot;operator&quot;: &quot;eq&quot;,
+                  &quot;rightOperand&quot;: &quot;http://example.org/EU&quot;
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      &quot;distribution&quot;: [
+        {
+          &quot;@type&quot;: &quot;Distribution&quot;,
+          &quot;format&quot;: &quot;HttpData-PULL&quot;,
+          &quot;accessService&quot;: &quot;urn:uuid:4aa2dcc8-4d2d-569e-d634-8394a8834d77&quot;
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+<hr />
+<h2>§ 6.2.2 数据集请求端点</h2>
+<h3>请求</h3>
+<p><strong>数据集请求消息</strong>对应于 GET <code>https://&lt;base&gt;/catalog/datasets/{id}</code>：</p>
+<h4>示例 6：数据集请求消息请求</h4>
+<pre><code>GET https://provider.com/cataloq/datasets/{id}
+Authorization: ...
+</code></pre>
+<ul>
+<li>如果<strong>目录服务</strong>不需要授权，则 Authorization 标头是<strong>可选的</strong>。如果存在，Authorization 标头的内容详见<strong>4.1 授权</strong>。</li>
+</ul>
+<h3>响应</h3>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-19"><div class="side left"><span class="page-badge">P19</span><img class="orig" src="pages/page_0019.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译19</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<p>如果请求成功，<strong>目录服务必须</strong>返回 HTTP 200 (OK)，其响应体包含一个<strong>数据集</strong>。</p>
+<hr />
+<h3>示例 7：数据集响应</h3>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@id&quot;: &quot;urn:uuid:3afeadd8-ed2d-569e-d634-8394a8836d57&quot;,
+  &quot;@type&quot;: &quot;Dataset&quot;,
+  &quot;hasPolicy&quot;: [
+    {
+      &quot;@type&quot;: &quot;Offer&quot;,
+      &quot;@id&quot;: &quot;urn:uuid:2828282:3dd1add8-4d2d-569e-d634-8394a8836a88&quot;,
+      &quot;permission&quot;: [
+        {
+          &quot;action&quot;: &quot;use&quot;,
+          &quot;constraint&quot;: [
+            {
+              &quot;leftOperand&quot;: &quot;spatial&quot;,
+              &quot;rightOperand&quot;: &quot;_:EU&quot;,
+              &quot;operator&quot;: &quot;eq&quot;
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  &quot;distribution&quot;: [
+    {
+      &quot;@type&quot;: &quot;Distribution&quot;,
+      &quot;format&quot;: &quot;HttpData-PULL&quot;,
+      &quot;accessService&quot;: {
+        &quot;@id&quot;: &quot;urn:uuid:4aa2dcc8-4d2d-569e-d634-8394a8834d77&quot;,
+        &quot;@type&quot;: &quot;DataService&quot;,
+        &quot;endpointURL&quot;: &quot;https://provider-a.com/connector&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+<hr />
+<h2>§ 6.3 技术考量</h2>
+<h3>§ 6.3.1 分页</h3>
+<p><strong>目录服务可以</strong>对<strong>目录请求消息</strong>的结果进行分页。分页数据<strong>必须</strong>使用 <strong>Web Linking</strong> 和 HTTP Link 标头指定。Link 标头将包含用于导航到前一页和后一页结果的 URL。<strong>必须</strong>支持 next 和 previous 链接关系类型。请注意，链接查询参数的内容和结构不由当前规范定义。</p>
+<p>以下请求序列演示了分页：</p>
+<pre><code>Link: &lt;https://provider.com.catalog?continuationToken=f59892315ac44de8ab4bdc9014502d52&gt;; rel=&quot;next&quot;
+
+{
+  &quot;@context&quot;: &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;,
+  &quot;@type&quot;: &quot;Catalog&quot;,
+  ...
+}
+</code></pre>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-20"><div class="side left"><span class="page-badge">P20</span><img class="orig" src="pages/page_0020.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译20</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<p>第二页响应：</p>
+<p>链接: <a href="https://provider.com/catalog?continuationToken=a59779015bn44de8ab4bfc9014502d53">https://provider.com/catalog?continuationToken=a59779015bn44de8ab4bfc9014502d53</a>; rel="previo<br />
+链接: <a href="https://provider.com/catalog?continuationToken=f59892315ac44de8ab4bdc9014502d52">https://provider.com/catalog?continuationToken=f59892315ac44de8ab4bdc9014502d52</a>; rel="next"</p>
+<p>{<br />
+ "@type": "Catalog",<br />
+ ...<br />
+}</p>
+<p>最后一页响应：</p>
+<p>链接: <a href="https://provider.com/catalog?continuationToken=bn9556075bn44de8ab4bfc9014582t76">https://provider.com/catalog?continuationToken=bn9556075bn44de8ab4bfc9014582t76</a>; rel="previo</p>
+<p>{<br />
+ "@type": "Catalog",<br />
+ ...<br />
+}</p>
+<h2>§ 6.3.2 压缩</h2>
+<p><strong>目录服务可以通过将 Content-Encoding 头设置为 gzip 来压缩对目录请求的响应</strong>，如 <strong>HTTP 1.1 规范</strong>中所述。</p>
+<h2>§ 7. 合同协商协议</h2>
+<h3>§ 7.1 引言</h3>
+<p><strong>合同协商</strong>涉及两方，一方是提供<strong>数据集</strong>及<strong>策略</strong>的<strong>提供方</strong>，另一方是请求<strong>数据集</strong>的<strong>消费方</strong>。<strong>合同协商</strong>通过国际化资源标识符（IRI）[rfc3987] 唯一标识。每次<strong>合同协商</strong>都需要新生成的 IRI，在达到终态后，该 IRI <strong>不得</strong>再次用于<strong>合同协商</strong>。<strong>合同协商</strong>通过一系列状态推进，这些状态由<strong>提供方</strong>和<strong>消费方</strong>使用消息进行跟踪。<strong>合同协商</strong>会根据来自对方的已确认消息转换为相应状态。双方具有相同的<strong>合同协商</strong>状态。如果状态不一致，<strong>必须</strong>终止<strong>合同协商</strong>，且<strong>可以</strong>发起新的<strong>合同协商</strong>。</p>
+<h3>§ 7.1.1 状态</h3>
+<p><strong>合同协商</strong>的状态如下：</p>
+<ul>
+<li><strong>REQUESTED</strong>：<strong>消费方</strong>已基于<strong>要约</strong>请求某个<strong>数据集</strong>的<strong>协议</strong>，且<strong>提供方</strong>已发送 ACK 响应。</li>
+<li><strong>OFFERED</strong>：<strong>提供方</strong>已向<strong>消费方</strong>发送<strong>要约</strong>，且<strong>消费方</strong>已发送 ACK 响应。</li>
+<li><strong>ACCEPTED</strong>：<strong>消费方</strong>已接受最新的<strong>要约</strong>，且<strong>提供方</strong>已发送 ACK 响应。</li>
+<li><strong>AGREED</strong>：<strong>提供方</strong>已接受最新的<strong>要约</strong>，向<strong>消费方</strong>发送了<strong>协议</strong>，且<strong>消费方</strong>已发送 ACK 响应。</li>
+<li><strong>VERIFIED</strong>：<strong>消费方</strong>已向<strong>提供方</strong>发送了<strong>协议</strong>验证，且<strong>提供方</strong>已发送 ACK 响应。</li>
+<li><strong>FINALIZED</strong>：<strong>提供方</strong>已向<strong>消费方</strong>发送包含其自身<strong>协议</strong>验证的最终化消息，且<strong>消费方</strong>已发送 ACK 响应。现在<strong>消费方</strong>可以使用数据了。</li>
+<li><strong>TERMINATED</strong>：<strong>提供方</strong>或<strong>消费方</strong>已将<strong>合同协商</strong>置于终止状态。任一<strong>参与方</strong>已发送终止消息，且另一<strong>参与方</strong>已发送 ACK 响应。这是一个终态。</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-21"><div class="side left"><span class="page-badge">P21</span><img class="orig" src="pages/page_0021.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译21</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>§ 7.1.2 状态机</h2>
+<p><strong>合同协商</strong>状态机如下图所示：</p>
+<h3>图 1 合同协商状态机</h3>
+<ul>
+<li><strong>REQUESTED</strong></li>
+<li>ContractRequestMessage</li>
+<li><strong>OFFERED</strong></li>
+<li>ContractOfferMessage</li>
+<li><strong>ACCEPTED</strong></li>
+<li>ContractNegotiationEventMessage.accepted</li>
+<li><strong>AGREED</strong></li>
+<li>ContractAgreementMessage</li>
+<li><strong>VERIFIED</strong></li>
+<li>ContractAgreementVerificationMessage</li>
+<li><strong>TERMINATED</strong></li>
+<li>ContractNegotiationTerminationMessage</li>
+<li><strong>FINALIZED</strong></li>
+<li>ContractNegotiationEventMessage.finalized</li>
+</ul>
+<p>标记为 <strong>C</strong> 的转换表示由 <strong>消费者</strong> 发送的消息，标记为 <strong>P</strong> 的转换表示 <strong>提供者</strong> 发送的消息。终态是最终的；状态机 <strong>不得</strong> 转换到其他状态。例如，如果 <strong>合同协商</strong> 由于网络问题进入 TERMINATED 状态，则 <strong>可以</strong> 发起一次新的 <strong>合同协商</strong>。</p>
+<h2>§ 7.2 消息类型</h2>
+<p><strong>合同协商</strong>状态机在收到并确认消息后发生转换。本节将这些消息作为抽象的 <strong>消息类型</strong> 进行详细说明。</p>
+<ul>
+<li>具体的传输格式由协议绑定定义，例如 <strong>合同协商 HTTPS 绑定</strong>。</li>
+<li>所有策略类型（Offer、Agreement） <strong>必须</strong> 包含以 URI 形式表示的唯一标识符。全局唯一标识符（GUID）也 <strong>可以</strong> 以统一资源名称（URN）的形式使用，例如遵循 <code>urn:uuid:{GUID}</code> 模式。</li>
+<li>Agreement <strong>必须</strong> 具有一个包含 <strong>数据集</strong> 标识符的 target 属性。</li>
+</ul>
+<h2>§ 7.2.1 合同请求消息</h2>
+<p><strong>发送方</strong><br />
+消费者</p>
+<p><strong>导致状态</strong><br />
+REQUESTED, TERMINATED</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-22"><div class="side left"><span class="page-badge">P22</span><img class="orig" src="pages/page_0022.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译22</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>响应</h2>
+<p><strong>ACK 或 ERROR</strong></p>
+<h2>模式</h2>
+<p><strong>JSON Schema</strong></p>
+<h2>示例</h2>
+<p><strong>发起消息，消息</strong></p>
+<h3>ContractRequestMessage</h3>
+<table>
+<thead>
+<tr>
+<th>属性</th>
+<th>@context</th>
+<th>必需</th>
+<th>array[string]</th>
+<th>必须包含以下内容：https://w3id.org/dspace/2025/1/context.jsonld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>@type</td>
+<td>必需</td>
+<td>string</td>
+<td>值必须为 ContractRequestMessage</td>
+</tr>
+<tr>
+<td></td>
+<td>consumerPid</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>offer</td>
+<td>必需</td>
+<td>MessageOffer</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>callbackAddress</td>
+<td>可选</td>
+<td>string</td>
+<td>指示应将发送给消费者的消息发往何处的 URL</td>
+</tr>
+<tr>
+<td></td>
+<td>providerPid</td>
+<td>可选</td>
+<td>string</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>合同请求消息由<strong>消费者</strong>发送，以发起<strong>合同协商</strong>或响应由<strong>提供者</strong>发送的<strong>合同要约消息</strong>。</p>
+<ul>
+<li><strong>消费者必须</strong>包含一个<strong>offer</strong>属性，该属性本身<strong>必须</strong>具有一个<strong>@id</strong>属性。如果消息包含<strong>providerPid</strong>属性，则该请求<strong>必须</strong>与现有的<strong>合同协商</strong>相关联，并且<strong>必须</strong>使用<strong>offer</strong>或<strong>offer.@id</strong>属性创建<strong>消费者要约</strong>。如果消息不包含<strong>providerPid</strong>，则<strong>必须</strong>在<strong>提供者</strong>端使用<strong>offer</strong>或<strong>offer.@id</strong>属性创建新的<strong>合同协商</strong>，并且<strong>提供者必须</strong>选择合适的<strong>providerPid</strong>。</li>
+<li><strong>offer.@id</strong>通常<strong>必须</strong>引用包含在<strong>目录</strong>中的<strong>要约</strong>。如果<strong>提供者</strong>不知道<strong>offer.@id</strong>的值，则<strong>必须</strong>以错误消息进行响应。</li>
+<li><strong>offer.obligation</strong>和<strong>offer.permission</strong>表示<strong>消费者</strong>接受<strong>要约</strong>的条件。</li>
+<li><strong>callbackAddress</strong>是一个 URL，指示在异步设置中应将发送给<strong>消费者</strong>的消息发往何处。如果不理解该地址，<strong>提供者必须</strong>返回一个<strong>不可恢复的</strong>错误。</li>
+<li>与<strong>目录</strong>或<strong>数据集</strong>不同，<strong>合同请求消息</strong>内的<strong>要约</strong>必须<strong>具有一个</strong>target<strong>属性。但是，其包含的规则</strong>必须<strong>不具有任何</strong>target<strong>属性，以防止与</strong>ODRL 紧凑策略推理规则**产生不一致。</li>
+</ul>
+<hr />
+<h2>§ 7.2.2 合同要约消息</h2>
+<h3>发送方</h3>
+<p><strong>提供者</strong></p>
+<h3>导致的状态</h3>
+<p><strong>OFFERED、TERMINATED</strong></p>
+<h3>响应</h3>
+<p><strong>ACK 或 ERROR</strong></p>
+<h3>模式</h3>
+<p><strong>JSON Schema</strong></p>
+<h3>示例</h3>
+<p><strong>示例初始消息，示例消息</strong></p>
+<h3>ContractOfferMessage</h3>
+<table>
+<thead>
+<tr>
+<th>属性</th>
+<th>@context</th>
+<th>必需</th>
+<th>array[string]</th>
+<th>必须包含以下内容：https://w3id.org/dspace/2025/1/context.jsonld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>@type</td>
+<td>必需</td>
+<td>string</td>
+<td>值必须为 ContractOfferMessage</td>
+</tr>
+<tr>
+<td></td>
+<td>offer</td>
+<td>必需</td>
+<td>any</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>providerPid</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>callbackAddress</td>
+<td>可选</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>consumerPid</td>
+<td>可选</td>
+<td>string</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-23"><div class="side left"><span class="page-badge">P23</span><img class="orig" src="pages/page_0023.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译23</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<p>合同要约消息由<strong>提供方</strong>发送，以发起<strong>合同协商</strong>，或用于回应<strong>消费方</strong>发送的<strong>合同请求消息</strong>。</p>
+<ul>
+<li>如果消息包含<strong>consumerPid</strong>属性，该请求<strong>必须</strong>与现有的<strong>合同协商</strong>关联。如果消息不包含<strong>consumerPid</strong>，则<strong>必须</strong>在<strong>消费方</strong>端创建新的<strong>合同协商</strong>，并由<strong>消费方</strong>选择合适的<strong>consumerPid</strong>。</li>
+<li>当<strong>提供方</strong>发起<strong>合同协商</strong>时，<strong>可以</strong>包含<strong>Dataset</strong>标识符。</li>
+<li>与<strong>Dataset</strong>不同，<strong>合同要约消息</strong>中的<strong>Offer</strong>必须具有<strong>target</strong>属性。然而，为防止与<strong>ODRL紧凑策略推理规则</strong>产生不一致，其包含的<strong>Rules</strong>不得具有任何<strong>target</strong>属性。</li>
+<li>如果消息发起<strong>合同协商</strong>，它<strong>必须</strong>包含<strong>callbackAddress</strong>属性，指示在异步设置中发送给<strong>提供方</strong>的消息应发往何处。如果无法理解该地址，<strong>消费方</strong>必须<strong>返回</strong>不可恢复错误**。</li>
+</ul>
+<h2>7.2.3 合同协议消息</h2>
+<p><strong>发送方</strong> 提供方<br />
+<strong>导致状态</strong> AGREED, TERMINATED<br />
+<strong>响应</strong> ACK或ERROR<br />
+<strong>模式</strong> JSON Schema<br />
+<strong>示例</strong> 消息</p>
+<table>
+<thead>
+<tr>
+<th>属性</th>
+<th>@context</th>
+<th>必需</th>
+<th>array[string]</th>
+<th>必须包含以下内容：https://w3id.org/dspace/2025/1/context.jsonld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>@type</td>
+<td>必需</td>
+<td>string</td>
+<td>值必须为ContractAgreementMessage</td>
+</tr>
+<tr>
+<td></td>
+<td>agreement</td>
+<td>必需</td>
+<td>Agreement</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>consumerPid</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>providerPid</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>合同协议消息由<strong>提供方</strong>在同意<strong>Policy</strong>时发送。它包含完整的<strong>Agreement</strong>。</p>
+<ul>
+<li>消息<strong>必须</strong>包含<strong>consumerPid</strong>和<strong>providerPid</strong>。</li>
+<li>消息<strong>必须</strong>包含<strong>Agreement</strong>。</li>
+<li><strong>Agreement</strong>必须<strong>包含定义为</strong>XSD DateTime<strong>类型的</strong>timestamp**属性。</li>
+<li><strong>Agreement</strong>必须<strong>包含</strong>assigner<strong>和</strong>assignee<strong>。这些属性的内容是</strong>Agreement<strong>各方的数据空间特定唯一标识符。这些标识符</strong>可以<strong>与协商</strong>Agreement<strong>的</strong>Participant Agents<strong>（例如，</strong>Connectors**）的标识符相同。</li>
+<li><strong>Agreement</strong>必须<strong>包含</strong>target<strong>属性。然而，为防止与</strong>ODRL紧凑策略推理规则<strong>产生不一致，其</strong>Rules<strong>均不得具有任何</strong>target**属性。</li>
+</ul>
+<h2>7.2.4 合同协议验证消息</h2>
+<p><strong>发送方</strong> 消费方<br />
+<strong>导致状态</strong> VERIFIED, TERMINATED<br />
+<strong>响应</strong> ACK或ERROR<br />
+<strong>模式</strong> JSON Schema<br />
+<strong>示例</strong> 消息</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-24"><div class="side left"><span class="page-badge">P24</span><img class="orig" src="pages/page_0024.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译24</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>ContractAgreementVerificationMessage</h2>
+<table>
+<thead>
+<tr>
+<th>属性</th>
+<th>@context</th>
+<th>必需</th>
+<th>array[string]</th>
+<th>必须包含以下内容：https://w3id.org/dspace/2025/1/context.jsonld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>@type</td>
+<td>必需</td>
+<td>string</td>
+<td>值必须为 ContractAgreementVerificationMessage</td>
+</tr>
+<tr>
+<td></td>
+<td>consumerPid</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>providerPid</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>合同协议验证消息由<strong>消费方</strong>发送，以验证对<strong>协议</strong>的接受情况。</p>
+<ul>
+<li>如果<strong>协议</strong>无法验证或不正确，<strong>提供方必须</strong>回复错误。</li>
+<li>消息<strong>必须</strong>包含 consumerPid 和 providerPid。</li>
+</ul>
+<hr />
+<h3>§ 7.2.5 合同协商事件消息</h3>
+<p><strong>发送方</strong><br />
+消费方，提供方</p>
+<p><strong>导致的状态</strong><br />
+FINALIZED、ACCEPTED、TERMINATED</p>
+<p><strong>响应</strong><br />
+ACK 或 ERROR</p>
+<p><strong>模式</strong><br />
+JSON Schema</p>
+<p><strong>示例</strong><br />
+消息</p>
+<h2>ContractNegotiationEventMessage</h2>
+<table>
+<thead>
+<tr>
+<th>属性</th>
+<th>@context</th>
+<th>必需</th>
+<th>array[string]</th>
+<th>必须包含以下内容：https://w3id.org/dspace/2025/1/context.jsonld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>@type</td>
+<td>必需</td>
+<td>string</td>
+<td>值必须为 ContractNegotiationEventMessage</td>
+</tr>
+<tr>
+<td></td>
+<td>consumerPid</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>eventType</td>
+<td>必需</td>
+<td>string</td>
+<td>必须为以下之一：ACCEPTED、FINALIZED</td>
+</tr>
+<tr>
+<td></td>
+<td>providerPid</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>当<strong>提供方</strong>发送合同协商事件消息且 eventType 属性设置为 FINALIZED 时，表示<strong>协议</strong>已最终确定，且关联的<strong>数据集</strong>可被访问。状态机将转换至 FINALIZED 状态。</p>
+<ul>
+<li>将来<strong>可能</strong>会定义其他事件类型。</li>
+<li>如果<strong>协议</strong>无法验证或不正确，<strong>消费方必须</strong>回复错误。</li>
+<li>消息<strong>必须</strong>包含 consumerPid 和 providerPid。</li>
+<li>当消息由<strong>消费方</strong>发送且 eventType 设置为 ACCEPTED 时，状态机<strong>必须</strong>被置于 ACCEPTED 状态。</li>
+<li><strong>消费方</strong>向<strong>提供方</strong>发送事件类型为 FINALIZED 的消息属于错误。</li>
+<li><strong>提供方</strong>向<strong>消费方</strong>发送事件类型为 ACCEPTED 的消息属于错误。</li>
+</ul>
+<p>请注意，<strong>合同协商</strong>事件不旨在<strong>合同协商</strong>进入终止状态后传播<strong>协议</strong>状态。在<strong>合同协商</strong>状态机进入终止状态后，<strong>消费方</strong>或<strong>提供方不得</strong>发送事件。如果发送了事件，该事件<strong>必须</strong>被作为错误处理。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-25"><div class="side left"><span class="page-badge">P25</span><img class="orig" src="pages/page_0025.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译25</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>§ 7.2.6 合同协商终止消息</h2>
+<p><strong>发送方</strong> 消费者、提供者<br />
+<strong>结果状态</strong> TERMINATED<br />
+<strong>响应</strong> ACK 或 ERROR<br />
+<strong>模式</strong> JSON Schema<br />
+<strong>示例</strong> 消息  </p>
+<h3>属性</h3>
+<table>
+<thead>
+<tr>
+<th>ContractNegotiationTerminationMessage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>@context</td>
+</tr>
+<tr>
+<td>@type</td>
+</tr>
+<tr>
+<td>consumerPid</td>
+</tr>
+<tr>
+<td>providerPid</td>
+</tr>
+<tr>
+<td>code</td>
+</tr>
+<tr>
+<td>reason</td>
+</tr>
+</tbody>
+</table>
+<p>合同协商终止消息由<strong>消费者</strong>或<strong>提供者</strong>发送，表明其已取消<strong>合同协商</strong>流程。该消息<strong>可以</strong>在<strong>合同协商</strong>的任何状态下发送，而无需提供解释。尽管如此，发送方<strong>可以</strong>提供描述以帮助接收方。</p>
+<ul>
+<li>该消息<strong>必须</strong>包含 consumerPid 和 providerPid。</li>
+<li>如果收到针对该消息的错误响应，发送方<strong>可以</strong>选择忽略该错误。</li>
+</ul>
+<p>请注意，<strong>合同协商</strong>终止可能出于多种原因，例如遇到了不可恢复的错误，或者其中一方不再希望继续。<strong>连接器</strong>的操作员<strong>可以</strong>在处于终止状态后移除已终止的<strong>合同协商</strong>资源。</p>
+<h2>§ 7.3 响应类型</h2>
+<p>ACK 和 ERROR 响应类型映射到诸如 HTTPS 之类的协议上。错误描述<strong>可以</strong>以依赖于协议的形式提供，例如，在 HTTPS 绑定的请求体或响应体中提供。</p>
+<h3>§ 7.3.1 ACK - 合同协商</h3>
+<p><strong>发送方</strong> 消费者、提供者<br />
+<strong>模式</strong> JSON Schema<br />
+<strong>示例</strong> 流程  </p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-26"><div class="side left"><span class="page-badge">P26</span><img class="orig" src="pages/page_0026.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译26</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>合同协商</h2>
+<table>
+<thead>
+<tr>
+<th>属性</th>
+<th>@context</th>
+<th>必需</th>
+<th>array[string]</th>
+<th>必须包含以下内容：https://w3id.org/dspace/2025/1/context.jsonld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>@type</td>
+<td>必需</td>
+<td>string</td>
+<td>值必须为 ContractNegotiation</td>
+</tr>
+<tr>
+<td></td>
+<td>consumerPid</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>providerPid</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>state</td>
+<td>必需</td>
+<td>string</td>
+<td>必须为以下之一：ACCEPTED、AGREED、FINALIZED、OFFERED、REQUESTED、TERMINATED</td>
+</tr>
+</tbody>
+</table>
+<p>合同协商是由<strong>消费者</strong>或<strong>提供者</strong>返回的对象，表示发生了成功的状态变更。</p>
+<p>一个<strong>协议</strong>包含以下属性：</p>
+<ul>
+<li>一个<strong>协议</strong>必须与且仅与一个<strong>数据集</strong>关联。</li>
+<li>一个<strong>协议</strong>必须包含且仅包含一个目标属性，该目标是该<strong>协议</strong>所关联的<strong>数据集</strong>的标识符。</li>
+</ul>
+<h3>7.3.2 错误 - 合同协商错误</h3>
+<p><strong>发送方</strong>：<strong>消费者</strong>、<strong>提供者</strong><br />
+<strong>模式</strong>：<strong>JSON Schema</strong><br />
+<strong>示例</strong>：<strong>Error</strong></p>
+<h4>ContractNegotiationError</h4>
+<table>
+<thead>
+<tr>
+<th>属性</th>
+<th>@context</th>
+<th>必需</th>
+<th>array[string]</th>
+<th>必须包含以下内容：https://w3id.org/dspace/2025/1/context.jsonld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>@type</td>
+<td>必需</td>
+<td>string</td>
+<td>值必须为 ContractNegotiationError</td>
+</tr>
+<tr>
+<td></td>
+<td>consumerPid</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>providerPid</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>code</td>
+<td>可选</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>reason</td>
+<td>可选</td>
+<td>array</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>合同协商错误是由<strong>消费者</strong>或<strong>提供者</strong>返回的对象，表示发生了错误。它不会导致状态转换。</p>
+<h2>8. 合同协商 HTTPS 绑定</h2>
+<h3>8.1 引言</h3>
+<p>此绑定通过 HTTPS 为<strong>合同协商协议</strong>定义了 RESTful API。</p>
+<h3>8.1.1 先决条件</h3>
+<ol>
+<li><code>&lt;base&gt;</code> 表示法指示<strong>连接器</strong>端点的基础 URL。例如，如果基础<strong>连接器</strong> URL 为 connector.example.com，则 URL <code>https://&lt;base&gt;/negotiations/request</code> 将映射到</li>
+</ol>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-27"><div class="side left"><span class="page-badge">P27</span><img class="orig" src="pages/page_0027.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译27</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<p>https://connector.example.com/negotiation/request.</p>
+<ol>
+<li>所有请求和响应消息<strong>必须</strong>使用 application/json 媒体类型。此外，<strong>可以</strong>额外公开派生的媒体类型，例如 application/ld+json。</li>
+</ol>
+<h2>§ 8.1.2 合同协商错误</h2>
+<p>在客户端请求发生错误时，<strong>连接器必须</strong>返回适当的 HTTP 4xx 客户端错误代码。如果返回了错误主体，则<strong>必须</strong>为<strong>合同协商错误</strong>。</p>
+<h3>§ 8.1.2.1 状态转换错误</h3>
+<p>如果客户端发出的请求导致了<strong>合同协商协议所定义的无效状态转换</strong>，则<strong>必须</strong>返回 HTTP 400（Bad Request）代码，并在响应主体中包含<strong>合同协商错误</strong>。</p>
+<h3>§ 8.1.2.2 未找到对象</h3>
+<p>如果<strong>合同协商</strong>不存在，<strong>消费者</strong>或<strong>提供者必须</strong>返回 HTTP 404（Not Found）响应。</p>
+<h3>§ 8.1.2.3 未经授权的访问</h3>
+<p>如果客户端未经授权，<strong>消费者</strong>或<strong>提供者必须</strong>返回 HTTP 404（Not Found）响应。</p>
+<h2>§ 8.1.3 授权</h2>
+<p>所有请求<strong>应该</strong>使用 Authorization 标头来包含授权令牌。此类令牌的语义不属于本规范的范围。如果<strong>连接器</strong>不需要授权，则 Authorization HTTP 标头是<strong>可选的</strong>。</p>
+<h2>§ 8.2 提供者路径绑定</h2>
+<table>
+<thead>
+<tr>
+<th>端点</th>
+<th>方法路径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8.2.1 合同协商端点</td>
+<td>GET /negotiations/:providerPid</td>
+</tr>
+<tr>
+<td>8.2.2 合同请求端点（初始化）</td>
+<td>POST /negotiations/request</td>
+</tr>
+<tr>
+<td>8.2.3 合同请求端点</td>
+<td>POST /negotiations/:providerPid/request</td>
+</tr>
+<tr>
+<td>8.2.4 合同协商事件端点</td>
+<td>POST /negotiations/:providerPid/events</td>
+</tr>
+<tr>
+<td>8.2.5 合同协议验证端点</td>
+<td>POST /negotiations/:providerPid/agreement/verification</td>
+</tr>
+<tr>
+<td>8.2.6 合同协商终止端点</td>
+<td>POST /negotiations/:providerPid/termination</td>
+</tr>
+</tbody>
+</table>
+<h2>§ 8.2.1 合同协商端点</h2>
+<h3>请求</h3>
+<p><strong>消费者</strong>可以通过向 negotiations/:providerPid 发送 GET 请求来访问<strong>合同协商</strong>：</p>
+<h4>示例 8：获取协商请求</h4>
+<pre><code>GET https://provider.com/negotiations/:providerPid
+Authorization: ...
+</code></pre>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-28"><div class="side left"><span class="page-badge">P28</span><img class="orig" src="pages/page_0028.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译28</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>响应</h2>
+<p>如果找到<strong>合同协商</strong>且客户端已获得授权，则<strong>提供方必须</strong>返回 HTTP 200（OK）响应以及包含<strong>合同协商</strong>的正文：</p>
+<h3>示例 9：合同协商响应</h3>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;ContractNegotiation&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;state&quot;: &quot;REQUESTED&quot;
+}
+</code></pre>
+<p>预定义状态为：REQUESTED、OFFERED、ACCEPTED、AGREED、VERIFIED、FINALIZED 和 TERMINATED（见<strong>7.1.1 状态</strong>）。</p>
+<hr />
+<h2>8.2.2 合同请求端点（初始化）</h2>
+<h3>请求</h3>
+<p>当<strong>消费方</strong>向 negotiations/request 发起一个<strong>合同请求消息</strong> POST 请求时，将启动<strong>合同协商</strong>并将其置于 REQUESTED 状态：</p>
+<h3>示例 10：合同请求</h3>
+<pre><code class="language-http">POST https://provider.com/negotiations/request
+Authorization: ...
+</code></pre>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;ContractRequestMessage&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;offer&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;@id&quot;: &quot;urn:uuid:2828282:3dd1add8-4d2d-569e-d634-8394a8836a89&quot;,
+    &quot;target&quot;: &quot;urn:uuid:3dd1add8-4d2d-569e-d634-8394a8836a88&quot;,
+    &quot;permission&quot;: [
+      {
+        &quot;action&quot;: &quot;use&quot;
+      }
+    ]
+  },
+  &quot;callbackAddress&quot;: &quot;https://example.com/callback&quot;
+}
+</code></pre>
+<ul>
+<li>
+<p><strong>callbackAddress</strong> 属性指定了客户端接收与<strong>合同协商</strong>相关联消息的基础端点 URL。必须支持 HTTPS 协议。实现可以选择性地支持其他 URL 协议。</p>
+</li>
+<li>
+<p>回调消息将被发送到基础 URL 下的路径中，如本规范所述。（<strong>注</strong>：<em>提供方在解析完整 URL 时，应当正确处理 callbackAddress 包含或不包含尾部斜杠“/”的情况。</em>）</p>
+</li>
+</ul>
+<h3>响应</h3>
+<p><strong>提供方必须</strong>返回 HTTP 201（已创建）响应，其正文包含<strong>合同协商</strong>：</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-29"><div class="side left"><span class="page-badge">P29</span><img class="orig" src="pages/page_0029.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译29</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>示例 11：合同协商响应</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;ContractNegotiation&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;state&quot;: &quot;REQUESTED&quot;
+}
+</code></pre>
+<h3>8.2.3 合同请求端点</h3>
+<h4>请求</h4>
+<p><strong>消费方可以</strong>通过向 <code>negotiations/:providerPid/request</code> 发送 POST 请求的方式提交一个 <strong>合同请求消息</strong>，从而发出一个 <strong>要约</strong>。</p>
+<hr />
+<h2>示例 12：合同请求</h2>
+<pre><code class="language-http">POST https://provider.com/negotiations/:providerPid/request
+Authorization: ...
+</code></pre>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;ContractRequestMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;offer&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;id&quot;: &quot;urn:uuid:d526561f-528e-4d5a-ae12-9a9dd9b7a815&quot;,
+    &quot;target&quot;: &quot;urn:uuid:3dd1add8-4d2d-569e-d634-8394a8836a88&quot;,
+    &quot;permission&quot;: [
+      {
+        &quot;action&quot;: &quot;use&quot;,
+        &quot;constraint&quot;: [
+          {
+            &quot;leftOperand&quot;: &quot;dateTime&quot;,
+            &quot;operator&quot;: &quot;lteq&quot;,
+            &quot;rightOperand&quot;: &quot;2023-12-31T06:00Z&quot;
+          }
+        ]
+      }
+    ]
+  }
+}
+</code></pre>
+<h4>响应</h4>
+<p>如果消息被成功处理，<strong>提供方必须</strong>返回 HTTP 200（OK）响应。响应正文未作规定，客户端<strong>可以</strong>对其进行处理。</p>
+<hr />
+<h3>8.2.4 合同协商事件端点</h3>
+<h4>请求</h4>
+<p><strong>消费方</strong>可以向 <code>negotiations/:providerPid/events</code> 发送 POST 请求提交一个 <strong>合同协商事件消息</strong>，以接受当前的<strong>提供方要约</strong>。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-30"><div class="side left"><span class="page-badge">P30</span><img class="orig" src="pages/page_0030.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译30</span><div class="translation-content"><p>以下是根据您的要求翻译的简体中文文本：</p>
+<h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>示例 13：合同协商事件请求</h2>
+<p>POST https://provider.com/negotiations/:providerPid/events<br />
+Authorization: ...</p>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;ContractNegotiationEventMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;eventType&quot;: &quot;ACCEPTED&quot;
+}
+</code></pre>
+<h3>响应</h3>
+<p>如果<strong>合同协商</strong>的状态成功转换，则<strong>提供方必须</strong>返回 HTTP 状态码 200（OK）。响应正文未作规定，客户端<strong>可以</strong>对其进行处理。</p>
+<p>如果当前的<strong>要约</strong>是由<strong>消费方</strong>创建的，则<strong>提供方必须</strong>返回 HTTP 状态码 400（Bad Request），并在响应正文中包含<strong>合同协商错误</strong>。</p>
+<hr />
+<h2>§ 8.2.5 合同协议验证端点</h2>
+<h3>请求</h3>
+<p><strong>消费方</strong>可以通过 POST 方式发送<strong>合同协议验证消息</strong>来验证一项<strong>协议</strong>。</p>
+<h2>示例 14：合同协议验证请求</h2>
+<p>POST https://provider.com/negotiations/:providerPid/agreement/verification<br />
+Authorization: ...</p>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;ContractAgreementVerificationMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;
+}
+</code></pre>
+<h3>响应</h3>
+<p>如果<strong>合同协商</strong>的状态成功转换，则<strong>提供方必须</strong>返回 HTTP 状态码 200（OK）。响应正文未作规定，客户端<strong>可以</strong>对其进行处理。</p>
+<hr />
+<h2>§ 8.2.6 合同协商终止端点</h2>
+<h3>请求</h3>
+<p><strong>消费方</strong>可以通过 POST 方式发送<strong>合同协商终止消息</strong>来终止一项<strong>合同协商</strong>。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-31"><div class="side left"><span class="page-badge">P31</span><img class="orig" src="pages/page_0031.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译31</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>示例 15：合同协商终止请求</h2>
+<p>POST https://provider.com/negotiations/:providerPid/termination<br />
+授权：...</p>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;ContractNegotiationTerminationMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;code&quot;: &quot;99&quot;,
+  &quot;reason&quot;: [
+    &quot;License model does not fit.&quot;
+  ]
+}
+</code></pre>
+<h3>响应</h3>
+<p>如果<strong>合同协商</strong>的状态成功转换，<strong>提供者必须</strong>返回 HTTP 代码 200（OK）。响应正文未作规定，客户端<strong>可以</strong>对其进行处理。</p>
+<hr />
+<h2>§ 8.3 消费者路径绑定</h2>
+<table>
+<thead>
+<tr>
+<th>端点</th>
+<th>方法路径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8.3.2 合同协商端点</td>
+<td>GET /:callback/negotiations/:consumerPid</td>
+</tr>
+<tr>
+<td>8.3.3 合同要约端点（初始化）</td>
+<td>POST /negotiations/offers</td>
+</tr>
+<tr>
+<td>8.3.4 合同要约端点</td>
+<td>POST /:callback/negotiations/:consumerPid/offers</td>
+</tr>
+<tr>
+<td>8.3.5 合同协议端点</td>
+<td>POST /:callback/negotiations/:consumerPid/agreement</td>
+</tr>
+<tr>
+<td>8.3.6 合同协商事件端点</td>
+<td>POST /:callback/negotiations/:consumerPid/events</td>
+</tr>
+<tr>
+<td>8.3.7 合同协商终止端点</td>
+<td>POST /:callback/negotiations/:consumerPid/termination</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>§ 8.3.1 前提条件</h2>
+<p>所有回调路径均相对于发起<strong>合同协商</strong>的<strong>合同请求消息</strong>中指定的 <code>callbackAddress</code> 基础 URL。例如，如果 <code>callbackAddress</code> 指定为 <code>https://consumer.com/:callback</code>，且回调路径绑定为 <code>negotiations/:consumerPid/offers</code>，则解析后的 URL 将为 <code>https://consumer.com/:callback/negotiations/:consumerPid/offers</code>。</p>
+<p><code>:callback</code> <strong>可以</strong>由实现自由选择。</p>
+<hr />
+<h2>§ 8.3.2 合同协商端点</h2>
+<h3>请求</h3>
+<p><strong>提供者</strong>可以通过向 <code>negotiations/:consumerPid</code> 回调发送 GET 请求来访问<strong>合同协商</strong>：</p>
+<h2>示例 16：获取协商请求</h2>
+<p>GET https://consumer.com/:callback/negotiations/:consumerPid<br />
+授权：...</p>
+<h3>响应</h3>
+<p>如果找到<strong>合同协商</strong>且客户端已获授权，<strong>消费者必须</strong>返回 HTTP 200（OK）响应以及包含<strong>合同协商</strong>的正文：</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-32"><div class="side left"><span class="page-badge">P32</span><img class="orig" src="pages/page_0032.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译32</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>示例 17：合同协商响应</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;ContractNegotiation&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;state&quot;: &quot;REQUESTED&quot;
+}
+</code></pre>
+<p>预定义状态为：REQUESTED、OFFERED、ACCEPTED、AGREED、VERIFIED、FINALIZED 和 TERMINATED（见 7.1.1 状态）。</p>
+<hr />
+<h2>§ 8.3.3 合同要约端点（初始化）</h2>
+<h3>请求</h3>
+<p>当<strong>提供方</strong>向 <code>negotiations/offers</code> 发送 <strong>Contract Offer Message</strong> 时，<strong>合同协商</strong>将被启动并置于 OFFERED 状态：</p>
+<h2>示例 18：合同要约请求</h2>
+<pre><code class="language-http">POST https://consumer.com/negotiations/offers
+Authorization: ...
+</code></pre>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;ContractOfferMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;offer&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;@id&quot;: &quot;urn:uuid:d526561f-528e-4d5a-ae12-9a9dd9b7a518&quot;,
+    &quot;target&quot;: &quot;urn:uuid:3dd1add8-4d2d-569e-d634-8394a8836a88&quot;,
+    &quot;permission&quot;: [
+      {
+        &quot;action&quot;: &quot;use&quot;
+      }
+    ],
+    &quot;callbackAddress&quot;: &quot;https://example.com/callback&quot;
+  }
+}
+</code></pre>
+<ul>
+<li><code>callbackAddress</code> 属性指定了客户端接收与<strong>合同协商</strong>相关消息的基础端点 URL。<strong>必须</strong>支持 HTTPS 方案。实现<strong>可以</strong>选择性地支持其他 URL 方案。</li>
+<li>回调消息将被发送到此规范所描述的基础 URL 下的路径中。（<strong>注意</strong>：<em>在解析完整 URL 时，消费者应当正确处理 <code>callbackAddress</code> 中包含或省略尾部斜杠 / 的情况。</em>）</li>
+</ul>
+<h3>响应</h3>
+<p><strong>消费者必须</strong>返回 HTTP 201（已创建）响应，其响应体包含<strong>合同协商</strong>。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-33"><div class="side left"><span class="page-badge">P33</span><img class="orig" src="pages/page_0033.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译33</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>示例 19：合同协商响应</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;ContractNegotiation&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;state&quot;: &quot;REQUESTED&quot;
+}
+</code></pre>
+<h3>8.3.4 合同要约端点</h3>
+<h4>请求</h4>
+<p><strong>提供方可以</strong>通过向 negotiations/:consumerPid/offers 回调发送 <strong>合同要约消息</strong> 来发出 <strong>要约</strong>：</p>
+<h2>示例 20：合同要约请求</h2>
+<pre><code class="language-http">POST https://consumer.com/:callback/negotiations/:consumerPid/offers
+Authorization: ...
+</code></pre>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;ContractOfferMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;offer&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;@id&quot;: &quot;urn:uuid:6bcea82e-c509-443d-ba8c-8eef25984c07&quot;,
+    &quot;target&quot;: &quot;urn:uuid:3dd1add8-4d2d-569e-d634-8394a8836a88&quot;,
+    &quot;permission&quot;: [
+      {
+        &quot;action&quot;: &quot;use&quot;,
+        &quot;constraint&quot;: [
+          {
+            &quot;leftOperand&quot;: &quot;dateTime&quot;,
+            &quot;operator&quot;: &quot;lteq&quot;,
+            &quot;rightOperand&quot;: &quot;2023-12-31T06:00Z&quot;
+          }
+        ]
+      }
+    ]
+  }
+}
+</code></pre>
+<h4>响应</h4>
+<p>如果消息被成功处理，<strong>消费方必须</strong>返回 HTTP 200（OK）响应。响应正文未作规定，客户端<strong>可以</strong>对其进行处理。</p>
+<h3>8.3.5 合同协议端点</h3>
+<h4>请求</h4>
+<p><strong>提供方</strong>可以向 negotiations/:consumerPid/agreement 回调发送 <strong>合同协议消息</strong> 来创建 <strong>协议</strong>。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-34"><div class="side left"><span class="page-badge">P34</span><img class="orig" src="pages/page_0034.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译34</span><div class="translation-content"><h1>示例 21：合约协议请求</h1>
+<p>POST https://consumer.com/callback/negotiations/:consumerPid/agreement<br />
+Authorization: ...</p>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;ContractAgreementMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;agreement&quot;: {
+    &quot;@id&quot;: &quot;urn:uuid:e8dc8655-44c2-46ef-b701-4cffdc2faa44&quot;,
+    &quot;@type&quot;: &quot;Agreement&quot;,
+    &quot;target&quot;: &quot;urn:uuid:3dd1add4-4d2d-569e-d634-8394a8836d23&quot;,
+    &quot;timestamp&quot;: &quot;2023-01-01T01:00:00Z&quot;,
+    &quot;assigner&quot;: &quot;http://example.com/Provider&quot;,
+    &quot;assignee&quot;: &quot;http://example.com/Consumer&quot;,
+    &quot;permission&quot;: [
+      {
+        &quot;action&quot;: &quot;use&quot;,
+        &quot;constraint&quot;: [
+          {
+            &quot;leftOperand&quot;: &quot;dateTime&quot;,
+            &quot;operator&quot;: &quot;lteq&quot;,
+            &quot;rightOperand&quot;: &quot;2023-12-31T06:00Z&quot;
+          }
+        ]
+      }
+    ]
+  }
+}
+</code></pre>
+<h2>响应</h2>
+<p>如果 <strong>合约协商</strong> 的状态成功转换，<strong>消费方必须</strong> 返回 HTTP 代码 200（OK）。响应正文未作规定，客户端<strong>可以</strong>对其进行处理。</p>
+<hr />
+<h1>8.3.6 合约协商事件端点</h1>
+<h2>请求</h2>
+<p><strong>提供方</strong> 可以向 negotiations/:consumerPid/events 回调发送一个 eventType 为 FINALIZED 的 <strong>合约协商事件消息</strong>，以完成 <strong>协议</strong> 的定稿。</p>
+<h1>示例 22：合约协商事件请求</h1>
+<p>POST https://consumer.com/callback/negotiations/:consumerPid/events<br />
+Authorization: ...</p>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;ContractNegotiationEventMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;eventType&quot;: &quot;ACCEPTED&quot;
+}
+</code></pre>
+<h2>响应</h2>
+<p>© ISO/IEC 2026 – 保留所有权利</p></div></div></div><div class="page-pair" id="page-35"><div class="side left"><span class="page-badge">P35</span><img class="orig" src="pages/page_0035.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译35</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<p>如果合同协商的状态成功转换，<strong>消费者必须</strong>返回HTTP代码200（OK）。响应主体未作规定，客户端<strong>可以</strong>自行处理。</p>
+<h2>8.3.7 合同协商终止端点</h2>
+<h3>请求</h3>
+<p>提供方可以POST一个<strong>合同协商终止消息</strong>以终止<strong>合同协商</strong>。</p>
+<hr />
+<p><strong>示例 23：合同协商终止请求</strong></p>
+<pre><code>POST https://consumer.com/negotiations/:consumerPid/termination
+Authorization: ...
+{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;ContractNegotiationTerminationMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;code&quot;: &quot;99&quot;,
+  &quot;reason&quot;: [
+    &quot;License model does not fit.&quot;
+  ]
+}
+</code></pre>
+<hr />
+<h3>响应</h3>
+<p>如果合同协商的状态成功转换，<strong>消费者必须</strong>返回HTTP代码200（OK）。响应主体未作规定，客户端<strong>可以</strong>自行处理。</p>
+<h2>9. 传输流程协议</h2>
+<h3>9.1 引言</h3>
+<p>一个<strong>传输流程</strong>涉及两方，一方是提供一个或多个<strong>数据集</strong>及一项<strong>策略</strong>的<strong>提供方</strong>，另一方是请求<strong>数据集</strong>的<strong>消费者</strong>。一个<strong>传输流程</strong>会经历一系列状态，这些状态由<strong>提供方</strong>和<strong>消费者</strong>通过消息进行控制。<strong>传输流程</strong>会因为交换的<strong>消息</strong>而转换到另一个状态。</p>
+<h3>9.1.1 前置条件</h3>
+<p>为了将本文档置于正确的上下文中，本小节将介绍一些核心概念的<strong>非规范性</strong>描述。</p>
+<h4>9.1.1.1 控制平面与数据平面</h4>
+<p>一个<strong>传输流程</strong>涉及两个逻辑结构：控制平面和数据平面。作为协调层，<strong>控制平面</strong>上的服务负责接收消息并管理<strong>传输流程</strong>的本地状态（与<strong>目录协议</strong>和<strong>合同协商协议</strong>中的情况相同）。在<strong>数据平面</strong>上，使用传输协议进行实际的数据传输。在数据共享场景中，两个<strong>参与者</strong>都会运行在逻辑上被视为控制平面和/或数据平面的服务。</p>
+<p>数据平面接口和交互模式的规范不在本文档的范围内。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-36"><div class="side left"><span class="page-badge">P36</span><img class="orig" src="pages/page_0036.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译36</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>§ 9.1.1.2 数据传输类型</h2>
+<p>数据集传输的特征在于推送或拉取传输，其数据是有限的或非有限的。本节描述了这些类型之间的区别。</p>
+<h2>§ 推送传输</h2>
+<p>推送传输是指提供者的数据平面发起向消费者端点发送数据的过程。例如，在消费者发出传输请求消息后，提供者使用约定的网络协议开始向消费者指定的端点传输数据。</p>
+<h3>图 2 推送传输流程</h3>
+<p><strong>消费者</strong><br />
+- DataPlane_C<br />
+- ControlPlane_C</p>
+<p><strong>提供者</strong><br />
+- ControlPlane_P<br />
+- DataPlane_P</p>
+<p>顺序：<br />
+- TransferRequestMessage(dataAddress)<br />
+- TransferStartMessage<br />
+- 推送数据<br />
+- TransferCompletionMessage</p>
+<p><em>注意，顺序图仅为示例。参与者的激活顺序未作确定，此外，未显示响应、参数、可能的递归以及同一参与者的各组件之间的交互。</em></p>
+<h2>§ 拉取传输</h2>
+<p>拉取传输是指消费者的数据平面发起从提供者端点获取数据的过程。例如，在提供者发出传输开始消息后，消费者可以从提供者指定的端点请求数据。</p>
+<h3>图 3 拉取传输流程</h3>
+<p><strong>消费者</strong><br />
+- DataPlane_C<br />
+- ControlPlane_C</p>
+<p><strong>提供者</strong><br />
+- ControlPlane_P<br />
+- DataPlane_P</p>
+<p>顺序：<br />
+- TransferRequestMessage<br />
+- TransferStartMessage(dataAddress)<br />
+- 拉取数据<br />
+- 备选<br />
+  - ["消费者结束传输过程"]<br />
+    - TransferCompletionMessage<br />
+  - ["提供者结束传输过程"]<br />
+    - TransferCompletionMessage</p>
+<p><em>注意，顺序图仅为示例。参与者的激活顺序未作确定，此外，未显示响应、参数、可能的递归以及同一参与者的各组件之间的交互。</em></p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-37"><div class="side left"><span class="page-badge">P37</span><img class="orig" src="pages/page_0037.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译37</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>§ 有限与无限数据</h2>
+<p>数据<strong>可以</strong>是<em>有限</em>的或非<em>有限</em>的。这适用于推送和拉取传输。有限数据是由有限集合定义的数据，例如机器学习数据或图像。有限数据传输完成后，<strong>传输过程</strong>即告完成。无限数据是由无限集合定义或没有指定结束点的数据，例如流或 API 端点。对于无限数据，<strong>传输过程</strong>将无限期继续，直到<strong>消费方</strong>或<strong>提供方</strong>明确终止传输。</p>
+<h2>§ 9.1.2 状态</h2>
+<p><strong>传输过程</strong>的状态如下：</p>
+<ul>
+<li><strong>REQUESTED</strong>：<strong>消费方</strong>已根据<strong>协议</strong>请求<strong>数据集</strong>，且<strong>提供方</strong>已发送 ACK 响应。</li>
+<li><strong>STARTED</strong>：<strong>消费方</strong>可以访问<strong>数据集</strong>，或<strong>提供方</strong>已开始将数据推送到<strong>消费方</strong>端点。</li>
+<li><strong>COMPLETED</strong>：<strong>消费方</strong>或<strong>提供方</strong>已完成传输。</li>
+<li><strong>SUSPENDED</strong>：<strong>消费方</strong>或<strong>提供方</strong>已暂停传输。</li>
+<li><strong>TERMINATED</strong>：<strong>消费方</strong>或<strong>提供方</strong>已终止<strong>传输过程</strong>。</li>
+</ul>
+<h2>§ 9.1.3 状态机</h2>
+<p><strong>传输过程</strong>状态机如下图所示：</p>
+<pre><code>          C
+          ↓
+       ┌─────────────┐
+       │ REQUESTED   │
+       │ TransferRequestMessage │
+       └─────────────┘
+          ↑
+          P
+          ↓
+       ┌─────────────┐
+       │ STARTED     │
+       │ TransferStartMessage │
+       └─────────────┘
+        ↙    ↘
+      P/C    P/C
+      ↘    ↙
+       ┌─────────────┐
+       │ SUSPENDED   │
+       │ TransferSuspensionMessage │
+       └─────────────┘
+        ↘    ↙
+      P/C    P/C
+      ↘    ↙
+       ┌─────────────┐
+       │ COMPLETED   │
+       │ TransferCompletionMessage │
+       └─────────────┘
+          ↓
+       ┌─────────────┐
+       │ TERMINATED  │
+       │ TransferTerminationMessage │
+       └─────────────┘
+          ↓
+         ●
+</code></pre>
+<p><strong>图 4 传输过程状态机</strong></p>
+<p>标记为 <strong>C</strong> 的转换表示由<strong>消费方</strong>发送的消息，标记为 <strong>P</strong> 的转换表示<strong>提供方</strong>发送的消息。终态是最终状态；状态机<strong>不得</strong>转换至其他状态。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-38"><div class="side left"><span class="page-badge">P38</span><img class="orig" src="pages/page_0038.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译38</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>§ 9.2 消息类型</h2>
+<h3>§ 9.2.1 传输请求消息</h3>
+<p><strong>发送方</strong> 消费方<br />
+<strong>结果状态</strong> REQUESTED<br />
+<strong>响应</strong> ACK 或 ERROR<br />
+<strong>模式</strong> JSON Schema<br />
+<strong>示例</strong> 消息</p>
+<table>
+<thead>
+<tr>
+<th>属性</th>
+<th>TransferRequestMessage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>@context</td>
+<td>必需</td>
+</tr>
+<tr>
+<td>@type</td>
+<td>必需</td>
+</tr>
+<tr>
+<td>agreementId</td>
+<td>必需</td>
+</tr>
+<tr>
+<td>callbackAddress</td>
+<td>必需</td>
+</tr>
+<tr>
+<td>consumerPid</td>
+<td>必需</td>
+</tr>
+<tr>
+<td>format</td>
+<td>必需</td>
+</tr>
+<tr>
+<td>dataAddress</td>
+<td>可选</td>
+</tr>
+</tbody>
+</table>
+<p>传输请求消息由<strong>消费方</strong>发送，以发起<strong>传输过程</strong>。</p>
+<ul>
+<li><strong>consumerPid</strong>属性<strong>必须</strong>指向<strong>消费方</strong>侧的传输标识符。</li>
+<li><strong>agreementId</strong>属性<strong>必须</strong>指向<strong>消费方</strong>和<strong>提供方</strong>之间现有的<strong>协议</strong>。</li>
+<li><strong>format</strong>属性是由<strong>分布</strong>为与<strong>协议</strong>关联的<strong>数据集</strong>指定的格式。这通常从<strong>提供方的目录</strong>中获取。</li>
+<li><strong>dataAddress</strong>属性<strong>必须</strong>仅在<strong>格式</strong>要求推流传输时才提供。</li>
+<li><strong>dataAddress</strong> <strong>必须</strong>包含一组特定于传输的属性以用于推送数据。它<strong>可以</strong>包含一个端点、通过 endpointProperties 属性提供的临时授权——具体取决于 endpointType。</li>
+<li><strong>callbackAddress</strong> <strong>必须</strong>是一个 URI，指示应将发送给<strong>消费方</strong>的消息发送到何处。如果不理解该地址，<strong>提供方</strong> <strong>必须</strong>返回一个<strong>不可恢复的</strong>错误。</li>
+<li><strong>endpointProperties</strong> <strong>可以</strong>（除其他内容外）包含以下<strong>可选的</strong>值：</li>
+<li><strong>authorization</strong> - 一个不透明的授权令牌，客户端在访问特定于传输的端点地址时<strong>可以</strong>出示该令牌。</li>
+<li><strong>authType</strong> - 认证令牌类型。例如，该值<strong>可以</strong>为 bearer。如果存在，该值<strong>可以</strong>与传输规则结合使用，以定义客户端<strong>可以</strong>如何出示授权令牌。</li>
+</ul>
+<p>请注意，<strong>提供方</strong>应该<strong>根据 consumerPid 的值实现对</strong>传输请求消息<strong>的幂等行为。</strong>提供方<strong> </strong>可以<strong>选择在特定时间段内实现幂等行为。例如，在</strong>传输过程<strong>完成并于特定实现的到期期限后被归档之前，重复发送</strong>传输请求消息<strong>不会改变</strong>传输过程<strong>的状态。如果针对给定的 consumerPid 已经接收到请求，且相同的</strong>消费方<strong>再次发送了原始消息，则</strong>提供方<strong>应该</strong>以适当的<strong>传输启动消息</strong>进行响应。</p>
+<ul>
+<li>一旦<strong>传输过程</strong>被创建，所有关联的回调消息<strong>必须</strong>包含 consumerPid 和 providerPid。</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-39"><div class="side left"><span class="page-badge">P39</span><img class="orig" src="pages/page_0039.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译39</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<ul>
+<li><strong>提供者必须</strong>在对象中包含 consumerPid 和 providerPid 属性。</li>
+<li><strong>传输过程</strong>的有效状态为 REQUESTED、STARTED、TERMINATED、COMPLETED 和 SUSPENDED。</li>
+</ul>
+<h2>9.2.2 传输开始消息</h2>
+<p><strong>发送方</strong> 提供者<br />
+<strong>结果状态</strong> STARTED<br />
+<strong>响应</strong> ACK 或 ERROR<br />
+<strong>模式</strong> JSON Schema<br />
+<strong>示例</strong> 消息</p>
+<h3>属性</h3>
+<table>
+<thead>
+<tr>
+<th>TransferStartMessage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>@context</td>
+</tr>
+<tr>
+<td>@type</td>
+</tr>
+<tr>
+<td>consumerPid</td>
+</tr>
+<tr>
+<td>providerPid</td>
+</tr>
+<tr>
+<td>dataAddress</td>
+</tr>
+</tbody>
+</table>
+<p>传输开始消息由<strong>提供者</strong>发送，以指示数据传输已开始。</p>
+<ul>
+<li>如果当前传输是拉取传输，则<strong>必须</strong>提供 <strong>dataAddress</strong>，并且包含用于获取数据的特定于传输协议的端点地址。传输协议的类型由 endpointType 属性指示，该属性决定了独立于本规范的<strong>配置文件</strong>中的一组<strong>必需的</strong> endpointProperties。</li>
+<li>endpointProperties <strong>可以</strong>（除其他内容外）包含以下<strong>可选的</strong>值：</li>
+<li><strong>authorization</strong> - 客户端在访问特定于传输协议的端点地址时<strong>可以</strong>出示的不透明授权令牌。</li>
+<li><strong>authType</strong> - 授权令牌类型。例如，该值<strong>可以</strong>为 bearer。如果存在，该值<strong>可以</strong>与传输协议规则结合使用，以定义客户端<strong>可以</strong>如何出示授权令牌。</li>
+</ul>
+<h2>9.2.3 传输暂停消息</h2>
+<p><strong>发送方</strong> 消费者、提供者<br />
+<strong>结果状态</strong> SUSPENDED<br />
+<strong>响应</strong> ACK 或 ERROR<br />
+<strong>模式</strong> JSON Schema<br />
+<strong>示例</strong> 消息</p>
+<h3>属性</h3>
+<table>
+<thead>
+<tr>
+<th>TransferStartMessage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>@context</td>
+</tr>
+<tr>
+<td>@type</td>
+</tr>
+<tr>
+<td>consumerPid</td>
+</tr>
+<tr>
+<td>providerPid</td>
+</tr>
+<tr>
+<td>dataAddress</td>
+</tr>
+</tbody>
+</table>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-40"><div class="side left"><span class="page-badge">P40</span><img class="orig" src="pages/page_0040.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译40</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<p>当<strong>提供方</strong>或<strong>消费方</strong>中的任一方需要临时暂停<strong>传输流程</strong>时，将发送传输暂停消息。</p>
+<h2>9.2.4 传输完成消息</h2>
+<ul>
+<li><strong>发送方</strong>：消费方，提供方</li>
+<li><strong>导致状态</strong>：COMPLETED</li>
+<li><strong>响应</strong>：ACK 或 ERROR</li>
+<li><strong>模式</strong>：JSON Schema</li>
+<li><strong>示例</strong>：Message</li>
+</ul>
+<h3>属性</h3>
+<table>
+<thead>
+<tr>
+<th>@context</th>
+<th>必需</th>
+<th>array[string]</th>
+<th>必须包含以下内容：https://w3id.org/dspace/2025/1/context.jsonld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>@type</td>
+<td>必需</td>
+<td>string</td>
+<td>值必须为 TransferCompletionMessage</td>
+</tr>
+<tr>
+<td>consumerPid</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td>providerPid</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>当数据传输完成时，传输完成消息由<strong>提供方</strong>或<strong>消费方</strong>发送。请注意，某些<strong>连接器</strong>实现<em>可以</em>通过将其作为传输协议的一部分来优化完成通知。在这些情况下，不需要发送<strong>传输完成消息</strong>。</p>
+<h2>9.2.5 传输终止消息</h2>
+<ul>
+<li><strong>发送方</strong>：消费方，提供方</li>
+<li><strong>导致状态</strong>：TERMINATED</li>
+<li><strong>响应</strong>：ACK 或 ERROR</li>
+<li><strong>模式</strong>：JSON Schema</li>
+<li><strong>示例</strong>：Message</li>
+</ul>
+<h3>属性</h3>
+<table>
+<thead>
+<tr>
+<th>@context</th>
+<th>必需</th>
+<th>array[string]</th>
+<th>必须包含以下内容：https://w3id.org/dspace/2025/1/context.jsonld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>consumerPid</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td>providerPid</td>
+<td>必需</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td>@type</td>
+<td>可选</td>
+<td>string</td>
+<td>值必须为 TransferTerminationMessage</td>
+</tr>
+<tr>
+<td>code</td>
+<td>可选</td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td>reason</td>
+<td>可选</td>
+<td>array</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>传输终止消息由<strong>提供方</strong>或<strong>消费方</strong>在终止状态之外的任何时刻发送，以指示<strong>传输流程应当</strong>停止并进入终止状态。如果终止是由于错误引起的，发送方<em>可以</em>包含错误信息。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-41"><div class="side left"><span class="page-badge">P41</span><img class="orig" src="pages/page_0041.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译41</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>§ 9.3 响应类型</h2>
+<p>ACK 和 ERROR 响应类型映射到诸如 HTTPS 之类的协议上。错误的描述可以以依赖于协议的形式提供，例如，对于 HTTPS 绑定，可以在请求体或响应体中提供。</p>
+<h3>§ 9.3.1 ACK - 传输流程</h3>
+<p><strong>发送方</strong><br />
+消费者，提供者</p>
+<p><strong>模式</strong><br />
+JSON Schema</p>
+<p><strong>示例</strong><br />
+流程</p>
+<table>
+<thead>
+<tr>
+<th>属性</th>
+<th>TransferProcess</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>@context</td>
+<td>必需</td>
+</tr>
+<tr>
+<td>@type</td>
+<td>必需</td>
+</tr>
+<tr>
+<td>consumerPid</td>
+<td>必需</td>
+</tr>
+<tr>
+<td>providerPid</td>
+<td>必需</td>
+</tr>
+<tr>
+<td>state</td>
+<td>必需</td>
+</tr>
+</tbody>
+</table>
+<p>传输流程是由消费者或提供者返回的对象，表示发生了成功的状态变更。</p>
+<h3>§ 9.3.2 ERROR - 传输错误</h3>
+<p><strong>发送方</strong><br />
+消费者，提供者</p>
+<p><strong>模式</strong><br />
+JSON Schema</p>
+<p><strong>示例</strong><br />
+流程</p>
+<table>
+<thead>
+<tr>
+<th>属性</th>
+<th>TransferError</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>@context</td>
+<td>必需</td>
+</tr>
+<tr>
+<td>@type</td>
+<td>必需</td>
+</tr>
+<tr>
+<td>consumerPid</td>
+<td>必需</td>
+</tr>
+<tr>
+<td>providerPid</td>
+<td>必需</td>
+</tr>
+<tr>
+<td>code</td>
+<td>可选</td>
+</tr>
+<tr>
+<td>reason</td>
+<td>可选</td>
+</tr>
+</tbody>
+</table>
+<p>传输错误是由消费者或提供者返回的对象，表示发生了错误。它不会引起状态转换。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-42"><div class="side left"><span class="page-badge">P42</span><img class="orig" src="pages/page_0042.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译42</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>§ 10. 传输过程 HTTPS 绑定</h2>
+<h3>§ 10.1 引言</h3>
+<p>此绑定基于 HTTPS 定义了一个用于<strong>传输过程协议</strong>的 RESTful API。</p>
+<h3>§ 10.1.1 前提条件</h3>
+<ol>
+<li>
+<p><code>&lt;base&gt;</code> 标记表示<strong>连接器</strong>端点的基础 URL。例如，如果协议为 https 且完整主机名为 connector.example.com，则 URL <code>&lt;base&gt;/transfers/request</code> 将映射到<br />
+<code>https://connector.example.com/transfers/request</code>。</p>
+</li>
+<li>
+<p>所有请求和响应消息<strong>必须</strong>使用 <code>application/json</code> 媒体类型。此外，<strong>可以</strong>额外提供派生的媒体类型，例如<br />
+<code>application/ld+json</code>。</p>
+</li>
+</ol>
+<h3>§ 10.1.2 传输错误</h3>
+<p>在客户端请求发生错误时，<strong>连接器必须</strong>返回相应的 HTTP 4xx 客户端错误代码。如果返回了错误主体，则<strong>必须</strong>为<strong>传输错误</strong>。</p>
+<h4>§ 10.1.2.1 状态转换错误</h4>
+<p>如果客户端或<strong>提供方</strong>发起的请求导致了不符合<strong>传输过程协议</strong>定义的无效<strong>传输过程</strong>状态转换，则<strong>必须</strong>返回 HTTP 400（Bad Request）代码，并在响应主体中包含<strong>传输错误</strong>。</p>
+<h4>§ 10.1.2.2 未找到对象</h4>
+<p>如果<strong>传输过程</strong>不存在，<strong>消费方</strong>或<strong>提供方必须</strong>返回 HTTP 404（Not Found）响应。</p>
+<h4>§ 10.1.2.3 未经授权的访问</h4>
+<p>如果客户端未经授权，<strong>消费方</strong>或<strong>提供方必须</strong>返回 HTTP 404（Not Found）响应。</p>
+<h3>§ 10.2 提供方路径绑定</h3>
+<table>
+<thead>
+<tr>
+<th>端点</th>
+<th>方法 路径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10.2.1 传输过程端点</td>
+<td>GET /transfers/:providerPid</td>
+</tr>
+<tr>
+<td>10.2.2 传输请求端点</td>
+<td>POST /transfers/request</td>
+</tr>
+<tr>
+<td>10.2.3 传输启动端点</td>
+<td>POST /transfers/:providerPid/start</td>
+</tr>
+<tr>
+<td>10.2.4 传输完成端点</td>
+<td>POST /transfers/:providerPid/completion</td>
+</tr>
+<tr>
+<td>10.2.5 传输终止端点</td>
+<td>POST /transfers/:providerPid/termination</td>
+</tr>
+<tr>
+<td>10.2.6 传输暂停端点</td>
+<td>POST /transfers/:providerPid/suspension</td>
+</tr>
+</tbody>
+</table>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-43"><div class="side left"><span class="page-badge">P43</span><img class="orig" src="pages/page_0043.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译43</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>§ 10.2.1 传输流程端点</h2>
+<h3>请求</h3>
+<p><strong>消费方</strong>或<strong>提供方</strong>可以通过向 transfers/:providerPid 发送 GET 请求来访问<strong>合约协商</strong>：</p>
+<hr />
+<p><strong>示例 24：获取传输请求</strong></p>
+<pre><code>GET https://provider.com/transfers/:providerPid
+Authorization: ...
+</code></pre>
+<hr />
+<h3>响应</h3>
+<p>如果找到<strong>传输流程</strong>且客户端已获授权，<strong>提供方必须</strong>返回 HTTP 200 (OK) 响应以及包含<strong>传输流程</strong>的主体：</p>
+<hr />
+<p><strong>示例 25：传输流程响应</strong></p>
+<pre><code>GET https://provider.com/transfers/:providerPid
+Authorization: ...
+
+{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;TransferProcess&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;state&quot;: &quot;REQUESTED&quot;
+}
+</code></pre>
+<hr />
+<p>预定义状态为：REQUESTED、STARTED、SUSPENDED、REQUESTED、COMPLETED 和 TERMINATED（见<strong>9.1.2 状态</strong>）。</p>
+<hr />
+<h2>§ 10.2.2 传输请求端点</h2>
+<h3>请求</h3>
+<p>当<strong>消费方</strong>向 transfers/request 发送<strong>传输请求消息</strong>时，<strong>传输流程</strong>将启动并置于 REQUESTED 状态：</p>
+<hr />
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-44"><div class="side left"><span class="page-badge">P44</span><img class="orig" src="pages/page_0044.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译44</span><div class="translation-content"><h1>示例 26：传输请求</h1>
+<p>POST https://provider.com/transfers/request<br />
+授权: ...</p>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;TransferRequestMessage&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;agreementId&quot;: &quot;urn:uuid:e8dc8655-44c2-46ef-b701-4cffdc2faa44&quot;,
+  &quot;format&quot;: &quot;example:HTTP_PUSH&quot;,
+  &quot;dataAddress&quot;: {
+    &quot;@type&quot;: &quot;DataAddress&quot;,
+    &quot;endpointType&quot;: &quot;https://w3id.org/idsa/v4.1/HTTP&quot;,
+    &quot;endpoint&quot;: &quot;http://example.com&quot;,
+    &quot;endpointProperties&quot;: [
+      {
+        &quot;@type&quot;: &quot;EndpointProperty&quot;,
+        &quot;name&quot;: &quot;authorization&quot;,
+        &quot;value&quot;: &quot;TOKEN-ABCDEFG&quot;
+      },
+      {
+        &quot;@type&quot;: &quot;EndpointProperty&quot;,
+        &quot;name&quot;: &quot;authType&quot;,
+        &quot;value&quot;: &quot;bearer&quot;
+      }
+    ]
+  },
+  &quot;callbackAddress&quot;: &quot;https://example.com/callback&quot;
+}
+</code></pre>
+<ul>
+<li>
+<p><code>callbackAddress</code> 属性指定了客户端接收与<strong>传输过程</strong>相关的消息的基础端点 URL。<strong>必须</strong>支持 HTTPS 方案。实现<strong>可以</strong>选择性地支持其他 URL 方案。</p>
+</li>
+<li>
+<p>回调消息将被发送到本规范所描述的基础 URL 下的路径中。请注意，在解析完整 URL 时，<strong>提供者应当</strong>正确处理 <code>callbackAddress</code> 包含或不包含尾部 <code>/</code> 的情况。</p>
+</li>
+</ul>
+<h2>响应</h2>
+<p><strong>提供者必须</strong>返回 HTTP 201（已创建）响应，并在响应体中包含<strong>传输过程</strong>：</p>
+<h1>示例 27：传输过程响应</h1>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;TransferProcess&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;state&quot;: &quot;REQUESTED&quot;
+}
+</code></pre>
+<h2>§ 10.2.3 传输启动端点</h2>
+<h3>请求</h3>
+<p><strong>消费者</strong>可以 POST 一个<strong>传输启动消息</strong>，以尝试启动已暂停的<strong>传输过程</strong>：</p>
+<p>© ISO/IEC 2026 – 保留所有权利</p></div></div></div><div class="page-pair" id="page-45"><div class="side left"><span class="page-badge">P45</span><img class="orig" src="pages/page_0045.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译45</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>示例 28：传输开始请求</h2>
+<p>POST https://provider.com/transfers/:providerPid/start<br />
+Authorization: ...</p>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;TransferStartMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;dataAddress&quot;: {
+    &quot;@type&quot;: &quot;DataAddress&quot;,
+    &quot;endpointType&quot;: &quot;https://w3id.org/idsa/v4.1/HTTP&quot;,
+    &quot;endpoint&quot;: &quot;http://example.com&quot;,
+    &quot;endpointProperties&quot;: [
+      {
+        &quot;@type&quot;: &quot;EndpointProperty&quot;,
+        &quot;name&quot;: &quot;authorization&quot;,
+        &quot;value&quot;: &quot;TOKEN-ABCDEF&quot;
+      },
+      {
+        &quot;@type&quot;: &quot;EndpointProperty&quot;,
+        &quot;name&quot;: &quot;authType&quot;,
+        &quot;value&quot;: &quot;bearer&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+<h3>响应</h3>
+<p>如果<strong>传输流程</strong>的状态成功转换，<strong>提供方必须</strong>返回 HTTP 代码 200（OK）。响应体未作规定，客户端<strong>可以</strong>对其进行处理。</p>
+<hr />
+<h2>§ 10.2.4 传输完成端点</h2>
+<h3>请求</h3>
+<p><strong>消费方</strong>可以发送 <strong>Transfer Completion Message</strong> 来完成<strong>传输流程</strong>：</p>
+<h2>示例 29：传输完成请求</h2>
+<p>POST https://provider.com/transfers/:providerPid/completion<br />
+Authorization: ...</p>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;TransferCompletionMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;
+}
+</code></pre>
+<h3>响应</h3>
+<p>如果<strong>传输流程</strong>的状态成功转换，<strong>提供方必须</strong>返回 HTTP 代码 200（OK）。响应体未作规定，客户端<strong>可以</strong>对其进行处理。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-46"><div class="side left"><span class="page-badge">P46</span><img class="orig" src="pages/page_0046.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译46</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>§ 10.2.5 传输终止端点</h2>
+<h3>请求</h3>
+<p><strong>消费方</strong>可以提交<strong>传输终止消息</strong>以终止<strong>传输过程</strong>：</p>
+<hr />
+<p><strong>示例 30：传输终止请求</strong></p>
+<pre><code>POST https://provider.com/transfers/:providerPid/termination
+Authorization: ...
+{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;TransferTerminationMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;code&quot;: &quot;99&quot;,
+  &quot;reason&quot;: [
+    &quot;Policy violation&quot;
+  ]
+}
+</code></pre>
+<hr />
+<h3>响应</h3>
+<p>如果<strong>传输过程</strong>的状态成功转换，则<strong>提供方必须</strong>返回 HTTP 代码 200（OK）。响应体未作规定，客户端<strong>可以</strong>对其进行处理。</p>
+<hr />
+<h2>§ 10.2.6 传输暂停端点</h2>
+<h3>请求</h3>
+<p><strong>消费方</strong>可以提交<strong>传输暂停消息</strong>以暂停<strong>传输过程</strong>：</p>
+<hr />
+<p><strong>示例 31：传输暂停请求</strong></p>
+<pre><code>POST https://provider.com/transfers/:providerPid/suspension
+Authorization: ...
+{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;TransferSuspensionMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;code&quot;: &quot;99&quot;,
+  &quot;reason&quot;: [
+    &quot;Policy violation&quot;
+  ]
+}
+</code></pre>
+<hr />
+<h3>响应</h3>
+<p>如果<strong>传输过程</strong>的状态成功转换，则<strong>提供方必须</strong>返回 HTTP 代码 200（OK）。响应体未作规定，客户端<strong>可以</strong>对其进行处理。</p>
+<hr />
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-47"><div class="side left"><span class="page-badge">P47</span><img class="orig" src="pages/page_0047.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译47</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>§ 10.3 消费方回调路径绑定</h2>
+<table>
+<thead>
+<tr>
+<th>端点</th>
+<th>方法路径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10.3.2 传输启动端点</td>
+<td>POST <code>/callback/transfers/:consumerPid/start</code></td>
+</tr>
+<tr>
+<td>10.3.3 传输完成端点</td>
+<td>POST <code>/callback/transfers/:consumerPid/completion</code></td>
+</tr>
+<tr>
+<td>10.3.4 传输终止端点</td>
+<td>POST <code>/callback/transfers/:consumerPid/termination</code></td>
+</tr>
+<tr>
+<td>10.3.5 传输暂停端点</td>
+<td>POST <code>/callback/transfers/:consumerPid/suspension</code></td>
+</tr>
+</tbody>
+</table>
+<h2>§ 10.3.1 前提条件</h2>
+<p>所有回调路径均相对于发起<strong>传输过程</strong>的<strong>传输请求消息</strong>中指定的 <code>callbackAddress</code> 基础 URL。例如，如果 <code>callbackAddress</code> 指定为 <code>https://consumer.com/callback</code>，且回调路径绑定为 <code>transfers/:consumerPid/start</code>，则解析后的 URL 将为 <code>https://consumer.com/callback/transfers/:consumerPid/start</code>。</p>
+<p><code>:callback</code> 可由实现自由选择。</p>
+<h2>§ 10.3.2 传输启动端点</h2>
+<h3>请求</h3>
+<p>提供方可以 POST 一条<strong>传输启动消息</strong>以指示<strong>传输过程</strong>的开始：</p>
+<hr />
+<p><strong>示例 32：传输启动请求</strong></p>
+<pre><code class="language-http">POST https://consumer.com/callback/transfers/:consumerPid/start
+Authorization: ...
+</code></pre>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;TransferStartMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;dataAddress&quot;: {
+    &quot;@type&quot;: &quot;DataAddress&quot;,
+    &quot;endpointType&quot;: &quot;https://w3id.org/idsa/v4.1/HTTP&quot;,
+    &quot;endpoint&quot;: &quot;http://example.com&quot;,
+    &quot;endpointProperties&quot;: [
+      {
+        &quot;@type&quot;: &quot;EndpointProperty&quot;,
+        &quot;name&quot;: &quot;authorization&quot;,
+        &quot;value&quot;: &quot;TOKEN-ABCDEF6&quot;
+      },
+      {
+        &quot;@type&quot;: &quot;EndpointProperty&quot;,
+        &quot;name&quot;: &quot;authType&quot;,
+        &quot;value&quot;: &quot;bearer&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+<hr />
+<h3>响应</h3>
+<p>如果<strong>传输过程</strong>的状态成功转换，<strong>消费方必须</strong>返回 HTTP 代码 200（OK）。响应正文未作规定，客户端<strong>可以</strong>对其进行处理。</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-48"><div class="side left"><span class="page-badge">P48</span><img class="orig" src="pages/page_0048.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译48</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>§ 10.3.3 传输完成端点</h2>
+<h3>请求</h3>
+<p>提供方可发送 POST 请求提交 <strong>传输完成消息</strong> 以完成 <strong>传输过程</strong>：</p>
+<h4>示例 33：传输完成请求</h4>
+<pre><code>POST https://consumer.com/:callback/transfers/:consumerPid/completion
+Authorization: ...
+{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;TransferCompletionMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;
+}
+</code></pre>
+<h3>响应</h3>
+<p>如果 <strong>传输过程</strong> 的状态成功转换，<strong>消费方必须</strong> 返回 HTTP 状态码 200（OK）。响应体未作规定，客户端 <strong>可以</strong> 对其进行处理。</p>
+<hr />
+<h2>§ 10.3.4 传输终止端点</h2>
+<h3>请求</h3>
+<p>提供方可发送 POST 请求提交 <strong>传输终止消息</strong> 以终止 <strong>传输过程</strong>：</p>
+<h4>示例 34：传输终止请求</h4>
+<pre><code>POST https://consumer.com/:callback/transfers/:consumerPid/termination
+Authorization: ...
+{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;TransferTerminationMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;code&quot;: &quot;99&quot;,
+  &quot;reason&quot;: [
+    &quot;Policy violation&quot;
+  ]
+}
+</code></pre>
+<h3>响应</h3>
+<p>如果 <strong>传输过程</strong> 的状态成功转换，<strong>消费方必须</strong> 返回 HTTP 状态码 200（OK）。响应体未作规定，客户端 <strong>可以</strong> 对其进行处理。</p>
+<hr />
+<h2>§ 10.3.5 传输暂停端点</h2>
+<h3>请求</h3>
+<p>提供方可发送 POST 请求提交 <strong>传输暂停消息</strong> 以暂停 <strong>传输过程</strong>：</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-49"><div class="side left"><span class="page-badge">P49</span><img class="orig" src="pages/page_0049.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译49</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<h2>示例 35：传输暂停请求</h2>
+<p>POST https://consumer.com/callback/transfers/:consumerPid/suspension<br />
+Authorization: ...</p>
+<pre><code class="language-json">{
+  &quot;@context&quot;: [
+    &quot;https://w3id.org/dspace/2025/1/context.jsonld&quot;
+  ],
+  &quot;@type&quot;: &quot;TransferSuspensionMessage&quot;,
+  &quot;providerPid&quot;: &quot;urn:uuid:a343fcbf-99fc-4ce8-8e9b-148c97605aab&quot;,
+  &quot;consumerPid&quot;: &quot;urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833&quot;,
+  &quot;code&quot;: &quot;99&quot;,
+  &quot;reason&quot;: [
+    &quot;Policy violation&quot;
+  ]
+}
+</code></pre>
+<h3>响应</h3>
+<p>如果<strong>传输流程</strong>的状态成功转换，<strong>消费方必须</strong>返回 HTTP 代码 200（OK）。响应正文未作规定，客户端<strong>可以</strong>对其进行处理。</p>
+<hr />
+<h2>§ 11. 一致性</h2>
+<p>本规范中除标记为非规范性的章节外，所有的编写指南、图表、示例和注释均为非规范性的。本规范中的所有其他内容均为规范性的。</p>
+<p>本文档中的关键词<strong>可以</strong>、<strong>必须</strong>、<strong>禁止</strong>、<strong>可选</strong>、<strong>必需</strong>和<strong>应当</strong>，当且仅当它们以全大写形式出现时（如下所示），应按照 <strong>BCP 14 [RFC2119] [RFC8174]</strong> 中的描述进行解释。</p>
+<hr />
+<h2>§ A. 底层类型定义</h2>
+<h3>协议</h3>
+<table>
+<thead>
+<tr>
+<th>@id</th>
+<th>必需</th>
+<th>字符串</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>@type</td>
+<td>必需</td>
+<td>字符串</td>
+</tr>
+<tr>
+<td>assignee</td>
+<td>必需</td>
+<td>字符串</td>
+</tr>
+<tr>
+<td>assigner</td>
+<td>必需</td>
+<td>字符串</td>
+</tr>
+<tr>
+<td>target</td>
+<td>必需</td>
+<td>字符串</td>
+</tr>
+<tr>
+<td>obligation</td>
+<td>可选</td>
+<td>数组[Duty]</td>
+</tr>
+<tr>
+<td>permission</td>
+<td>可选</td>
+<td>数组[Permission]</td>
+</tr>
+<tr>
+<td>profile</td>
+<td>可选</td>
+<td>[字符串] 之一</td>
+</tr>
+<tr>
+<td>prohibition</td>
+<td>可选</td>
+<td>数组[Prohibition]</td>
+</tr>
+<tr>
+<td>timestamp</td>
+<td>可选</td>
+<td>字符串</td>
+</tr>
+</tbody>
+</table>
+<h3>约束</h3>
+<table>
+<thead>
+<tr>
+<th>leftOperand</th>
+<th>必需</th>
+<th>LeftOperand</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>operator</td>
+<td>必需</td>
+<td>Operator</td>
+</tr>
+<tr>
+<td>rightOperand</td>
+<td>必需</td>
+<td>RightOperand</td>
+</tr>
+</tbody>
+</table>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-50"><div class="side left"><span class="page-badge">P50</span><img class="orig" src="pages/page_0050.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译50</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(中文)</h1>
+<h2>and</h2>
+<ul>
+<li><strong>可选</strong> array[Constraint]</li>
+</ul>
+<h2>andSequence</h2>
+<ul>
+<li><strong>可选</strong> array[Constraint]</li>
+</ul>
+<h2>or</h2>
+<ul>
+<li><strong>可选</strong> array[Constraint]</li>
+</ul>
+<h2>xone</h2>
+<ul>
+<li><strong>可选</strong> array[Constraint]</li>
+</ul>
+<hr />
+<h2>目录</h2>
+<ul>
+<li><strong>@id</strong> 必填</li>
+<li><strong>@type</strong> 必填 字符串 值必须为目录</li>
+<li>catalog <strong>可选</strong> array[Catalog]</li>
+<li>dataset <strong>可选</strong> array[Dataset]</li>
+<li>distribution <strong>可选</strong> array[Distribution]</li>
+<li>service <strong>可选</strong> array[DataService]</li>
+</ul>
+<hr />
+<h2>数据地址</h2>
+<ul>
+<li><strong>@type</strong> 必填 字符串 值必须为数据地址</li>
+<li>endpointType 必填 字符串</li>
+<li>endpoint <strong>可选</strong> 字符串</li>
+<li>endpointProperties <strong>可选</strong> array[EndpointProperty]</li>
+</ul>
+<hr />
+<h2>数据集</h2>
+<ul>
+<li><strong>@id</strong> 必填 字符串</li>
+<li>distribution 必填</li>
+<li>hasPolicy 必填 array[Offer]</li>
+</ul>
+<hr />
+<h2>分布</h2>
+<ul>
+<li>accessService 必填 以下之一 [DataService, 字符串]</li>
+<li>format 必填 字符串</li>
+<li>hasPolicy <strong>可选</strong> array[Offer]</li>
+</ul>
+<hr />
+<h2>义务</h2>
+<ul>
+<li>action <strong>可选</strong> Action</li>
+<li>constraint <strong>可选</strong> array[Constraint]</li>
+</ul>
+<hr />
+<h2>数据服务</h2>
+<ul>
+<li><strong>@id</strong> 必填 字符串</li>
+<li><strong>@type</strong> <strong>可选</strong> 字符串 值必须为数据服务</li>
+<li>endpointURL <strong>可选</strong> 字符串</li>
+<li>servesDataset <strong>可选</strong> array[Dataset]</li>
+</ul>
+<hr />
+<h2>端点属性</h2>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-51"><div class="side left"><span class="page-badge">P51</span><img class="orig" src="pages/page_0051.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译51</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<table>
+<thead>
+<tr>
+<th>@type</th>
+<th>必填</th>
+<th>字符串</th>
+<th>值必须为 EndpointProperty</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>name</td>
+<td>必填</td>
+<td>字符串</td>
+<td></td>
+</tr>
+<tr>
+<td>value</td>
+<td>必填</td>
+<td>字符串</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>MessageOffer</h2>
+<table>
+<thead>
+<tr>
+<th>@id</th>
+<th>必填</th>
+<th>字符串</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>@type</td>
+<td>必填</td>
+<td>字符串</td>
+<td>值必须为 Offer</td>
+</tr>
+<tr>
+<td>obligation</td>
+<td>可选</td>
+<td>array[Duty]</td>
+<td></td>
+</tr>
+<tr>
+<td>permission</td>
+<td>可选</td>
+<td>array[Permission]</td>
+<td></td>
+</tr>
+<tr>
+<td>profile</td>
+<td>可选</td>
+<td>one of [string]</td>
+<td></td>
+</tr>
+<tr>
+<td>prohibition</td>
+<td>可选</td>
+<td>array[Prohibition]</td>
+<td></td>
+</tr>
+<tr>
+<td>target</td>
+<td>可选</td>
+<td>字符串</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>Offer</h2>
+<table>
+<thead>
+<tr>
+<th>@id</th>
+<th>必填</th>
+<th>字符串</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>@type</td>
+<td>可选</td>
+<td>字符串</td>
+<td>值必须为 Offer</td>
+</tr>
+<tr>
+<td>obligation</td>
+<td>可选</td>
+<td>array[Duty]</td>
+<td></td>
+</tr>
+<tr>
+<td>permission</td>
+<td>可选</td>
+<td>array[Permission]</td>
+<td></td>
+</tr>
+<tr>
+<td>profile</td>
+<td>可选</td>
+<td>one of [string]</td>
+<td></td>
+</tr>
+<tr>
+<td>prohibition</td>
+<td>可选</td>
+<td>array[Prohibition]</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>Permission</h2>
+<table>
+<thead>
+<tr>
+<th>action</th>
+<th>必填</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>constraint</td>
+<td>可选</td>
+<td>array[Constraint]</td>
+</tr>
+</tbody>
+</table>
+<h2>Prohibition</h2>
+<table>
+<thead>
+<tr>
+<th>action</th>
+<th>必填</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>constraint</td>
+<td>可选</td>
+<td>array[Constraint]</td>
+</tr>
+</tbody>
+</table>
+<h2>Rule</h2>
+<table>
+<thead>
+<tr>
+<th>action</th>
+<th>必填</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>constraint</td>
+<td>可选</td>
+<td>array[Constraint]</td>
+</tr>
+</tbody>
+</table>
+<h1>B. 注释</h1>
+<h2>B.1 图表目录</h2>
+<ul>
+<li>图 1 合同协商状态机</li>
+<li>图 2 推送传输流程</li>
+<li>图 3 拉取传输流程</li>
+</ul>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-52"><div class="side left"><span class="page-badge">P52</span><img class="orig" src="pages/page_0052.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译52</span><div class="translation-content"><h1>ISO/IEC DIS 26450:2026(en)</h1>
+<p>图4 传输流程状态机</p>
+<h2>C. 参考文献</h2>
+<h3>C.1 规范性引用文件</h3>
+<p><strong>[json-schema]</strong><br />
+<em>JSON Schema：一种用于描述 JSON 文档的媒体类型。</em> Austin Wright; Henry Andrews; Ben Hutton; Greg Dennis. 互联网工程任务组（IETF）. 2022年6月10日. 互联网草案. 网址：<br />
+https://datatracker.ietf.org/doc/html/draft-bhutton-json-schema</p>
+<p><strong>[RFC2119]</strong><br />
+<em>用于在 RFC 中指示要求级别的关键词。</em> S. Bradner. IETF. 1997年3月. 当前最佳实践. 网址：<br />
+https://www.rfc-editor.org/rfc/rfc2119</p>
+<p><strong>[rfc3987]</strong><br />
+<em>国际化资源标识符（IRI）。</em> M. Duerst; M. Suignard. IETF. 2005年1月. 拟定标准. 网址：<br />
+https://www.rfc-editor.org/rfc/rfc3987</p>
+<p><strong>[RFC8174]</strong><br />
+<em>RFC 2119 关键词中大写与小写的歧义性。</em> B. Leiba. IETF. 2017年5月. 当前最佳实践. 网址： https://www.rfc-editor.org/rfc/rfc8174</p>
+<p><strong>[rfc8615]</strong><br />
+<em>众所周知的统一资源标识符（URI）。</em> M. Nottingham. IETF. 2019年5月. 拟定标准. 网址：<br />
+https://www.rfc-editor.org/rfc/rfc8615</p>
+<h3>C.2 资料性引用文件</h3>
+<p><strong>[did-core]</strong><br />
+<em>去中心化标识符（DID）1.0版。</em> Manu Sporny; Amy Guy; Markus Sabadello; Drummond Reed. W3C. 2022年7月19日. W3C 推荐标准. 网址： https://www.w3.org/TR/did-core/</p>
+<p><strong>[odrl-model]</strong><br />
+<em>ODRL 信息模型 2.2。</em> Renato Iannella; Serena Villata. W3C. 2018年2月15日. W3C 推荐标准. 网址：<br />
+https://www.w3.org/TR/odrl-model/</p>
+<p><strong>[vocab-dcat-3]</strong><br />
+<em>数据目录词汇表（DCAT） - 3版。</em> Simon Cox; Andrea Perego; Alejandra Gonzalez Beltran; Peter Winstanley; Riccardo Albertoni; David Browning. W3C. 2024年8月22日. W3C 推荐标准. 网址：<br />
+https://www.w3.org/TR/vocab-dcat-3/</p>
+<p>© ISO/IEC 2026 – 版权所有</p></div></div></div><div class="page-pair" id="page-53"><div class="side left"><span class="page-badge">P53</span><img class="orig" src="pages/page_0053.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译53</span><div class="translation-content"><p>（页面为空白，无文字内容）</p></div></div></div><div class="page-pair" id="page-54"><div class="side left"><span class="page-badge">P54</span><img class="orig" src="pages/page_0054.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译54</span><div class="translation-content"><p>(此页面为空白，无任何文字内容。)</p></div></div></div><script>document.querySelectorAll(".side.left img.orig").forEach(i=>i.addEventListener("click",function(){this.style.maxWidth=this.style.maxWidth==="none"?"100%":"none"}))</script></body></html>

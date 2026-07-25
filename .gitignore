@@ -1,0 +1,4 @@
+cache/
+progress.json
+.DS_Store
+*.pyc

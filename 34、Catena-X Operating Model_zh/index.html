@@ -1,0 +1,1557 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>34、Catena-X Operating Model</title><style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,'PingFang SC',sans-serif;background:#1a1a1a}.toolbar{position:fixed;top:0;left:0;right:0;z-index:1000;background:#222;color:#eee;padding:8px 20px;display:flex;gap:16px;font-size:13px;border-bottom:1px solid #444}.toolbar a{color:#6cf;text-decoration:none}.page-pair{display:flex;min-height:calc(100vh-40px);border-bottom:1px solid #333}.side{width:50%;position:relative}.side.left{background:#2a2a2a;overflow:hidden;display:flex;align-items:flex-start;justify-content:center}.side.right{background:#fafafa;overflow-y:auto}.side.left img.orig{max-width:100%;height:auto;display:block;cursor:zoom-in}.page-badge{position:absolute;top:8px;left:8px;z-index:10;background:rgba(0,0,0,.7);color:#fff;padding:3px 10px;border-radius:4px;font-size:12px}.page-badge.right{background:rgba(0,100,200,.85)}.translation-content{padding:24px 28px;font-size:14px;line-height:1.9;color:#222}.translation-content h1{font-size:20px;margin-top:1.2em;border-left:4px solid #06c;padding-left:10px}.translation-content h2{font-size:17px;margin-top:1em}.translation-content h3{font-size:15px;margin-top:.8em}.translation-content p{margin-bottom:.6em}.translation-content ul,.translation-content ol{margin-left:1.8em;margin-bottom:.6em}.translation-content li{margin-bottom:.2em}.translation-content table{border-collapse:collapse;width:100%;margin:12px 0;font-size:13px}.translation-content th,.translation-content td{border:1px solid #ccc;padding:6px 10px}.translation-content th{background:#e8e8e8}.translation-content strong{font-weight:600}@media print{.toolbar{display:none}.page-pair{page-break-after:always;min-height:auto}.side.left{background:#fff}.side.right{overflow:visible}}@media(max-width:768px){.page-pair{flex-direction:column}.side{width:100%}}</style></head><body><div class="toolbar"><a href="../index.html">← 目录</a><span>34、Catena-X Operating Model</span></div><div style="height:40px"></div><div class="page-pair" id="page-1"><div class="side left"><span class="page-badge">P1</span><img class="orig" src="pages/page_0001.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译1</span><div class="translation-content"><h1>Catena-X</h1>
+<h2>运营模型</h2>
+<p>发布于2023年10月16日<br />
+发布版本2.1  </p>
+<p><strong>Catena-X</strong><br />
+您的汽车网络</p></div></div></div><div class="page-pair" id="page-2"><div class="side left"><span class="page-badge">P2</span><img class="orig" src="pages/page_0002.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译2</span><div class="translation-content"><h1>目录</h1>
+<h2>01 为什么：引言</h2>
+<ul>
+<li><strong>1.1</strong> 相关性</li>
+<li><strong>1.2</strong> 执行摘要</li>
+<li><strong>1.2.1</strong> 介绍</li>
+<li><strong>1.2.2</strong> 目标</li>
+<li><strong>1.2.3</strong> 范围</li>
+<li><strong>1.3</strong> 文档更新</li>
+</ul>
+<h2>02 为什么：理解 Catena-X 数据空间</h2>
+<ul>
+<li><strong>2.1</strong> Catena-X 数据生态系统的概念基础</li>
+<li><strong>2.2</strong> Catena-X 数据生态系统架构</li>
+</ul>
+<h2>03 谁：Catena-X 生态系统中的角色</h2>
+<ul>
+<li><strong>3.1</strong> 角色概述</li>
+<li><strong>3.2</strong> 每个角色的详细描述</li>
+<li><strong>3.2.1</strong> 核心服务提供商 A</li>
+<li><strong>3.2.2</strong> 核心服务提供商 B</li>
+<li><strong>3.2.3</strong> 接入服务提供商</li>
+<li><strong>3.2.4</strong> 赋能服务提供商</li>
+<li><strong>3.2.5</strong> 业务应用提供商</li>
+<li><strong>3.2.6</strong> 咨询提供商</li>
+<li><strong>3.2.7</strong> 数据提供商/消费者</li>
+<li><strong>3.2.8</strong> Catena-X 协会</li>
+<li><strong>3.2.9</strong> 合格性评估机构</li>
+</ul>
+<h2>04 什么：服务地图</h2>
+<ul>
+<li><strong>4.1</strong> 赋能服务</li>
+<li><strong>4.2</strong> 核心服务</li>
+<li><strong>4.3</strong> 接入服务</li>
+<li><strong>4.4</strong> 用例</li>
+<li><strong>4.4.1</strong> KITs – 保持统一</li>
+<li><strong>4.4.2</strong> 新用例和直接协作</li>
+</ul>
+<h2>05 如何：数据空间运营</h2>
+<ul>
+<li><strong>5.1</strong> 通用接入</li>
+<li><strong>5.2</strong> Gala-X 合规性</li>
+<li><strong>5.3</strong> SSI 发行方概念</li>
+<li><strong>5.4</strong> 基于 SSI 的数据交换</li>
+<li><strong>5.5</strong> EDC 部署和使用前提</li>
+</ul></div></div></div><div class="page-pair" id="page-3"><div class="side left"><span class="page-badge">P3</span><img class="orig" src="pages/page_0003.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译3</span><div class="translation-content"><h1>06 方法：数据空间治理</h1>
+<ul>
+<li><strong>6.1 标准化</strong></li>
+<li>6.1.1 为什么我们要进行标准化？</li>
+<li>6.1.2 我们要标准化什么？</li>
+<li>6.1.3 我们如何进行标准化？</li>
+<li><strong>6.2 合格性评定</strong></li>
+<li>6.2.1 为什么我们要进行认证？</li>
+<li>6.2.2 我们要认证什么？</li>
+<li>6.2.3 我们如何进行认证？</li>
+<li>6.2.4 Catena-X 标签</li>
+<li>6.2.5 Release 23.09 的例外情况与时间表</li>
+<li><strong>6.3 独特角色（例如 CSP-B）的提名流程</strong></li>
+<li><strong>6.4 资格认定流程</strong></li>
+<li>6.4.1 为什么我们要进行资格认定？</li>
+<li>6.4.2 我们要为谁进行资格认定？</li>
+<li>6.4.3 我们如何进行资格认定？</li>
+<li><strong>6.5 监管框架</strong></li>
+</ul>
+<h1>07 方法：生命周期管理</h1>
+<h1>08 展望</h1>
+<ul>
+<li><strong>8.1 行业核心</strong></li>
+<li><strong>8.2 提升核心服务的去中心化程度</strong></li>
+<li><strong>8.3 进一步集成 SSI 技术</strong></li>
+<li><strong>8.4 数据空间互操作性</strong></li>
+<li><strong>8.5 向后兼容性</strong></li>
+<li><strong>8.6 制裁</strong></li>
+</ul>
+<h1>09 术语表</h1>
+<h1>10 附录</h1>
+<ul>
+<li><strong>10.1 角色关系</strong></li>
+<li><strong>10.2 基于 SSI 的数据交换 - 下一步</strong></li>
+</ul>
+<h1>11 变更日志</h1></div></div></div><div class="page-pair" id="page-4"><div class="side left"><span class="page-badge">P4</span><img class="orig" src="pages/page_0004.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译4</span><div class="translation-content"><h1>01 – 原因：介绍</h1>
+<h2>1.1 相关性</h2>
+<p>Catena-X 运营模型白皮书是 Catena-X 协会的规范性文件。规范性文件为 Catena-X 生态系统中所有参与者的活动及结果规定了规则、指南和特征。Catena-X 生态系统包括治理、标准化、认证、开发与运营。这些由各工作组协商一致后确立，并经 Catena-X 协会理事会批准。作为 Catena-X 监管框架的一部分，本文件对 Catena-X 生态系统的所有参与者均具有约束力。本规范性文件是一个基础构件，使所有参与者能够在全球生态系统内开展协作。</p>
+<h2>1.2 执行摘要</h2>
+<h3>1.2.1 介绍</h3>
+<p>借助 Catena-X，汽车行业正致力于打造一个值得信赖、协作、开放且安全的数据空间，以实现其相关业务流程的数据驱动价值链。所有参与者都可以连接到以业务流程为中心的端到端价值链中，在其中每个人都享有平等的竞争环境，对其数据拥有自主控制权，且不会出现锁定效应。因此，企业间流程和价值链的数字化，特别是中小企业的数字化，可以在具有成本效益、及时且持久的基础上进行。此外，它还确保了市场参与者和竞争对手以合规和可信的方式进行协作。</p>
+<h3>1.2.2 目标</h3>
+<p>本文件定义了 Catena-X 生态系统中所需的运营模型和流程。该运营模型与 Gaia-X 和国际数据空间协会（IDSA）的理念与价值相衔接，旨在为汽车价值链创建首个开放且协作的数据生态系统。因此，Catena-X 应用了这些理念，并通过整合汽车行业在合规性、互操作性和安全性方面的特定要求对其进行了扩展。该运营模型奠定了基础，是进一步推进软件组件及合作伙伴在 Catena-X 数据空间中实现标准化、认证、实施和运营的先决条件。该运营模型会持续更新，以反映业务和监管要求的演变以及新兴技术的发展。</p>
+<p>4</p></div></div></div><div class="page-pair" id="page-5"><div class="side left"><span class="page-badge">P5</span><img class="orig" src="pages/page_0005.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译5</span><div class="translation-content"><h1>01 – 原因：引言</h1>
+<h2>1.2.3 范围</h2>
+<p>Catena-X 运营模型描述了整个 Catena-X 生态系统，重点关注运营环境及其角色、流程和解决方案，以及它们之间的交互方式。由于 Catena-X 处于持续开发中，本文件在适当之处引用了可在 Catena-X 协会网站上查阅的动态内容。</p>
+<h2>1.3 文件更新</h2>
+<p>Catena-X 协会定期发布其运营模型的更新，以始终确保为数据空间运营提供一个运行良好且最新的框架。更新是在 Catena-X 协会的框架规定内制定的，并需要获得协会董事会的批准。</p>
+<p>本运营模型的每一次更新都将自动应用于所有 Catena-X 计划、现有参与者以及潜在参与者，无需另行通知或单独批准。更新内容将由 Catena-X 协会及时发布。</p>
+<p>5</p></div></div></div><div class="page-pair" id="page-6"><div class="side left"><span class="page-badge">P6</span><img class="orig" src="pages/page_0006.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译6</span><div class="translation-content"><h1>02 – 原因：理解 Catena-X 数据空间</h1>
+<h2>2.1 Catena-X 数据生态系统的概念基础</h2>
+<p>要理解构成 Catena-X 运营模式的组件，有必要对构成 Catena-X 数据生态系统的基本概念有基础的了解（见<strong>图1</strong>）。</p>
+<p>Catena-X 数据生态系统由三个领域组成：Catena-X 汽车网络协会、开发环境和运营环境。</p>
+<hr />
+<h3>Catena-X 汽车网络协会</h3>
+<p><strong>标准化 | 认证 | 中立治理 | 转移</strong></p>
+<ul>
+<li>外部输入</li>
+<li>标准化申请</li>
+<li>治理</li>
+<li>认证</li>
+</ul>
+<hr />
+<h3>开发环境</h3>
+<ul>
+<li>28个初始合作伙伴启动生态系统</li>
+<li><strong>ECLIPSE Tractus-X</strong></li>
+<li><strong>Tractus-X 开源项目</strong></li>
+<li>专有应用与服务</li>
+</ul>
+<hr />
+<h3>运营环境</h3>
+<ul>
+<li>许可证与服务协议</li>
+</ul>
+<hr />
+<p><strong>图1</strong> Catena-X 数据生态系统</p>
+<p>6</p></div></div></div><div class="page-pair" id="page-7"><div class="side left"><span class="page-badge">P7</span><img class="orig" src="pages/page_0007.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译7</span><div class="translation-content"><h1>02 – 原因：理解 Catena-X 数据空间</h1>
+<p><strong>Catena-X 汽车网络协会</strong>（以下简称“Catena-X 协会”或“本协会”）负责 Catena-X 生态系统的标准化、认证和治理。成员可以参加各委员会、工作组及专家组，以积极参与 Catena-X 生态系统的建设。Catena-X 协会发布标准，旨在为数据空间的所有参与者实现互操作性、数据主权和安全性。生态系统参与者必须遵守 Catena-X 协会发布的标准才能使用该数据空间。Catena-X 标准建立在 Gaia-X/国际数据空间协会（IDSA）的概念与原则、行业标准及最佳实践等基础之上，并通过汽车领域和特定用例的需求对这些概念与原则进行了扩展。通过对生态系统参与者和软件组件进行认证，Catena-X 协会确保了生态系统的透明度和信任度。例如，认证可以证明某软件组件具备互操作性、数据主权，且在 Catena-X 数据空间中使用是安全的。</p>
+<p>与协会相辅相成的是<strong>开发环境</strong>。开发环境的重点一方面在于创建标准化候选方案，以便提交至协会的标准化流程中；另一方面在于为数据空间开发开源参考实现及其他实现。</p>
+<p>在<strong>运行环境</strong>中，各种开源和商业服务及业务应用由不同的提供商负责运营。有关提供商角色及相关软件组件的详细描述可在<strong>第3章</strong>和<strong>第4章</strong>中找到。以上这三个组成部分共同构成了 Catena-X 数据生态系统。在以下各章中，将对这些组成部分的角色、职责和功能进行详细描述。</p>
+<h2>2.1 Catena-X 数据生态系统架构</h2>
+<p>Catena-X 数据生态系统概念基础的核心是其各个独立的数据空间组件。这些构建模块共同构成了 Catena-X 数据空间的架构，其中每个构建模块在上述一个或多个概念元素中发挥着特定作用。<strong>图2</strong> 展示了其概览，随后对主要构建模块进行了简要说明。</p>
+<p>7</p></div></div></div><div class="page-pair" id="page-8"><div class="side left"><span class="page-badge">P8</span><img class="orig" src="pages/page_0008.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译8</span><div class="translation-content"><h1>02 – 原因：理解 Catena-X 数据空间</h1>
+<h2>Catena-X e.V.</h2>
+<p>促进，<br />
+协调，<br />
+与管理</p>
+<h3>数据空间治理</h3>
+<ul>
+<li><strong>规范性文件</strong></li>
+<li>架构护栏</li>
+<li>监管框架</li>
+<li>运营模型</li>
+<li><strong>标准化框架</strong></li>
+<li>标准</li>
+<li><strong>符合性评估框架</strong></li>
+<li>认证目录与手册</li>
+<li>测试程序</li>
+<li>证书</li>
+</ul>
+<p><strong>生命周期管理</strong><br />
+确保兼容性与适用性</p>
+<hr />
+<h3>开发环境</h3>
+<ul>
+<li><strong>Eclipse Tractus-X 项目</strong></li>
+<li>实现开放协作与开发</li>
+</ul>
+<h3>数据空间操作系统与构建块</h3>
+<p>100% 开源软件<br />
+- 套件<br />
+- 行业核心（即将推出）<br />
+- 赋能服务<br />
+- 核心/接入服务</p>
+<h3>运营环境</h3>
+<p>不同角色提供：<br />
+- 核心服务 (A/B)<br />
+- 接入服务<br />
+- 商业业务应用<br />
+- 赋能服务<br />
+- 咨询服务</p>
+<hr />
+<h3>合作</h3>
+<h4>信任合作伙伴</h4>
+<ul>
+<li>Gaia-X<br />
+  信任框架/清算所</li>
+<li>国际数据空间协会 (IDSA)<br />
+  数据空间协议</li>
+<li>Eclipse Foundation<br />
+  开源</li>
+</ul>
+<h4>规模化/互操作性合作伙伴</h4>
+<ul>
+<li>工业数字孪生协会 (IDTA)<br />
+  资产管理外壳</li>
+<li>世界可持续发展工商理事会 (WBCSD)，全球电池联盟 (GBA) ...</li>
+</ul>
+<hr />
+<p><strong>图 2</strong> Catena-X 数据空间</p>
+<hr />
+<h1>全球 Catena-X 数据空间建立在 5 个关键任务支柱之上：</h1>
+<ul>
+<li>一个涵盖所有数据空间参与者的专用<strong>角色概念</strong>（见<strong>第 3 章</strong>）。</li>
+<li>由基础软件服务、构建块和标准组成的服务地图，构成 <strong>Catena-X 操作系统与业务基础</strong>（见<strong>第 4 章</strong>），</li>
+<li>用于可信、可扩展且合规的<strong>数据空间运营</strong>的程序、流程和构建块（见<strong>第 5 章</strong>），</li>
+<li>有效的<strong>数据空间治理</strong>，包括标准、法律框架、（飞行模型）和认证（见<strong>第 6 章</strong>），</li>
+<li>一个确保合规性、互操作性和兼容性的综合整体<strong>生命周期管理</strong>（见<strong>第 7 章</strong>）。</li>
+</ul>
+<p>8</p></div></div></div><div class="page-pair" id="page-9"><div class="side left"><span class="page-badge">P9</span><img class="orig" src="pages/page_0009.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译9</span><div class="translation-content"><h1>02 – 为什么：理解 Catena-X 数据空间</h1>
+<p>为了促进采纳和协作，Catena-X 数据空间建立在开源原则之上，并由 Eclipse Foundation 统筹管理。所有 Catena-X 参考实现和 KIT 均采用 Apache 2.0 和 CC BY 4.0 许可证。为了组织和指导开源开发，Catena-X 设立了组织要素（例如 Catena-X 协会中的委员会），在 Eclipse Tractus-X 中创建了工作组和项目，并为面向业务的开发及相关构件和软件代码的采纳定义了可扩展的结构：</p>
+<ul>
+<li><strong>赋能服务</strong></li>
+<li><strong>核心服务</strong></li>
+<li><strong>行业核心</strong></li>
+<li><strong>以及用例 KIT</strong></li>
+</ul>
+<p>在标准化方面，Catena-X 协会推动、赞助并协调 Eclipse Tractus-X 项目的总体需求。标准始终与这四个要素相关联、结构化并提供。</p>
+<p>Catena-X 提供用例 KIT，为每个 Catena-X 用例启用多供应商的软件解决方案和服务生态系统。解决方案和服务提供商可以基于 Catena-X KIT 创建可互操作且具备数据主权的解决方案和可信服务，并在 Catena-X 数据空间内的可信市场中提供这些服务（→ 核心服务提供商 A）。这些市场是经过认证的市场，提供来自不同解决方案提供商的可互操作解决方案。核心服务以及市场是 cxOS 的一部分，并由经过认证的运营公司运营（见<strong>图 4</strong>）。通过这一全面的解决方案组合，汽车价值链中的参与者可以通过建立数据驱动的用例和数据链来创造商业价值。</p>
+<p>信任和合规性（针对服务、报价以及潜在的其他非汽车数据空间）是 Catena-X 获得认可、可扩展性和价值创造的基础。因此，Catena-X 选择并设立了各种中立的治理机构——涵盖开发和运营。以下合作伙伴关系和组件共同确保了一个由顶尖专家基于可信原则构建的全球数据空间：</p>
+<ol>
+<li>
+<p>Gaia-X 是我们总体信任框架的基础，并为具有可信身份的联邦化、可互操作数据空间奠定了基础。</p>
+</li>
+<li>
+<p>国际数据空间协会（IDSA）提供实现数据主权交换的架构原则。</p>
+</li>
+<li>
+<p>Eclipse Foundation 托管 Catena-X 生态系统的官方开源开发项目，并遵循 Eclipse Foundation 的可信开发流程。</p>
+</li>
+<li>
+<p>Catena-X 协会为生态系统提供行业特定的治理，同样反映了汽车行业内不同利益群体的需求，以满足共同的业务需求。协会还通过基于 Catena-X 章程的治理框架，为 Catena-X 数据空间定义了愿景、使命和指导原则。</p>
+</li>
+</ol>
+<p>更具体地说，在<strong>Catena-X 运营环境</strong>中，用于数据空间运营的 Catena-X 监管框架作为可靠的共同基础，确保了信任、互操作性，从而确保了可扩展性。Catena-X 的成功很大程度上取决于每个参与者是否遵循相同的、共同设定的规则这一信任基础。通过标准化数据交换和实现 Catena-X 用例所需的众多关系和协议，数据空间参与者可以将重点主要放在各自的业务需求上，而不是业务伙伴之间的个别合同谈判。通过共同批准的指南和模板，Catena-X 上的数据交换可以无缝执行和运营，消除摩擦。</p>
+<p>9</p></div></div></div><div class="page-pair" id="page-10"><div class="side left"><span class="page-badge">P10</span><img class="orig" src="pages/page_0010.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译10</span><div class="translation-content"><h1>03 – 谁：</h1>
+<h2>中的角色</h2>
+<h3>Catena-X 生态系统</h3>
+<p>Catena-X 生态系统基于多个独立角色的原则运行，旨在创建一个具有吸引力且功能完善的数据空间（见<strong>图3</strong>）。参与者可以任意组合承担一个或多个角色，并且除 CSP-B 角色外，多个参与者可以履行相同的角色。出于复杂性及技术原因，CSP-B 角色在数据空间中只能存在一个。提供者角色通过认证或资格认定流程获得标签，以证明其为可信赖的合作伙伴（见<strong>第7章</strong>）。</p>
+<p>10</p></div></div></div><div class="page-pair" id="page-11"><div class="side left"><span class="page-badge">P11</span><img class="orig" src="pages/page_0011.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译11</span><div class="translation-content"><h1>03 – 谁：Catena-X 生态系统中的角色</h1>
+<h2>3.1 角色概述</h2>
+<h3>Catena-X 协会</h3>
+<ul>
+<li><strong>核心服务提供商 A</strong>¹</li>
+<li><strong>核心服务提供商 B</strong>¹²⁴</li>
+<li><strong>入驻服务提供商</strong>¹</li>
+<li><strong>咨询提供商</strong>¹³</li>
+<li><strong>赋能服务提供商</strong>¹</li>
+<li><strong>业务应用提供商</strong>¹</li>
+<li><strong>数据提供方/消费方</strong></li>
+<li><strong>合格评定机构</strong>²</li>
+</ul>
+<p><strong>IAM同步/集成</strong><br />
+<strong>IAM同步/入驻</strong><br />
+<strong>IAM同步</strong><br />
+<strong>入驻(强)/集成(可选)</strong><br />
+<strong>入驻(强)/集成(强/可选)</strong><br />
+<strong>入驻(强)/集成(强)</strong><br />
+<strong>集成</strong><br />
+<strong>使用</strong><br />
+<strong>认证</strong></p>
+<ol>
+<li>认证后获得 Catena-X 标签  </li>
+<li>由 Catena-X 协会提名  </li>
+<li>由 Catena-X 协会进行资格认证  </li>
+<li>由 Catena-X 协会定义发行方  </li>
+</ol>
+<p><strong>可选</strong> → ————<br />
+<strong>强制</strong> → ————</p>
+<p><em>图 3 角色概述与关系</em></p>
+<hr />
+<h2>3.2 各角色详细描述</h2>
+<p>下文详细描述了参与者在 Catena-X 数据空间中可以担任的每个角色，以及其分配的描述、职责、关系、前提条件和互补内容。有关这些角色之间关系的全面概述以及关系类型的定义，请参阅 <strong>第 10.1 章</strong>；有关服务地图的概述，请参阅 <strong>第 4 章</strong>。</p>
+<p>11</p></div></div></div><div class="page-pair" id="page-12"><div class="side left"><span class="page-badge">P12</span><img class="orig" src="pages/page_0012.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译12</span><div class="translation-content"><h1>3.2.1 核心服务提供商 A</h1>
+<h2>角色</h2>
+<h3>核心服务提供商 A (CSP-A)</h3>
+<h4>描述/职责</h4>
+<p>CSP-A 负责根据 Catena-X 标准部署、运营和维护核心服务 A。核心服务 A 为所有数据空间参与者提供通用的业务功能（例如，管理市场产品、语义模型或搜索业务伙伴信息）。</p>
+<p>CSP-A 可以运营不同的核心服务 A 套件，其中身份与访问管理（IAM）和市场的运营是强制性的。请注意，市场产品的同步由提供商自行决定，提供商可以在多个市场上提交并列出其产品。CSP-A 角色可以由多个参与者承担。</p>
+<p>为了确保平稳运营，CSP-A 必须提供全面的技术文档，以及一级、二级和三级支持，以促进与其服务的集成。每个 CSP-A 在面向其潜在客户的商业模式方面都有自由选择权。</p>
+<h4>关系</h4>
+<ul>
+<li>CSP-A <strong>必须</strong>实施 IAM 同步，并且<strong>必须</strong>与其他 CSP-A 集成。</li>
+<li>CSP-A <strong>必须</strong>与 OSP 实施 IAM 同步。</li>
+<li>CSP-A <strong>必须</strong>与 CSP-B 集成，才能提供并运营其服务。这包括实施 IAM 同步以及与所需的核心服务 B 集成。</li>
+<li>CSP-A <strong>必须</strong>使用其中一个 OSP 的服务来注册并使自身加入数据空间（例如，注册服务）。</li>
+<li>CSP-A <strong>必须</strong>根据其各自的条款和条件，接受任何希望在市场上列出其内容的认证解决方案，不得歧视个别组织。</li>
+</ul>
+<h4>前提条件</h4>
+<ul>
+<li>CSP-A 及其服务<strong>必须</strong>由 CAB 进行认证。</li>
+<li>CSP-A 在通过其中一个 OSP 加入期间，<strong>必须</strong>接受并遵守 Catena-X 监管框架。</li>
+</ul>
+<h4>限制 版本 23.09</h4>
+<p>由于技术限制，CSP-A 角色目前无法被多次完全承担和执行。更多详细信息可在第 8.2 章中找到，或可在合格性评估期间提出要求获取。</p></div></div></div><div class="page-pair" id="page-13"><div class="side left"><span class="page-badge">P13</span><img class="orig" src="pages/page_0013.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译13</span><div class="translation-content"><h1>3.2.2 核心服务提供商 B</h1>
+<h2>角色</h2>
+<h3>核心服务提供商 A (CSP-B)</h3>
+<h4>描述/职责</h4>
+<p>CSP-B负责根据Catena-X标准部署、运营和维护所有核心服务B部分。核心服务B包括针对所有数据空间参与者的身份认证以及通用的可访问性和可发现性功能。</p>
+<p>CSP-B将所有核心服务B作为一个整体来运营，以实现所有数据空间参与者之间可信的参与和主权的联邦数据交换。CSP-B角色只能由一个参与者承担，并由Catena-X协会提名，代表协会运营并进一步发展这些服务。</p>
+<p>为确保平稳运行，CSP-B必须提供全面的技术文档，以及一级、二级和三级支持，以促进与其服务的集成。</p>
+<p><strong>由于其特殊角色，CSP-B负责：</strong><br />
+- 为所有数据空间参与者提供对核心服务B部分的非歧视性访问。<br />
+- 基于Catena-X协会和Tractus-X的发布，与受影响的参与者协调数据空间中核心服务B的发布管理。<br />
+- 推广核心服务B并管理合同合作伙伴。<br />
+- 根据Catena-X协会的国家许可名单，签发和撤销BPN对数据空间的访问权限。<br />
+- 暂时执行信任锚角色并颁发可验证凭证。</p>
+<h4>关系</h4>
+<ul>
+<li>CSP-B<strong>必须</strong>支持所有其他数据空间参与者集成到核心服务B。</li>
+<li>CSP-B<strong>必须</strong>与CSP-A和OSP实施IAM同步。</li>
+</ul>
+<h4>前提条件</h4>
+<ul>
+<li>CSP-B<strong>必须</strong>由Catena-X协会提名。</li>
+<li>CSP-B<strong>必须</strong>是Catena-X协会成员。</li>
+<li>CSP-B及其服务<strong>必须</strong>由CAB认证。</li>
+<li>CSP-B<strong>必须</strong>通过与协会签署谅解备忘录，接受并遵守Catena-X监管框架。</li>
+</ul>
+<h4>23.09版本限制</h4>
+<p>为确保数据空间的完整功能，CSP-B<strong>必须</strong>同时运营CSP-A和OSP角色的相关服务。</p>
+<p>更多详细信息请参阅<strong>第8.2章</strong>，了解Catena-X如何促进竞争。</p>
+<hr />
+<p><strong>03 – 谁：Catena-X生态系统中的角色</strong></p>
+<p>13</p></div></div></div><div class="page-pair" id="page-14"><div class="side left"><span class="page-badge">P14</span><img class="orig" src="pages/page_0014.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译14</span><div class="translation-content"><h1>3.2.3 接入服务提供商</h1>
+<h2>角色</h2>
+<h3>接入服务提供商 (OSP)</h3>
+<h4>描述/职责</h4>
+<p>OSP 负责按照 Catena-X 标准部署、运营和维护接入服务。接入服务使数据空间参与者能够注册并接入和退出 Catena-X 数据空间，并为此提供支持。</p>
+<p>这包括组织注册和技术集成（见第 5.1 章），完成后组织即可完全参与数据空间。OSP 可以在“网络的网络”方面赋能新的潜在客户和/或其现有客户群。为了确保在接入过程中对数据空间的最大信任，OSP 必须与 Gaia-X 数字清算所（GXDCH）建立连接。</p>
+<p>为了确保平稳运营，OSP 必须提供全面的技术文档，以及一级、二级和三级支持，以促进与其服务的集成。</p>
+<h4>关系</h4>
+<ul>
+<li>OSP <strong>必须</strong>与 CSP-A、CSP-B 和其他 OSP 实现 IAM 同步，以便为其客户提供对数据空间的访问。</li>
+<li>OSP <strong>必须</strong>集成并使用 CSP-B 服务来访问其身份（例如身份钱包）并实现数据交换。</li>
+<li>OSP <strong>必须</strong>集成并使用 GAIA-X 数字清算所来验证例如法人自描述。</li>
+</ul>
+<h4>前提条件</h4>
+<ul>
+<li>OSP 及其服务<strong>必须</strong>由 CAB 认证。</li>
+<li>OSP <strong>必须</strong>集成并使用 CSP-B 服务来访问其身份（例如身份钱包）。</li>
+<li>OSP <strong>必须</strong>在通过其他 OSP 之一进行接入时，接受并遵守 Catena-X 监管框架。</li>
+<li>OSP <strong>必须</strong>使用由 Catena-X 协会指定的专用 GAIA-X 清算所服务。</li>
+</ul>
+<h4>限制 发布版本 23.09</h4>
+<p>由于技术限制，OSP 角色目前无法被完全承担并多次执行。更多细节可以在第 8.2 章中找到，或者可以在符合性评估期间提出。退出功能将包含在即将发布的版本中。</p></div></div></div><div class="page-pair" id="page-15"><div class="side left"><span class="page-badge">P15</span><img class="orig" src="pages/page_0015.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译15</span><div class="translation-content"><h1>3.2.4 赋能服务提供商</h1>
+<h2>角色</h2>
+<h3>赋能服务提供商 (ESP)</h3>
+<h4>描述/职责</h4>
+<p>ESP 负责按照 Catena-X 标准部署、运营和维护赋能服务。</p>
+<p>ESP 可以运营各种去中心化服务包，为 Catena-X 数据空间中的数据提供者和消费者实现自主参与和数据交换。ESP 可以决定其赋能服务的范围，以及是在一个还是多个市场上提供服务。</p>
+<p>此外，ESP 还可以提供非标准化服务，例如自动化数据映射，即从公司系统中提取数据并转换为 Catena-X 语义模型。</p>
+<h4>关系</h4>
+<ul>
+<li>ESP <strong>可以</strong>使用一项或多项 CSP-A 服务（例如，语义中心）。</li>
+<li>ESP <strong>必须</strong>集成并使用 CSP-B 服务来访问其身份（例如，身份钱包）并实现数据交换。</li>
+<li>ESP <strong>必须</strong>使用其中一家 OSP 的服务来注册并接入数据空间（例如，注册服务）。</li>
+</ul>
+<h4>前提条件</h4>
+<ul>
+<li>ESP 及其服务<strong>必须</strong>由 CAB 认证。</li>
+<li>ESP <strong>必须</strong>在通过其中一家 OSP 接入期间接受并遵守 Catena-X 监管框架。</li>
+</ul>
+<h4>限制 23.09版本</h4>
+<p>无</p>
+<hr />
+<p><strong>03 – 谁：Catena-X 生态系统中的角色</strong></p>
+<p>15</p></div></div></div><div class="page-pair" id="page-16"><div class="side left"><span class="page-badge">P16</span><img class="orig" src="pages/page_0016.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译16</span><div class="translation-content"><h1>3.2.5 业务应用程序提供者</h1>
+<h2>角色</h2>
+<h3>业务应用程序提供者 (BAP)</h3>
+<h4>描述/职责</h4>
+<p>BAP 负责按照 Catena-X 标准部署、运营和维护业务应用程序。业务应用程序使数据提供者和消费者能够利用不同的用例和数据驱动流程，通过使用 KIT 和标准进行可互信的数据交换，以解决特定的行业问题（例如 PCF）并创造业务价值。</p>
+<p>BAP 可以决定其业务应用程序的范围，以及是否在一个或多个市场平台上提供这些应用程序。</p>
+<h4>关系</h4>
+<ul>
+<li>BAP <strong>可以</strong>使用一项或多项 CSP-A 服务（例如语义中心）。</li>
+<li>BAP <strong>必须</strong>集成并使用 CSP-B 服务以访问其身份（例如身份钱包）并启用数据交换。</li>
+<li>BAP <strong>必须</strong>使用其中一家 OSP 的服务，以注册并接入数据空间（例如注册服务）。</li>
+</ul>
+<h4>前提条件</h4>
+<ul>
+<li>BAP 及其服务<strong>必须</strong>由 CAB 认证。</li>
+<li>BAP <strong>必须</strong>在由 CSP-A 提供的市场平台上列出其解决方案。</li>
+<li>BAP <strong>必须</strong>在通过其中一家 OSP 接入时接受并遵守 Catena-X 监管框架。</li>
+</ul>
+<h4>23.09 版本限制</h4>
+<p>不适用</p>
+<hr />
+<p><strong>03 – 谁：Catena-X 生态系统中的角色</strong></p>
+<p>16</p></div></div></div><div class="page-pair" id="page-17"><div class="side left"><span class="page-badge">P17</span><img class="orig" src="pages/page_0017.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译17</span><div class="translation-content"><h1>3.2.6 顾问提供者</h1>
+<h2>角色</h2>
+<h3>顾问提供者 (AP)</h3>
+<h4>描述/职责</h4>
+<p>AP 为有意加入 Catena-X 数据空间的各方提供多个领域的咨询服务，涵盖从战略、运营到技术或商业用例。提供咨询服务包括入门指导、商业价值评估、组织与技术赋能等主题，但不包括技术服务的运营。</p>
+<h4>关系</h4>
+<ul>
+<li>AP <strong>可以</strong>使用一个或多个 CSP-A，前提是其打算利用特定的 CSP-A 服务（例如在市场上架某项服务）。</li>
+<li>AP <strong>可以</strong>集成并使用 CSP-B 服务以访问核心服务 B。</li>
+<li>AP <strong>必须</strong>使用其中一家 OSP 的服务进行注册并接入数据空间（例如注册服务）。</li>
+</ul>
+<h4>前提条件</h4>
+<ul>
+<li>AP <strong>必须</strong>获得 Catena-X 协会的资质认可。</li>
+<li>AP <strong>必须</strong>在通过其中一家 OSP 入门时接受并遵守 Catena-X 监管框架。</li>
+</ul>
+<h4>限制 23.09版本</h4>
+<p>无</p>
+<hr />
+<p><strong>03 – 谁：Catena-X 生态系统中的角色</strong></p>
+<p>17</p></div></div></div><div class="page-pair" id="page-18"><div class="side left"><span class="page-badge">P18</span><img class="orig" src="pages/page_0018.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译18</span><div class="translation-content"><h1>3.2.7 数据提供方/消费方</h1>
+<h2>角色</h2>
+<h3>数据提供方和消费方 (DPC)</h3>
+<h4>描述/职责</h4>
+<p>DPC提供、消费和处理数据，与其他数据空间参与者协作，以解决特定行业问题并创造商业价值。这包括标准化用例和直接协作。</p>
+<h4>关系</h4>
+<ul>
+<li>DPC<strong>可以</strong>使用CSP-A的服务（例如，市场）。</li>
+<li>DPC<strong>必须</strong>集成并使用CSP-B服务以访问其身份（例如，身份钱包）并实现数据交换。</li>
+<li>DPC<strong>必须</strong>使用其中一个OSP的服务，以向数据空间注册并加入（例如，注册服务）。这可以委托给BAP或ESP。</li>
+<li>DPC<strong>必须</strong>与其他DPC连接以交换数据并创造价值。</li>
+<li>DPC<strong>可以</strong>使用来自合格AP的咨询服务。</li>
+<li>DPC<strong>可以</strong>使用来自商业ESP的认证使能服务（例如，SaaS解决方案）。或者，DPC可以认证并运营自己的使能服务。</li>
+<li>DPC<strong>可以</strong>使用来自商业BAP的认证业务应用（例如，SaaS解决方案）。或者，DPC可以认证并运营自己的业务应用。</li>
+</ul>
+<h4>前提条件</h4>
+<ul>
+<li>DPC<strong>必须</strong>使用认证的使能服务或业务应用。或者，DPC<strong>必须</strong>通过其中一个CAB认证其自己的使能服务和/或业务应用（如第7.2章所述）。</li>
+<li>DPC<strong>必须</strong>在通过其中一个OSP加入期间接受并遵守Catena-X监管框架。</li>
+</ul>
+<h4>限制 发行版 23.09</h4>
+<p>无</p>
+<p>除了数据空间中的角色外，还有独立角色，如Catena-X协会或符合性评估机构 (CAB)，以确保Catena-X数据空间的中立、可信和安全运营。</p></div></div></div><div class="page-pair" id="page-19"><div class="side left"><span class="page-badge">P19</span><img class="orig" src="pages/page_0019.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译19</span><div class="translation-content"><h1>3.2.8 Catena-X 协会</h1>
+<h2>角色</h2>
+<h3>数据提供者和消费者（DPC）</h3>
+<h4>描述 / 职责</h4>
+<p>协会负责 Catena-X 生态系统的中立治理，包括执行提名、标准化、资质认定和认证流程。它推动并促进工作组、委员会和专家组讨论并对 Catena-X 操作系统及用例的开源参考实现的标准、KIT 和需求达成一致。此外，它还向利益相关方和协会成员提供各类信息资源。</p>
+<h4>关系</h4>
+<ul>
+<li>协会提名 CSP-B 和 CAB。</li>
+<li>协会将数据空间参与者的认证工作委托给 CAB。</li>
+<li>协会定义可验证凭证的发行方。</li>
+<li>协会认定 AP 的资质。</li>
+<li>协会出于标准化目的，推动、赞助并协调 Eclipse Tractus-X 项目的上层需求。</li>
+</ul>
+<h4>前提条件</h4>
+<p>不适用</p>
+<h4>23.09 版本的限制</h4>
+<p>在未来的版本中将会实施专属的发行方概念。截至目前，协会定义发行方（CSP-B）。更多细节可在 <strong>第 5.3 章</strong> 中找到。未来展望可在 <strong>第 8.3 章</strong> 中找到。</p>
+<hr />
+<p><strong>03 – 谁：Catena-X 生态系统中的角色</strong></p>
+<p>19</p></div></div></div><div class="page-pair" id="page-20"><div class="side left"><span class="page-badge">P20</span><img class="orig" src="pages/page_0020.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译20</span><div class="translation-content"><h1>3.2.9 合格评定机构</h1>
+<h2>角色</h2>
+<h3>合格评定机构 (CAB)</h3>
+<h4>描述 / 职责</h4>
+<p>CAB代表Catena-X协会，根据Catena-X认证框架开展合格评定流程。认证框架由认证手册和认证目录（源自Catena-X标准 ↗）组成。CAB由Catena-X协会提名，以确保独立、可信且安全的合格评定流程。</p>
+<p><strong>CAB负责：</strong><br />
+- 创建合格评定报价。<br />
+- 对各类认证对象（例如，提供商、解决方案）执行合格评定流程。<br />
+- 向Catena-X协会和认证候选方通报认证结果。<br />
+- 代表Catena-X协会颁发、换发和撤销证书。</p>
+<h4>关系</h4>
+<p>CAB <strong>必须</strong> 对所有受影响的数据空间参与者及其IT解决方案执行合格评定。</p>
+<h4>前提条件</h4>
+<ul>
+<li>CAB必须由Catena-X协会提名，并遵守Catena-X认证框架。</li>
+<li>支持采用的商业模式，并提供非歧视性准入，特别是针对中小企业。</li>
+</ul>
+<h4>限制 23.09版本</h4>
+<p>无</p>
+<hr />
+<p><strong>03 – 谁：Catena-X生态系统中的角色</strong></p>
+<p>20</p></div></div></div><div class="page-pair" id="page-21"><div class="side left"><span class="page-badge">P21</span><img class="orig" src="pages/page_0021.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译21</span><div class="translation-content"><h1>04 – 内容：服务地图</h1>
+<p>Catena-X 操作系统（cxOS）的架构源自工业数据空间协会（IDSA）和 Gaia-X 的参考架构。cxOS 由三个部分组成：核心、接入和使能服务，如<strong>图 4</strong> 所示。</p>
+<h2>用例</h2>
+<ul>
+<li>业务应用（商业）</li>
+<li>业务应用（开源软件）</li>
+<li>业务应用（本地开发）</li>
+</ul>
+<h2>Catena-X 操作系统（cxOS）</h2>
+<h3>核心服务</h3>
+<h4>核心服务 A</h4>
+<ul>
+<li>市场</li>
+<li>合作伙伴网络界面</li>
+<li>语义中心</li>
+</ul>
+<h4>核心服务 B</h4>
+<ul>
+<li>身份提供商（用户）</li>
+<li>身份提供商（客户端）</li>
+<li>黄金记录服务与 API</li>
+<li>业务伙伴号码发行者</li>
+<li>发现查找器</li>
+<li>数据空间发现</li>
+<li>BPM 发现</li>
+<li>托管身份钱包</li>
+<li>SD-Factory</li>
+</ul>
+<h3>接入服务</h3>
+<h4>接入服务</h4>
+<ul>
+<li>注册</li>
+</ul>
+<h4>连接外部接入服务</h4>
+<ul>
+<li>连接 GXDCH</li>
+</ul>
+<h3>使能服务</h3>
+<h4>连接器</h4>
+<ul>
+<li>数据空间协议</li>
+<li>身份检查</li>
+<li>合同管理</li>
+<li>策略管理</li>
+</ul>
+<h4>数字孪生上下文</h4>
+<ul>
+<li>数字孪生注册表</li>
+<li>物品关系服务</li>
+<li>AAS-服务器</li>
+<li>简易数据交换器</li>
+</ul>
+<p><strong>图 4</strong> 服务地图（部署视图）</p>
+<p>21</p></div></div></div><div class="page-pair" id="page-22"><div class="side left"><span class="page-badge">P22</span><img class="orig" src="pages/page_0022.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译22</span><div class="translation-content"><h1>04 – 内容：服务图谱</h1>
+<p>cxOS是技术基础，使业务用例能够以跨公司边界的网络化方式运行。该操作系统提供以下各项能力：</p>
+<h2>4.1 赋能服务</h2>
+<p>赋能服务是一组去中心化服务，使参与者能够加入 Catena-X 数据空间。每个参与者都必须部署并使用赋能服务，以连接到数据空间并基于各自用例的需求实现标准化交互。它们确保了技术/语义互操作性和（数据）主权的战略价值主张。</p>
+<p>基于数据空间协议的连接器（例如 EDC）和身份钱包构成了赋能服务的强制基础，可实现标准化的技术连接和主权数据交换。所有参与者都可以使用它们建立与数据空间的基本连接，而无需依赖于特定的业务用例。</p>
+<p>除了通用的数据交换能力外，赋能服务还包含特定场景的服务产品。例如，作为数字孪生统一访问层的资产管理壳，用于在去中心化组织的数据空间中实现数字孪生本地可发现性的去中心化数字孪生注册表，或用于构建数据链并遍历数字孪生树形结构的物品关系服务。</p>
+<p>请注意，运行赋能服务有多种选择，包括使用软件即服务解决方案，或在本地部署开源参考实现。有关部署和使用前提的更多信息，请参见 <strong>第 5.5 章</strong>。</p>
+<h2>4.2 核心服务</h2>
+<p>与赋能服务不同，核心服务由核心服务提供商 A/B 提供和运营。核心服务为数据空间参与者提供通用的可访问性和可发现性功能。示例包括用于维护业务伙伴编号和参与者信息的 BPN 签发方、用于身份和访问管理的 IAM 解决方案，以及用于在数据空间的去中心化组织注册表中定位资产地址的发现服务。核心服务可分为两个领域：</p>
+<h3>核心服务 A</h3>
+<p>列出了可以在 Catena-X 数据空间中运行“n”次的核心服务。</p>
+<h3>核心服务 B</h3>
+<p>列出了由于业务原因或技术限制而在 Catena-X 数据空间中只能运行一次的核心服务，因此通过协会的提名流程进行招标。</p>
+<p>部分核心服务（例如托管身份钱包）本质上属于赋能服务，但由于技术原因，它们被视为核心服务 B 作为临时解决方案。</p>
+<p>22</p></div></div></div><div class="page-pair" id="page-23"><div class="side left"><span class="page-badge">P23</span><img class="orig" src="pages/page_0023.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译23</span><div class="translation-content"><h1>4.3 接入服务</h1>
+<p>接入服务由OSP提供和运营。接入服务使参与者能够接入Catena-X数据空间。如<strong>第8.2章</strong>所示，接入服务的范围将随时间推移而变化。接入服务可分为两个领域：</p>
+<hr />
+<h3>接入服务</h3>
+<p>列出确保标准化和合规的Catena-X接入流程的服务（例如，注册流程）。</p>
+<hr />
+<h3>外部接入服务</h3>
+<p>列出OSP为实施可信接入流程而必须集成和使用，但由外部倡议或提供商开发和运营的服务。</p>
+<hr />
+<h1>4.4 用例</h1>
+<p>Catena-X用例的目标是解决特定的业务问题，并为数据提供者和消费者创造价值。为此，Catena-X协会要求并推动用例创建标准和套件，以实现可互操作和兼容的业务应用的多供应商生态系统（参见：<strong>业务应用</strong>）。在Catena-X生态系统中实现网络效应对于成功至关重要，这取决于用户的积极参与以及创建具有吸引力的业务应用，特别是对于中小企业。</p>
+<h2>4.4.1 套件 – 协同整合</h2>
+<p>套件，是“协同整合”的简称，整合了为所有数据空间参与者采用Catena-X用例而设计的所有必要资源和技术文档（参见<strong>图5</strong>）。</p>
+<p>套件始终采用相同的结构，并支持企业加入Catena-X数据空间的个性化旅程。为了确保Catena-X用例中的互操作性和数据主权，需要遵守一组最基本的要素，包括用于数据集成和理解的语义模型，用于价值计算的逻辑和模式，用于技术通信的接口实现，以及用于维护数据主权的访问和使用策略。除了这组最基本的要素外，套件还包含各种其他制品。有关制品的全面概览，可在<strong>Tractus-X项目网站</strong> ↗ 上找到。</p>
+<hr />
+<p><strong>04 – 内容：服务地图</strong></p>
+<p>23</p></div></div></div><div class="page-pair" id="page-24"><div class="side left"><span class="page-badge">P24</span><img class="orig" src="pages/page_0024.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译24</span><div class="translation-content"><h1>我们的 KIT 工具箱</h1>
+<h2>采纳</h2>
+<ul>
+<li>愿景/使命</li>
+<li>业务价值</li>
+<li>教程/视频</li>
+<li>白皮书（例如，背景）</li>
+</ul>
+<h2>开发</h2>
+<ul>
+<li>标准化/认证范围</li>
+<li>语义模型</li>
+<li>逻辑/模式</li>
+<li>业务流程</li>
+<li>访问与使用策略</li>
+<li>合规性评估标准</li>
+<li>API 规范</li>
+<li>协议</li>
+<li>示例数据</li>
+<li>参考实现</li>
+<li>架构</li>
+</ul>
+<h2>运营</h2>
+<ul>
+<li>快速设置指南</li>
+<li>部署脚本</li>
+</ul>
+<p><strong>图 5</strong> KIT 工具箱</p>
+<hr />
+<p>作为汽车价值链一部分并致力于参与 Catena-X 用例的 DPC 需要技术支持、规范和教程。例如，一家生产公司可能需要与其合作伙伴交换产品碳足迹数据。KIT 整合了必要的软件组件、标准、访问与使用策略以及代码示例，确保这些公司具备成功参与 Catena-X 用例所需的一切。</p>
+<p>BAP 有兴趣在 Catena-X 的某个市场上面向特定用例提供业务应用程序。这些公司需要使其现有解决方案符合 Catena-X 的要求。在 KIT 中，他们可以获得指南和必要的技术支持，以便根据我们的 Catena-X 五步法（告知、连接、提升、适配、利用）调整其解决方案，从而满足 Catena-X 的合规性。KIT 是构建一个有价值的多供应商生态系统、促进不同商业解决方案之间无缝互操作性的前进方向。</p>
+<hr />
+<p><strong>04 – 什么：服务地图</strong></p>
+<p>24</p></div></div></div><div class="page-pair" id="page-25"><div class="side left"><span class="page-badge">P25</span><img class="orig" src="pages/page_0025.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译25</span><div class="translation-content"><h1>4.4.2 新用例与直接协作</h1>
+<p>除了最初在 Catena-X 联盟中开发、现由协会各委员会（例如可持续发展委员会）管理的首批10个用例之外，数据空间参与者还有以下协作场景：</p>
+<hr />
+<h2>发起新用例</h2>
+<p>任何 Catena-X 协会成员均可通过在 Catena-X 协会中创建工作组或扩展现有委员会来发起新用例（以最适合目的为准，最终由协会董事会作出判断）。委员会或工作组的目标是讨论并为用例定义共同的愿景、路线图、标准、KIT 及其他开源工件，重点聚焦于互操作性和数据主权，从而为特定业务流程创建多层价值链。</p>
+<p>为了验证价值主张或技术规范，新用例未来可以在 CSP-B 的沙箱环境或 Catena-X 协会的测试环境中进行测试。请注意，没有标准的新用例仅能提供有限的互操作性，需要制定单独的用例策略，且无法获得认证，因此无法在任一市场上架，也不会获得支持与信任。</p>
+<hr />
+<h2>直接协作（非多层方法）</h2>
+<p>Catena-X 数据空间还支持数据提供方与消费方之间进行直接协作的安全、主权数据交换。在此场景下，数据提供方与消费方负责定义双边语义模型以及相应的使用和访问策略。或者，他们也可以利用满足自身需求的现有使用和访问策略。Catena-X 数据空间的目标始终是创建具有一致数据链的互操作用例。请注意，没有标准的直接协作仅能提供有限的互操作性，且无法获得认证，因此无法在任一市场上架。</p>
+<hr />
+<p><strong>04 – 内容：服务地图</strong></p>
+<p>25</p></div></div></div><div class="page-pair" id="page-26"><div class="side left"><span class="page-badge">P26</span><img class="orig" src="pages/page_0026.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译26</span><div class="translation-content"><h1>05 – 如何：</h1>
+<h2>数据空间运营</h2>
+<p>本章概述了在 Catena-X 数据空间中加入和交换数据的总体流程与前提条件。这包括所有参与者加入 Catena-X 数据空间必须完成的通用加入流程。该流程涉及注册和技术集成，以及遵守监管框架并通过 Gaia-X Digital Clearing House 进行验证。Tractus-X Release 23.09 中引入了自主主权身份（SSI），更新了提供、交换和使用数据的流程，同时本章还涵盖了 EDC 的部署和使用前提，以及为参与者提供的可用支持选项。</p>
+<h3>5.1 通用加入流程</h3>
+<p>要参与数据空间，所有参与者必须完成通用注册流程，该流程涉及注册，并可通过技术集成进行扩展（见 <strong>图 6</strong>）。</p>
+<hr />
+<h4>加入流程</h4>
+<p><strong>步骤 1</strong><br />
+注册<br />
+- 创建 BPN<br />
+- 创建钱包<br />
+- GXDCH 检查<br />
+- 创建 SD  </p>
+<p><strong>步骤 2</strong><br />
+技术集成<br />
+- 技术用户<br />
+- 连接器注册  </p>
+<p><strong>可选</strong></p>
+<p><strong>GXDCH</strong><br />
+- 公证服务  </p>
+<p><strong>合规服务</strong></p>
+<ul>
+<li>提供/消费数据  </li>
+<li>购买/管理业务应用或服务  </li>
+<li>管理语义模型  </li>
+<li>使用业务伙伴功能  </li>
+</ul>
+<p>添加<br />
+公司数据  </p>
+<p>接受<br />
+监管框架  </p>
+<hr />
+<p><strong>图 6</strong> 通用加入流程<br />
+26</p></div></div></div><div class="page-pair" id="page-27"><div class="side left"><span class="page-badge">P27</span><img class="orig" src="pages/page_0027.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译27</span><div class="translation-content"><h1>05 – 如何进行：数据空间运营</h1>
+<p>在<strong>注册</strong>期间，所有参与者必须填写其公司数据，选择其数据空间角色，并通过其中一个 OSP 同意监管框架（参见<strong>第 3.2.3 节</strong>）。作为注册审批流程的一部分，将创建一个 BPNL（如果尚未存在）以及一个带有 BPNL 凭证和 Catena-X 成员资格凭证的受管钱包租户，该租户由运营公司拥有/管理。每个参与者都可以在其身份钱包中收集其身份证明、证书和其他可验证信息、权利或服务。</p>
+<p>在<strong>技术集成</strong>期间，创建技术用户和注册连接器对于实现公司与数据空间的通信至关重要。技术用户使客户公司能够将连接器与钱包相连，而连接器注册是确保连接器能被其他数据空间成员找到所必需的。</p>
+<p>新注册的法人实体和连接器的自描述由 GXDCH 进行验证（参见<strong>第 5.2 节</strong>）。这涉及向 DPC 的身份钱包签名并发放凭证，以提供 Gaia-X 合规性及法人实体公证证明。有关 Catena-X 协会<strong>标准库</strong> ↗ 中标准 CX-0006 的详细信息。</p>
+<h2>5.2 Gaia-X 合规性</h2>
+<p>Gaia-X 数字清算所（GXDCH）是一项外部服务，旨在最大化 Catena-X 数据空间内的信任度，并基于 Gaia-X 信任框架实现与其他数据空间倡议的互操作性。GXDCH 能够验证法人实体，确保符合 Gaia-X 标准，并为所有数据空间参与者创建符合 eIDAS 标准的数字签名（自描述）。Catena-X 数据空间只有一个由 Catena-X 协会提名和管理的 GXDCH 提供商。为了确保符合 Catena-X 加入流程，每个 OSP 都必须连接到 GXDCH。OSP 候选者可以在符合性评估期间请求更多信息。</p>
+<h2>5.3 SSI 发行者概念</h2>
+<p>Tractus-X 23.09 版本开始引入自主权身份（SSI），取代动态属性提供服务（DAPS）。当前版本的 SSI 仅允许一个发行者以及一个由 CSP-B 集中管理的身份钱包（参见<strong>第 4 章</strong>）。这还包括对已发放证书的撤销。该操作需与 Catena-X 协会合作进行，例如在发生故意违反法律和技术框架的情况下。在 23.09 版本中，CSP-B 是 Catena-X 凭证的唯一发行机构。多发行者概念计划在后续版本中推出。BPNL 可在 Catena-X 协会网站及 CSP-B 的门户中找到。这一概念将在未来的版本中演进，详情可参见<strong>第 8.3 节</strong>。</p>
+<p>27</p></div></div></div><div class="page-pair" id="page-28"><div class="side left"><span class="page-badge">P28</span><img class="orig" src="pages/page_0028.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译28</span><div class="translation-content"><h1>5.4 基于SSI的数据交换</h1>
+<p>随着 Tractus-X Release 23.09 版本中引入自主身份（SSI），参与用例以及提供、交换和使用数据的相关流程更新如下（见<strong>图7</strong>）：</p>
+<hr />
+<h3>数据空间</h3>
+<h4>运营公司</h4>
+<ul>
+<li>注册服务</li>
+<li>管理服务</li>
+<li>托管钱包</li>
+<li>DP</li>
+<li>DC</li>
+<li>运营公司</li>
+<li>等等</li>
+</ul>
+<hr />
+<h3>数据提供方</h3>
+<ul>
+<li>注册数据并使用用例策略（访问和/或使用）创建数据 offer</li>
+</ul>
+<h4>EDC</h4>
+<ul>
+<li>记录协议日志</li>
+</ul>
+<hr />
+<h3>数据消费方</h3>
+<ul>
+<li>请求 VC 和 VP 摘要凭证（通过 KC 技术用户令牌）– 2次调用</li>
+</ul>
+<h4>EDC</h4>
+<ul>
+<li>记录协议日志</li>
+</ul>
+<hr />
+<p><strong>1</strong> 参与方签署用例策略并请求凭证<br />
+<strong>2</strong> 发行方（运营方）验证请求并发行凭证<br />
+<strong>3</strong> 请求 VC 和 VP 摘要凭证（通过 KC 技术用户令牌）– 2次调用<br />
+<strong>4</strong> 查询目录/ offer 与提供方 VP<br />
+<strong>5</strong> 提交目录<br />
+<strong>6</strong> offer 策略<br />
+<strong>7</strong> 手动检查各个数据合同策略/规则<br />
+<strong>8</strong> 合同协商<br />
+<strong>9</strong> 合同签订/成功<br />
+<strong>10</strong> 数据传输  </p>
+<hr />
+<p><strong>示例</strong><br />
+Purpose_Data_Usage_Contract_VehicleData_12.0"</p>
+<p><strong>数据使用合同 VehicleData 1.2.0</strong><br />
+- 独立使用权 #1<br />
+- 独立使用权 #2<br />
+- ...</p>
+<hr />
+<h3>图7 数据交换流程</h3>
+<hr />
+<p><strong>1</strong><br />
+<strong>参与方签署预定义的用例框架条件并通过 CSP-B 请求凭证</strong><br />
+数据消费方必须签署并上传相应的用例框架条件，以请求用例参与凭证。</p>
+<p><strong>2</strong><br />
+<strong>发行方验证请求并发行凭证</strong><br />
+来自参与方（例如数据消费方）的请求被发送至发行方（运营方）进行验证（框架版本及现有签名）与确认，从而触发 VC 的创建。</p>
+<hr />
+<p>28</p></div></div></div><div class="page-pair" id="page-29"><div class="side left"><span class="page-badge">P29</span><img class="orig" src="pages/page_0029.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译29</span><div class="translation-content"><h1>05 – 如何：数据空间运营</h1>
+<h2>3 &amp; 4</h2>
+<h3>请求凭证与查询目录/报价</h3>
+<p>客户EDC调用MIW以检索已验证的摘要凭证，请求签名并检索包含摘要凭证的已验证表示。<br />
+在查询数据提供方目录时，消费方EDC在请求头中提交包含VP的请求。<br />
+验证成功后，发行方使用MIW组件生成已验证凭证，并将其存储在客户公司的钱包租户中。<br />
+（凭证集）被重新创建，其中包含先前的凭证和新添加的凭证。</p>
+<h2>5</h2>
+<h3>提交目录</h3>
+<p>接收到的报价目录请求和提交的客户VP由提供方EDC进行验证。所有数据访问策略与数据消费方持有的已验证凭证相匹配的数据报价将发送给客户。任何需要数据消费方不具备的已验证凭证的数据报价将不会发送/发布给数据消费方。</p>
+<h2>6</h2>
+<h3>人工核对数据报价策略</h3>
+<p>配置的数据报价策略必须由数据消费方进行人工核对。  </p>
+<ul>
+<li>如果指定了用途，该用途必须由数据消费方在内部进行验证。该用途可能指数据消费方与数据提供方之间签订的个别合同。数据消费方必须审查该合同，并根据既定策略决定该策略是否适用于特定的数据报价（见下一步骤7）。  </li>
+<li>如果未指定用途，则可以立即开始谈判，因为访问和使用策略由各EDC自动进行技术强制执行和验证。</li>
+</ul>
+<h2>7</h2>
+<h3>关于数据报价用途的决定</h3>
+<p>基于第6步的个别数据合同验证，数据消费方必须决定是否继续谈判或是否不同意该个别用途。如果不同意，则不应开始谈判。如果同意，数据消费方可以开始谈判。</p>
+<h2>8</h2>
+<h3>合同谈判</h3>
+<p>数据消费方通过发送协议/合同请求来开始合同谈判。</p>
+<h2>9</h2>
+<h3>合同签订/成功</h3>
+<p>数据提供方的EDC接收谈判请求，验证数据提供方请求的特定数据报价的访问和使用策略，并将其与数据消费方的VP进行匹配。如果数据消费方持有所有相关凭证，则协议成功签订，并且两端的EDC中都会存储一份协议日志。</p>
+<h2>10</h2>
+<h3>数据传输</h3>
+<p>只要合同处于有效状态，数据消费方就可以进行数据传输/访问。</p>
+<p>29</p></div></div></div><div class="page-pair" id="page-30"><div class="side left"><span class="page-badge">P30</span><img class="orig" src="pages/page_0030.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译30</span><div class="translation-content"><h1>5.5 EDC 部署与使用前提</h1>
+<p>每个数据空间参与者都有其自身的组织结构，由不同的法人实体和/或子公司组成。根据组织结构的不同，数据空间参与者必须考虑如何在 Catena-X 数据空间中组织其组织的代表。这包括针对组织、技术和法律条件设置连接器实例的考量。以下前提适用：</p>
+<ul>
+<li>数据交换始终发生在两个法人实体之间，因为只有其代表才能签署具有法律约束力的合同。</li>
+<li>法人实体必须在数据空间中注册并为已知状态。</li>
+<li>要在数据空间中代表法人实体，需要关联的业务合作伙伴编号（BPNL）。</li>
+<li>每个法人实体必须部署并使用至少一个连接器（例如 EDC）进行数据交换。</li>
+<li>连接器通过同步数据提供方和数据消费方之间的访问和使用策略，在端点（数据平面）之间协商数据使用。</li>
+<li>连接器本身内部不进行任何数据处理或审查。</li>
+<li>数据使用分别在数据提供方或数据消费方的端点处进行。</li>
+<li>数据使用在位置和分配给计算实例/平台方面，独立于连接器本身的运行时环境。</li>
+</ul>
+<p>组织结构和数据交换场景有多种选择，例如“一个法人实体和一个国家内的一处场所”、“一个法人实体和一个国家内的多处场所”或“一个法人实体和不同国家的多处场所”。有关可能的连接器使用场景的更多详细信息，请参阅我们的<strong>初始入驻指南</strong>。其中还包括获取连接器的不同选项，例如，可以通过 ESP 获取，可以自行开发或基于开源进行改编，或者可以作为来自 BAP 的业务应用程序的一部分。如果数据交换未如上所述在 Catena-X 内的多个法人实体之间进行，则不需要 EDC。一个例子是 OSP 连接到 GXDCH。对于这种连接，不需要连接器，因为这不是 Catena-X 内两个法人实体之间的数据交换。</p></div></div></div><div class="page-pair" id="page-31"><div class="side left"><span class="page-badge">P31</span><img class="orig" src="pages/page_0031.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译31</span><div class="translation-content"><h1>06 – 如何实现：</h1>
+<h2>数据空间治理</h2>
+<h3>6.1 标准化</h3>
+<h4>6.1.1 为什么我们要进行标准化？</h4>
+<p>汽车行业数字化转型的成功，关键取决于汽车价值链上所有利益相关者之间的多边合作。我们不断发展的 Catena-X 生态系统将能够集成海量数据，并实现协同利用。</p>
+<p>然而，这一愿景十分复杂：处于汽车价值链各个阶段（如生产、交付或物流）的企业，往往拥有各自的 IT 系统来管理其数据。为了确保这些复杂的数据量能够在价值链的所有环节顺畅地发送、接收和处理，我们需要为所有参与者提供一种通用语言：<strong>通用标准与框架。</strong></p>
+<h4>6.1.2 我们要标准化什么？</h4>
+<p>我们 Catena-X 数据生态系统的标准定义了网络中数据与信息交换的运作方式。它们是确保所使用的技术、组件、策略和流程按照统一规则进行开发和运营的基础。为 Catena-X 数据生态系统制定的所有标准，均基于汽车行业在技术和特定行业方面的要求。</p>
+<p>Catena-X 协会发布了针对通用核心服务与赋能服务，以及特定领域业务应用的标准（见第 4.4.1 章 KITs）。这些标准和工件构成了在 Catena-X 网络中开发和运营软件组件的基础，旨在确保不同软件组件和提供商之间的互操作性和数据主权。所有相关标准均可在 Catena-X 标准库 ↗ 中获取。</p>
+<h4>6.1.3 我们如何进行标准化？</h4>
+<p>基于 Catena-X 的知识产权（IP）规定 ↗ 并遵守适用的反垄断法，Catena-X 标准化流程旨在为汽车行业的网络互联和数据交换制定并实施统一标准。该流程的总体概览如图 8 所示：</p>
+<p>31</p></div></div></div><div class="page-pair" id="page-32"><div class="side left"><span class="page-badge">P32</span><img class="orig" src="pages/page_0032.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译32</span><div class="translation-content"><h1>06 – 如何做：数据空间治理</h1>
+<h2>图 8 Catena-X 标准化流程</h2>
+<p>Catena-X 标准化政策 ↗ 详细描述了 Catena-X 标准是如何制定的，包括所有参与人员及其各自的职责。</p>
+<h1>6.2 合规性评估</h1>
+<h3>6.2.2 为什么我们要进行认证？</h3>
+<p>跨公司交互高度依赖相互信任。<br />
+我们的认证通过基于 Catena-X 标准的透明度和可靠性来提供信任。通过建立认证流程，我们保证网络中的每个组件都考虑了我们的核心原则。从核心服务提供商到数据连接器以及网络中的每一个单一应用程序，都创建了一个一致的框架，以确保网络中所有参与者都能从中受益。一条链条的强度取决于其最薄弱的环节，为了赢得信任，我们需要确保所有的环节都尽可能坚固。</p>
+<h3>6.2.2 我们认证什么？</h3>
+<p>Catena-X 认证以模块化、基于角色的方式进行，以满足我们生态系统中参与者的不同要求，无论是 IT 应用程序提供商、服务提供商还是入驻合作伙伴。模块化带来了高度的灵活性，并降低了所有相关方的工作量和冗余。</p>
+<p>Catena-X 标准一旦被整合到认证框架中，即成为认证的强制性要求。Catena-X 协会旨在将认证框架的更新与新发布的标准同步发布。最新版本始终可以在 Catena-X 网站上 ↗ 找到。</p>
+<hr />
+<p><strong>创建标准化提案</strong><br />
+<strong>提交标准化提案</strong></p>
+<p><strong>协会成员</strong><br />
+<strong>提供退出反馈</strong><br />
+<strong>发送退出反馈</strong><br />
+<strong>45天</strong></p>
+<p><strong>Catena-X 协会</strong><br />
+<strong>接收标准化提案</strong><br />
+<strong>提案相关性检查</strong><br />
+<strong>提案形式审查</strong><br />
+<strong>提案评审</strong><br />
+<strong>创建标准化草案</strong><br />
+<strong>发布标准化草案供审查</strong><br />
+<strong>向提交者发送反馈</strong><br />
+<strong>接收退出反馈</strong><br />
+<strong>退出反馈评估及发布决定</strong><br />
+<strong>董事会批准标准</strong><br />
+<strong>发布/更新标准</strong><br />
+<strong>CX 标准</strong></p>
+<p>32</p></div></div></div><div class="page-pair" id="page-33"><div class="side left"><span class="page-badge">P33</span><img class="orig" src="pages/page_0033.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译33</span><div class="translation-content"><h1>06 – 如何：数据空间治理</h1>
+<h2>6.2.3 我们如何认证？</h2>
+<p>认证流程的概览如<strong>图 9</strong>所示。</p>
+<hr />
+<h3>图 9 Catena-X 认证流程</h3>
+<ul>
+<li><strong>数据空间参与者</strong></li>
+<li>创建（重新）认证请求</li>
+<li>发送（重新）认证请求</li>
+<li>对审核发现的问题进行评论并提供解决方案</li>
+<li>接收认证</li>
+<li>认证期限届满</li>
+<li>需要重新认证</li>
+<li>
+<p>一次性认证</p>
+</li>
+<li>
+<p><strong>合格性评估机构</strong></p>
+</li>
+<li>接收（重新）认证请求</li>
+<li>审查（重新）认证请求</li>
+<li>提供认证协助</li>
+<li>授予认证</li>
+<li>实施处罚</li>
+<li>发送审核发现的问题</li>
+<li>发送认证</li>
+</ul>
+<hr />
+<p>Catena-X 合格性评估框架手册 ↗ 详细描述了 Catena-X 如何通过合格性评估机构进行合格性评估。</p>
+<p>33</p></div></div></div><div class="page-pair" id="page-34"><div class="side left"><span class="page-badge">P34</span><img class="orig" src="pages/page_0034.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译34</span><div class="translation-content"><h1>6.2.4 Catena-X 标签</h1>
+<p>Catena-X 颁发四种不同的标签，以帮助客户找到适合其需求且合法的提供商。<br />
+每个标签均在成功完成认证和/或资格认定后颁发给相关角色。<br />
+标签与提供商所提供的服务相关联。</p>
+<hr />
+<h3>认证运营公司 (CSP-A/CSP-B)</h3>
+<p><strong>Catena-X</strong><br />
+认证运营公司</p>
+<hr />
+<h3>认证提供商（例如，BAP、ESP、OSP）</h3>
+<p><strong>Catena-X</strong><br />
+认证提供商</p>
+<hr />
+<h3>认证解决方案（例如，商业应用、服务...）</h3>
+<p><strong>Catena-X</strong><br />
+认证解决方案</p>
+<hr />
+<h3>合格顾问（咨询提供商）</h3>
+<p><strong>Catena-X</strong><br />
+合格顾问</p>
+<hr />
+<p>每个标签均在成功完成 Catena-X 认证或资格认定流程后获得。<br />
+有关路径的详细信息将随后补充。</p>
+<hr />
+<h1>6.2.5 23.09 版本的例外情况与时间线</h1>
+<p>23.09 版本是 Catena-X 数据生态系统的正式上线版本。届时，Catena-X 数据生态系统的所有主要组件将首次面向汽车价值链的绝大多数参与者开放。为了在 Catena-X 某些领域仍在开发中的情况下，向所有利益相关者兑现这一承诺，在此过渡期间作出了以下特定例外处理：</p>
+<p>34</p></div></div></div><div class="page-pair" id="page-35"><div class="side left"><span class="page-badge">P35</span><img class="orig" src="pages/page_0035.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译35</span><div class="translation-content"><h1>1</h1>
+<p><strong>Release 3.2 (23.09) 发布后获取有效认证的45天宽限期</strong></p>
+<p>Catena-X 将于2023年9月28日在 Catena-X 协会网站上发布标准更新（Release 3.2）。此版本将包含语义化版本控制 ↗ 中定义的“破坏性变更”。</p>
+<p>Catena-X 数据生态系统（生产环境）的正式上线将仅基于 Release 3.2。这还将伴随 Release 3.2 认证框架（“哪个角色需要认证哪些组件”）的更新。</p>
+<p>每个合作伙伴都需要确保符合新标准才能在数据空间中保持活跃。为此，适用以下程序：数据空间中的每个参与者在<strong>9月28日之后有45天</strong>（宽限期）通过 CAB 完成认证，或者如果已有认证，则通过免费自我评估完成。<strong>截止日期为2023年11月12日</strong>（9月28日 + 45天）。</p>
+<p>Cofinity-X 在与协会协商后，将允许合作伙伴自10月16日正式上线起进行数据空间注册，前提是必须在11月12日截止日期前完成认证。如果在45天内未证明认证，合作伙伴必须根据 Catena-X 协会的指示从数据空间中移除。</p>
+<p>已通过 Release 3.0/3.1 认证的数据空间参与者及其解决方案，可以利用45天的宽限期，通过<strong>免费自我评估</strong>向协会证明其合规性，从而在版本更新后（初始签发后最多12个月内）确认其证书的有效性。可通过 info@catena-x.net ↗ 索取相应的表格，其中包含对证书所需的每项标准符合性的确认。这不适用于 CSP-B。</p>
+<hr />
+<h1>2</h1>
+<p><strong>商业应用与属于 Catena-X 商业应用定义范畴的内部系统的认证</strong>*</p>
+<p><strong>商业应用</strong>提供 Catena-X 用例中定义的特定逻辑和模式（例如，数据处理、转换功能），应用于输入数据以产生预期输出。这包括使用 Catena-X 语义模型将数据从输入格式转换为输出格式（语义互操作性），以及使用标准化协议和 API 规范进行技术数据交换（技术互操作性）。这不适用于组织的内部系统，例如内部数据库、数据湖、数据管道（ETL）或源系统。要在 Catena-X 数据空间中运行，商业应用必须符合相应标准（见第7.2章）。</p>
+<p>连接到 Catena-X 的公司可能希望<strong>连接某些内部系统</strong>，包括公司内部的商业应用到 Catena-X 网络。然而，至关重要的是所有参与者都能依赖标准化的数据交换，从而保证建立在数据主权和互操作性基础上的稳定数据链。</p>
+<p>因此，适用以下两项原则：</p>
+<blockquote>
+<p>维持稳定数据链所需的一切都必须遵循 Catena-X 标准，并且必须由 CAB 进行认证。</p>
+<p>与 Catena-X 品牌相关和/或在 Catena-X 市场上提供的所有商业应用都必须遵循 Catena-X 标准，并且必须由 CAB 进行认证。</p>
+</blockquote>
+<p>如果内部系统满足这两个标准中的任意一个，则必须进行 Catena-X 认证。</p>
+<ul>
+<li>作为未来的参考，为了提供一种可扩展的认证方式，目前正在评估其他技术和部分自动化的合规性评估解决方案。（10票赞成，0票反对，Steve 也投票赞成发布）</li>
+</ul>
+<hr />
+<p><strong>06 – 如何：数据空间治理</strong><br />
+35</p></div></div></div><div class="page-pair" id="page-36"><div class="side left"><span class="page-badge">P36</span><img class="orig" src="pages/page_0036.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译36</span><div class="translation-content"><h1>3</h1>
+<p><strong>未在认证的 CX 市场上架的 Catena-X 业务应用不可用</strong></p>
+<p>Catena-X 建立在信任的基础之上。因此，经过认证的 Catena-X 市场（CSP-A）会检查所提供的服务是否带有已验证的凭证，以确保上架的供应可信且符合 Catena-X 标准。</p>
+<p>为了进一步巩固这种信任，所有与 Catena-X 相关的业务应用和服务都必须在经过 Catena-X 认证的市场上架。Catena-X 不允许在经过认证的 Catena-X 市场之外运行 Catena-X 解决方案。</p>
+<p>如 <strong>第8.2章</strong> 所述，自 23.12 版本起，Catena-X 将为多个 CSP-A 提供商提供技术支持。这将促进凭证的多元化验证。</p>
+<h2>6.3 独特角色的提名流程（例如，CSP-B）</h2>
+<p>提名流程旨在确保 Catena-X 生态系统中选定角色和任务的中立性与可信执行。Catena-X 协会负责执行包括合作伙伴筛选在内的提名流程。</p>
+<p>提供商的各项权利和义务在招标要求（RFT）中进行了描述。例如，运营许可在不公平行为下可能会被撤销。这确保了各组件的公平授予与安全运行。任务包括例如由核心服务提供商运营核心服务 - B部分，或由 CAB 对提供商和解决方案进行认证。提名流程的概述如 <strong>图10</strong> 所示。</p>
+<hr />
+<p><strong>提供商</strong><br />
+- 创建投标<br />
+- 提交投标<br />
+- 申请截止  </p>
+<p><strong>Catena-X 协会</strong><br />
+- 创建 RFT<br />
+- 发布 RFT<br />
+- 审查投标提交<br />
+- 选择提供商<br />
+- 通知提供商<br />
+- 接收投标  </p>
+<p><strong>图10</strong> Catena-X 提名流程</p>
+<hr />
+<p><strong>06 – 如何：数据空间治理</strong><br />
+36</p></div></div></div><div class="page-pair" id="page-37"><div class="side left"><span class="page-badge">P37</span><img class="orig" src="pages/page_0037.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译37</span><div class="translation-content"><h1>06 – 如何进行：数据空间治理</h1>
+<p>提名流程的各个步骤详见下文。</p>
+<table>
+<thead>
+<tr>
+<th>流程步骤</th>
+<th>描述</th>
+<th>输入</th>
+<th>输出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>创建招标书 (RFT)</td>
+<td>Catena-X 协会负责创建招标书 (RFT) 文件（例如，针对核心服务 - B 部分）</td>
+<td></td>
+<td>招标文件</td>
+</tr>
+<tr>
+<td>在网站上发布招标书</td>
+<td>Catena-X 协会负责在网站 ↗ 上发布和分发招标文件。</td>
+<td>招标文件</td>
+<td>招标文件<br>招标活动及时间表<br>招标模板</td>
+</tr>
+<tr>
+<td>为选定的核心服务创建并提交标书</td>
+<td>提供商可以为已发布的招标书创建并提交标书。</td>
+<td>招标文件<br>招标活动<br>招标模板</td>
+<td>标书</td>
+</tr>
+<tr>
+<td>接收和审查提交材料</td>
+<td>Catena-X 协会比较各标书对提名标准的满足程度，并为董事会创建一份候选人入围名单。</td>
+<td>标书</td>
+<td>提供商候选人入围名单</td>
+</tr>
+<tr>
+<td>选择提供商</td>
+<td>协会董事会以绝对多数票选出一家提供商。</td>
+<td>提供商候选人入围名单</td>
+<td>提名提供商</td>
+</tr>
+<tr>
+<td>通知提供商</td>
+<td>Catena-X 协会向所有提供商通知提名流程的结果。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>表 1</strong> 提名流程步骤</p>
+<h2>6.4 资格认证流程</h2>
+<h3>6.4.1 为什么要进行资格认证？</h3>
+<p>在与 Catena-X 共同创造价值的道路上，企业可能需要依赖咨询服务。这些咨询服务的质量对于参与的成功至关重要，从而也关系到 Catena-X 的成功。只有成功整合汽车价值链的绝大部分，Catena-X 才能取得成功。我们预计这将导致对咨询服务的大量需求，必须予以满足。这些咨询服务必须涵盖中小型企业的需求，以及具有广泛集成需求的大型企业的需求。</p>
+<p>37</p></div></div></div><div class="page-pair" id="page-38"><div class="side left"><span class="page-badge">P38</span><img class="orig" src="pages/page_0038.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译38</span><div class="translation-content"><h1>06 – 如何：数据空间治理</h1>
+<p>咨询服务很难标准化，甚至可以说几乎无法标准化。因此，合格咨询服务的合格性评定无法通过认证来进行。为了在 Catena-X 数据空间中的咨询服务提供商之间保持一致的质量水平，Catena-X 协会 thus 提供了一个资格认证流程，所有希望被列入市场的咨询服务提供商都必须强制完成该流程。</p>
+<p>咨询服务提供商与活跃在 Catena-X 数据空间的所有其他参与者一样，必须遵守 Catena-X 监管框架，从而确认他们对我们的数据生态系统（包括其使命和标准）的充分且无条件的支持。</p>
+<h2>6.4.2 我们为谁提供资格认证？</h2>
+<p>Catena-X 邀请各类咨询服务提供商支持数据空间参与者的成功入驻，特别是中小企业。少数先决条件之一是做出具有约束力的承诺，以公平合理的成本提供高质量的咨询。Catena-X 通过提供信息和预定义内容以及资格认证系统来支持这一努力，以证明其具备适当的支持和咨询能力。</p>
+<h2>6.4.3 我们如何进行资格认证？</h2>
+<p>成为 Catena-X 合格咨询服务提供商有两种方式。</p>
+<ol>
+<li><strong>通过培训获得资格</strong></li>
+<li><strong>通过现有经验获得资格</strong></li>
+</ol>
+<p>对于大多数咨询服务提供商而言，适用第一种选择。通过现有经验获得资格是为那些通过积极参与 Catena-X 生态系统（无论是在 Catena-X beta 阶段直接陪伴企业，还是作为列名成员直接为 Catena-X 启动联盟做出贡献）而获得经验的咨询服务提供商提供的途径。资格认证流程的概述如 <strong>图 11</strong> 所示。</p>
+<hr />
+<h3>图 11 Catena-X 资格认证流程</h3>
+<p><strong>申请参与</strong><br />
+- 顾问在 Catena-X 网站上收集资格认证信息<br />
+- 希望获得 Catena-X 咨询资格的公司宣布其意向<br />
+  - 填写包含公司一般问题的问卷<br />
+  - 顾问获取更多信息的途径</p>
+<p><strong>通过培训获得资格</strong><br />
+- 公司为咨询资格的最终评估做准备</p>
+<p><strong>基础评估</strong><br />
+- 公司填写通用评估问卷，以证明其对 Catena-X 的一般了解<br />
+  - 填写包含有关 Catena-X 一般问题的问卷</p>
+<p><strong>顾问作为合格顾问列入 Catena-X 网站</strong></p>
+<hr />
+<p>截至《运营模式白皮书》v.2.1 版本，通过培训获得资格的流程尚未建立。一旦可用，将立即在 Catena-X 网站上发布。通过现有经验获得资格适用于所有已注册并参与 Catena-X beta 阶段的咨询服务提供商。</p>
+<p>如果公司对资格认证和/或资格证明感兴趣，第一步是通过 info@catena-x.net ↗ 联系 Catena-X 协会。随后将提供进一步的信息以及用于收集公司基本信息的初步问卷。</p>
+<p>38</p></div></div></div><div class="page-pair" id="page-39"><div class="side left"><span class="page-badge">P39</span><img class="orig" src="pages/page_0039.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译39</span><div class="translation-content"><h1>6.5 监管框架</h1>
+<p>用于数据空间运营的 Catena-X 监管框架 ↗ 概述了 Catena-X 数据生态系统中所有相关利益方的要求与责任。它包含关于数据主权、强制性用例要求以及其他与我们活动相关且必须遵守的监管考量的详细信息。</p>
+<p>监管框架由各个独立的组件构成，每个组件分别治理我们数据空间运营的特定层级。为了理解我们监管框架的各个层级，Catena-X 将飞行高度作为隐喻（见<strong>图12</strong>）：</p>
+<ul>
+<li><strong>30,000英尺</strong> 级别提供总体框架，</li>
+<li><strong>20,000英尺</strong> 用于特定用例，</li>
+<li><strong>10,000英尺</strong> 用于单个数据产品，</li>
+<li>以及 <strong>5,000英尺</strong> 用于自动化合同谈判。</li>
+</ul>
+<p><strong>图12</strong> Catena-X 治理框架飞行高度级别</p>
+<p>每个较高级别向下级联到较低级别，而较低级别则与上级别保持一致。每个级别都包含特定的指南和资源，同时也为我们的数据空间参与者规定了相应的责任。本运营模型属于 30,000英尺 级别，因此对所有数据空间参与者均具有强制性。</p>
+<p>维护和更新我们用于数据空间运营的监管框架是 Catena-X 协会的职责。监管框架中包含的所有资源和规范文件均列于 Catena-X 网站上 ↗。</p>
+<hr />
+<p><strong>06 – 如何：数据空间治理</strong></p>
+<p>39</p></div></div></div><div class="page-pair" id="page-40"><div class="side left"><span class="page-badge">P40</span><img class="orig" src="pages/page_0040.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译40</span><div class="translation-content"><h1>07 – 如何做：生命周期管理</h1>
+<p>在联邦数据空间中管理不同制品的版本和变更，对于确保兼容性、互操作性和安全性至关重要。Catena-X生态系统的生命周期管理由Catena-X协会协调，包括Catena-X协会和Eclipse Tractus-X项目中的发布（见<strong>图14</strong>）。计划提供季度发布，包括每年<strong>一次主要发布和三次次要发布</strong>。两种发布都遵循日历版本控制（见<strong>CalVer</strong>），而其制品（如标准、规范文档、产品和KIT）则遵循语义化版本控制（见<strong>SemVer</strong>）。为了确保未来的向后兼容性（见<strong>第8.5章</strong>），每个制品的版本控制并通过预定义的测试用例是强制性的。</p>
+<hr />
+<h3>图13 生命周期管理概述</h3>
+<ul>
+<li><strong>商业/自研解决方案</strong></li>
+<li>自有版本控制方案</li>
+<li><strong>Catena-X发布</strong></li>
+<li>CalVer</li>
+<li><strong>Tractus-X发布</strong></li>
+<li>CalVer</li>
+<li><strong>其他规范文档</strong></li>
+<li>SemVer</li>
+<li><strong>标准</strong></li>
+<li>SemVer</li>
+<li><strong>KIT</strong></li>
+<li>SemVer</li>
+<li><strong>产品</strong></li>
+<li>SemVer</li>
+</ul>
+<p><strong>Catena-X协会</strong><br />
+- 协调<br />
+- 赞助、推广与协调</p>
+<p><strong>遵循</strong><br />
+- 商业/自研解决方案 → Catena-X发布<br />
+- Catena-X发布 ↔ Tractus-X发布<br />
+- Tractus-X发布 → 其他规范文档、标准、KIT、产品<br />
+- 链接至：标准 ↔ KIT</p>
+<hr />
+<p>Catena-X协会发布包括所有对所有数据空间参与者具有约束力及与认证相关的制品，如标准（例如API规范、语义模型）和规范文档。Tractus-X发布包含cxOS和业务应用程序的所有开源产品（包括服务或helm charts）以及KIT。此外，还有各种商业或自研的业务应用程序和服务解决方案，它们遵循各自的发布周期和版本控制方案。</p>
+<p>Tractus-X发布以及任何商业或自研解决方案都必须遵守Catena-X标准和其他相关规范文档。</p>
+<p>开源产品需要满足Tractus-X发布指南（TRGs）↗并参加我们的集成测试，才能成为季度Tractus-X发布的一部分。对于严重问题（例如安全问题），可以发布热修复补丁，以修复当前活跃的Catena-X操作系统中导致正常发布周期中断的漏洞。</p>
+<p>40</p></div></div></div><div class="page-pair" id="page-41"><div class="side left"><span class="page-badge">P41</span><img class="orig" src="pages/page_0041.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译41</span><div class="translation-content"><h1>08 – 展望</h1>
+<p>Catena-X Operating Model 是监管框架内的规范性文件，对 Catena-X 数据空间的所有参与者均具有约束力。它描述了我们数据空间构件的状态，包括角色、服务和流程及其各自的路线图。由于 Catena-X 是一段持续的旅程，所有这些构件将不断演进，以促进更广泛的采用和可扩展性，确保最大程度的互操作性和（数据）主权。</p>
+<h2>8.1 工业核心</h2>
+<p>工业核心旨在降低去中心化的 Catena-X 数据空间内多层级连接的复杂性，并作为数据驱动用例（如追踪产品碳足迹值或循环经济）的推动者。在不同的用例中复用通用组件和标准（特别是部件数字孪生的数据供应）可促进效率和互操作性。为了使具有不同法人实体的企业能够完成接入，还创建了企业 BPNL 的概念。这使得通过整个集团范围内的 BPNL 实现简单参与成为可能。工业核心促进无缝数据链的实现，使一个用例能从另一个用例中受益。因此，跨领域网络效应和 n 层用例成为可能。</p>
+<h2>8.2 提升核心服务的去中心化程度</h2>
+<p>Catena-X 遵循以业务为导向的去中心化方法，旨在实现互操作性和数据主权，同时平衡复杂性的可管理性和技术成熟度。因此，Core Services B 将逐步过渡为接入服务或 Core Services A（如适用）。请在下方查看 Core Services B 即将进行的去中心化时间表（见<strong>图 14</strong>）。</p>
+<p>41</p></div></div></div><div class="page-pair" id="page-42"><div class="side left"><span class="page-badge">P42</span><img class="orig" src="pages/page_0042.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译42</span><div class="translation-content"><h1>08 - 展望</h1>
+<h2>Rel 23.09</h2>
+<h3>核心服务 B</h3>
+<ul>
+<li>身份提供者（用户）</li>
+<li>身份提供者（技术用户）</li>
+<li>Golden Record Service &amp; API</li>
+<li>业务伙伴编号颁发者</li>
+<li>Discovery Finder</li>
+<li>数据空间发现</li>
+<li>BPN 发现</li>
+<li>SSI - 托管身份钱包</li>
+<li>SD-Factory</li>
+</ul>
+<h3>核心服务 A</h3>
+<ul>
+<li>市场</li>
+<li>合作伙伴网络界面</li>
+<li>语义中心</li>
+</ul>
+<h3>接入服务</h3>
+<ul>
+<li>注册</li>
+<li>连接至 GXDCH</li>
+</ul>
+<hr />
+<h2>Rel 23.12</h2>
+<h3>核心服务 B</h3>
+<ul>
+<li>身份提供者（用户）</li>
+<li>身份提供者（技术用户）</li>
+<li>Golden Record Service &amp; API</li>
+<li>业务伙伴编号颁发者</li>
+<li>Discovery Finder</li>
+<li>数据空间发现</li>
+<li>BPN 发现</li>
+<li>策略与凭证中心</li>
+<li>SSI - 托管身份钱包</li>
+<li>SD-Factory</li>
+<li>颁发者服务</li>
+</ul>
+<h3>核心服务 A</h3>
+<ul>
+<li>身份提供者（用户）</li>
+<li>市场</li>
+<li>合作伙伴网络界面</li>
+<li>语义中心</li>
+</ul>
+<h3>接入服务</h3>
+<ul>
+<li>身份提供者（用户）</li>
+<li>注册</li>
+<li>连接至 GXDCH</li>
+<li>SD-Factory</li>
+<li>颁发者服务</li>
+</ul>
+<hr />
+<h2>2024</h2>
+<h3>核心服务 B</h3>
+<ul>
+<li>身份提供者（用户）</li>
+<li>身份提供者（技术用户）</li>
+<li>Golden Record Service &amp; API</li>
+<li>业务伙伴编号颁发者</li>
+<li>策略与凭证中心</li>
+</ul>
+<h3>核心服务 A</h3>
+<ul>
+<li>身份提供者（用户）</li>
+<li>市场</li>
+<li>SD-Factory</li>
+<li>合作伙伴网络界面</li>
+<li>语义中心</li>
+<li>Discovery Finder</li>
+<li>数据空间发现</li>
+<li>BPN 发现</li>
+</ul>
+<h3>接入服务</h3>
+<ul>
+<li>身份提供者（用户）</li>
+<li>注册</li>
+<li>连接至 GXDCH</li>
+<li>SSI - 托管身份钱包</li>
+<li>SD-Factory</li>
+<li>颁发者服务</li>
+</ul>
+<hr />
+<p><strong>图 14</strong> 进一步去中心化的时间线</p>
+<table>
+<thead>
+<tr>
+<th>提供者</th>
+<th>强制</th>
+<th>可选（至少1项）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Release v23.09</h3>
+<p>由于组织和技术的限制，与 CSP-A 和 OSP 角色关联的服务只能运行一次，因此必须暂时由指定的 CSP-B 提供。</p>
+<hr />
+<h3>Release v23.12（计划中）</h3>
+<p>随着新身份同步功能的引入，多个 CSP-A 和 OSP 可以运营相应的服务并进行协作。此外，还将推出新的 CSP-B 服务，例如策略与凭证中心。</p>
+<h3>2024年发布版本（计划中）</h3>
+<p>随着服务去中心化程度的不断提高，核心服务 B 将逐步转移到核心服务 A，去中心化的接入服务提供商组合也将同样增加。对于未来的版本，将在 Catena-X 协会的监督下，协调各委员会、专家和工作组制定详细去中心化路线图。</p>
+<hr />
+<p>42</p></div></div></div><div class="page-pair" id="page-43"><div class="side left"><span class="page-badge">P43</span><img class="orig" src="pages/page_0043.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译43</span><div class="translation-content"><h1>8.3 SSI 技术的进一步集成</h1>
+<p>为了实现 Catena-X 去中心化数据空间的愿景，我们将进一步开发我们的 SSI 技术。未来的版本将支持使用托管身份钱包和自配置身份钱包。为了实现策略的技术执行，计划引入策略中心和策略代码模板，以便向参与者透明地提供信息。这还包括发行者服务的去中心化以及协议的日志记录功能。为了进一步增强对数据空间的信任，我们将引入定义各种信任根锚点（例如 Catena-X 协会）的选项。这也将使身份钱包能够去中心化并允许多个发行者。此外，还将建立信任链，以证明给定的凭证根据 Catena-X 治理框架来自受信任的来源。该概念仍在开发中，将在接下来的某个版本中（2024年5月前）发布。在开发此概念的同时，策略中心和认证中心的概念也将得到具体化。相关图示请参见<strong>第 10.2 章</strong>。</p>
+<h1>8.4 数据空间互操作性</h1>
+<p>Catena-X 协会致力于推动并参与各种倡议，这些倡议侧重于创建通用指南和标准，以确保与其他数据空间倡议的互操作性。诸如数据空间支持中心 (DSSC) 和 Manufacturing-X 等倡议将帮助在不同行业领域间建立可互操作的数据空间。此外，Catena-X 协会将推动技术倡议，例如 Eclipse Tractus-X 项目和 Eclipse 数据空间工作组 (EDWG)，这些倡议旨在统一通用的技术基础、认证程序以及测试/安全要求。</p>
+<h1>8.5 向后兼容性</h1>
+<p>Catena-X 数据空间的愿景是在多层价值链中提供无缝的数据访问和数据链创建。最初，可以通过部署专用且同步的版本来运行和发展数据空间（见<strong>第 6 章</strong>）。虽然最初专用且同步的版本（见<strong>第 6 章</strong>）可能足够，但我们让数千个合作伙伴参与的目标使得在全面范围内维护相同的技术组件变得不可能。为了克服这一挑战，我们必须确保专用组件的发布和升级能够独立执行，而不会导致网络连接和数据链的中断。</p>
+<hr />
+<p><strong>08 – 展望</strong><br />
+<strong>43</strong></p></div></div></div><div class="page-pair" id="page-44"><div class="side left"><span class="page-badge">P44</span><img class="orig" src="pages/page_0044.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译44</span><div class="translation-content"><h1>08 – 展望</h1>
+<p>为了在API、语义模型和流程规范等领域实现这一目标，Catena-X协会推动并支持遵循以下原则：</p>
+<hr />
+<h3>持续修订标准，以确保不同版本和发布版本之间的兼容性。</h3>
+<hr />
+<h3>在Eclipse Tractus-X中开发遵循所需标准的技术规范和参考实现，以奠定技术基础。</h3>
+<hr />
+<h3>与不同运营商密切协调，以执行不同版本和发布版本的推出与实施。</h3>
+<hr />
+<h2>8.6 制裁</h2>
+<p>Catena-X数据空间在上线后，参与者数量和复杂性将不断增加。因此，确保所有参与者遵守既定规则、法规和标准变得日益重要。</p>
+<p>未来，将对在数据管理、隐私和安全领域从事被认为有害、非法或不道德行为或活动的个人、组织或实体施加限制或处罚的概念进行评估和开发。这些制裁旨在威慑、纠正或惩罚不合规行为，从而保障数据完整性，保护个人权利，并维护数据生态系统的信任和信誉。</p>
+<p>44</p></div></div></div><div class="page-pair" id="page-45"><div class="side left"><span class="page-badge">P45</span><img class="orig" src="pages/page_0045.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译45</span><div class="translation-content"><h1>09 – 术语表</h1>
+<ul>
+<li>
+<p><strong>AAS</strong><br />
+  资产管理外壳</p>
+</li>
+<li>
+<p><strong>AP</strong><br />
+  顾问服务提供商</p>
+</li>
+<li>
+<p><strong>API</strong><br />
+  应用程序编程接口</p>
+</li>
+<li>
+<p><strong>BAP</strong><br />
+  业务应用提供商</p>
+</li>
+<li>
+<p><strong>BPN</strong><br />
+  业务伙伴编号<br />
+  (BPNL, BPNA, BPNS)<br />
+  （法律实体、地址、站点）</p>
+</li>
+<li>
+<p><strong>CAB</strong><br />
+  合格性评估机构</p>
+</li>
+<li>
+<p><strong>CAC</strong><br />
+  合格性评估标准</p>
+</li>
+<li>
+<p><strong>COTS</strong><br />
+  商用现货（软件）</p>
+</li>
+<li>
+<p><strong>CSP-A</strong><br />
+  核心服务提供商A</p>
+</li>
+<li>
+<p><strong>CSP-B</strong><br />
+  核心服务提供商B</p>
+</li>
+<li>
+<p><strong>cxOS</strong><br />
+  Catena-X操作系统</p>
+</li>
+<li>
+<p><strong>DAPS</strong><br />
+  动态属性提供者服务</p>
+</li>
+<li>
+<p><strong>DDTR</strong><br />
+  去中心化数字孪生注册表</p>
+</li>
+<li>
+<p><strong>DSSC</strong><br />
+  数据空间支持中心</p>
+</li>
+<li>
+<p><strong>EDC</strong><br />
+  Eclipse数据空间组件</p>
+</li>
+<li>
+<p><strong>EDWG</strong><br />
+  Eclipse数据空间工作组</p>
+</li>
+<li>
+<p><strong>ETL</strong><br />
+  提取、转换、加载（流程）</p>
+</li>
+<li>
+<p><strong>GXDCH</strong><br />
+  Gaia-X数字清算所</p>
+</li>
+<li>
+<p><strong>IAM</strong><br />
+  身份与访问管理</p>
+</li>
+<li>
+<p><strong>IDSA</strong><br />
+  国际数据空间协会</p>
+</li>
+<li>
+<p><strong>IRS</strong><br />
+  项目关系服务</p>
+</li>
+<li>
+<p><strong>MIW</strong><br />
+  托管身份钱包</p>
+</li>
+<li>
+<p><strong>PCF</strong><br />
+  产品碳足迹</p>
+</li>
+<li>
+<p><strong>RfT</strong><br />
+  招标请求</p>
+</li>
+<li>
+<p><strong>SaaS</strong><br />
+  软件即服务</p>
+</li>
+<li>
+<p><strong>SSI</strong><br />
+  自主身份</p>
+</li>
+<li>
+<p><strong>TRG</strong><br />
+  Tractus-X发布指南</p>
+</li>
+<li>
+<p><strong>OSP</strong><br />
+  入驻服务提供商</p>
+</li>
+<li>
+<p><strong>VC</strong><br />
+  可验证凭证</p>
+</li>
+<li>
+<p><strong>VP</strong><br />
+  可验证展示</p>
+</li>
+</ul>
+<p>45</p></div></div></div><div class="page-pair" id="page-46"><div class="side left"><span class="page-badge">P46</span><img class="orig" src="pages/page_0046.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译46</span><div class="translation-content"><h1>10 – 附录</h1>
+<h2>10.1 角色关系</h2>
+<p>各角色之间强制（M）与可选（O）关系的概览（23.09版本）</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>CSP-A</th>
+<th>CSP-B</th>
+<th>OSP</th>
+<th>DPC</th>
+<th>ESP</th>
+<th>BAP</th>
+<th>AP</th>
+<th>CAB</th>
+<th>C-X</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>CSP-A</strong></td>
+<td>M</td>
+<td>M</td>
+<td>M</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>M</td>
+<td>–</td>
+</tr>
+<tr>
+<td><strong>CSP-B</strong></td>
+<td>M</td>
+<td>–</td>
+<td>M</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>M</td>
+<td>M</td>
+</tr>
+<tr>
+<td><strong>OSP</strong></td>
+<td>M</td>
+<td>M</td>
+<td>M</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>M</td>
+<td>–</td>
+</tr>
+<tr>
+<td><strong>DPC</strong></td>
+<td>O</td>
+<td>M</td>
+<td>M</td>
+<td>M</td>
+<td>O</td>
+<td>O</td>
+<td>O</td>
+<td>M</td>
+<td>–</td>
+</tr>
+<tr>
+<td><strong>ESP</strong></td>
+<td>O</td>
+<td>M</td>
+<td>M</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>M</td>
+<td>–</td>
+</tr>
+<tr>
+<td><strong>BAP</strong></td>
+<td>O</td>
+<td>M</td>
+<td>M</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>M</td>
+<td>–</td>
+</tr>
+<tr>
+<td><strong>AP</strong></td>
+<td>O</td>
+<td>O</td>
+<td>M</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>M</td>
+</tr>
+<tr>
+<td><strong>CAB</strong></td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>M</td>
+</tr>
+</tbody>
+</table>
+<p>各角色之间强制与可选关系的概览。</p>
+<table>
+<thead>
+<tr>
+<th>关系</th>
+<th>描述</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>IAM-Sync</strong></td>
+<td>IdP 是一项负责存储和验证用户身份的服务。其目标是使用户在完成入驻并从某个 IAM 中获得用户身份后，即可访问所有 Catena-X 运营者的 IAM。实现这一目标需要每个 IAM 与其他所有 IAM 进行同步，这一过程被称为身份同步，涉及普通用户和技术客户端。</td>
+</tr>
+</tbody>
+</table>
+<p>46</p></div></div></div><div class="page-pair" id="page-47"><div class="side left"><span class="page-badge">P47</span><img class="orig" src="pages/page_0047.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译47</span><div class="translation-content"><h1>10 – 附录</h1>
+<h2>关系 | 描述</h2>
+<h3>集成</h3>
+<p>要使用 CSP-B 的核心服务 B 部分，需要进行技术集成。其他各方必须有权访问这些服务，才能提供其自身的服务。技术集成涉及 API。这包括文档、访问数据、商业条款的定义以及 SLA。</p>
+<p>为了充分利用 CSP-B 的核心服务 B，需要与相关的 API 进行技术集成。这种集成是必要的，以便其他数据空间参与者能够访问这些服务并提供其自身的服务。这还包括提供文档、访问凭证，以及为其他相关服务定义商业条款和 SLA，以确保功能的平稳运行。</p>
+<h3>接入</h3>
+<p>接入流程使其他网络中的现有客户或感兴趣的相关方能够访问 Catena-X 数据空间（可信接入点）。这涉及参与者的技术连接和注册。成功完成接入流程后，该参与者即成为 Catena-X 的一部分，并可以使用该网络。</p>
+<h3>认证</h3>
+<p>当由 CAB 进行认证时，该参与方将根据 Catena-X 标准接受审核。这些独立的第三方确保了安全性和互操作性。</p>
+<h3>指定</h3>
+<p>指定流程旨在确保在 Catena-X 生态系统中中立且可信地执行选定的角色和任务。运营者的各项权利和义务在招标书（RFT）中进行了描述。</p>
+<h3>资质认定</h3>
+<p>通过资质认定，Catena-X 协会确保各个提供商保持统一的质量和服务水平。这为服务的用户创造了安全感和信任。</p>
+<h3>商标权</h3>
+<p>通过不同的资质认定和认证，相应各方会获得不同的 Catena-X 标识。他们可以利用这些标识来表明自己的身份，并将其用于展示。Catena-X 协会持有这些标识以及 Catena-X 本身的商标权。</p>
+<h3>使用</h3>
+<p>在 Catena-X 内部，参与者可以使用服务提供商（AP、ESP、BAP）提供的不同服务产品。这些是经过认证的应用程序。或者，他们可以自行认证并运营这些应用程序，但这种方式将不会使用（外部提供的）服务。这些服务产品可以是 SaaS 解决方案或本地部署。</p>
+<p>47</p></div></div></div><div class="page-pair" id="page-48"><div class="side left"><span class="page-badge">P48</span><img class="orig" src="pages/page_0048.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译48</span><div class="translation-content"><h1>10.2 基于SSI的数据交换 - 下一步</h1>
+<hr />
+<h3>作为数据交换组成部分的Catena-X策略</h3>
+<p><em>(请注意，下图涵盖了自有以及托管钱包解决方案；由于目前未计划进行任何更改，因此未展示凭证请求流程)</em></p>
+<hr />
+<h4>数据空间</h4>
+<ul>
+<li><strong>注册服务</strong></li>
+<li><strong>管理服务</strong></li>
+<li><strong>托管钱包</strong></li>
+<li>DP</li>
+<li>DC</li>
+<li>OpCo</li>
+<li><strong>策略中心</strong></li>
+<li><strong>证书中心</strong></li>
+<li><strong>发证组件</strong></li>
+</ul>
+<hr />
+<h4>数据提供方</h4>
+<ul>
+<li><strong>自有钱包</strong></li>
+</ul>
+<h4>数据消费方</h4>
+<ul>
+<li><strong>自有钱包</strong></li>
+</ul>
+<hr />
+<p><strong>OpCo</strong></p>
+<ol>
+<li>
+<p>检索OTT托管钱包或自有钱包<br />
+   → （从OpCo到数据提供方和数据消费方）</p>
+</li>
+<li>
+<p>通过OTP查询VP<br />
+   → （从数据提供方到EDC）</p>
+</li>
+</ol>
+<p>A. 注册数据并创建带有用例策略（访问和/或使用）的数据offer<br />
+   → （从数据提供方到EDC）</p>
+<ol>
+<li>
+<p>验证VP<br />
+   → （在EDC内部）</p>
+</li>
+<li>
+<p>查询目录/offer并提供OTT<br />
+   → （从EDC到EDC）</p>
+</li>
+<li>
+<p>提交目录<br />
+   → （从EDC到EDC）</p>
+</li>
+<li>
+<p>提供策略<br />
+   → （从EDC到EDC）</p>
+</li>
+<li>
+<p>手动检查各个数据合约策略/规则<br />
+   → （从EDC到EDC）</p>
+</li>
+<li>
+<p>合约协商<br />
+   → （在EDC之间）</p>
+</li>
+<li>
+<p>合约达成/成功<br />
+   → （从EDC到EDC）</p>
+</li>
+<li>
+<p>数据传输<br />
+   → （从EDC到EDC）</p>
+</li>
+</ol>
+<hr />
+<h4>示例</h4>
+<p>目的：<em>Data_Usage_Contract_VehicleData_1.2.0</em></p>
+<h4>Data Usage Contract VehicleData 1.2.0</h4>
+<ul>
+<li>个人使用权限 #1</li>
+<li>个人使用权限 #2</li>
+<li>...</li>
+</ul>
+<hr />
+<blockquote>
+<p>如果特定数据请求可以接受该数据合约，则继续进行协商</p>
+</blockquote>
+<hr />
+<p><strong>EDC</strong><br />
+- Logging Agreement.log</p>
+<p><strong>EDC</strong><br />
+- Logging Agreement.log</p>
+<hr />
+<p><strong>图 15</strong> 基于SSI的数据交换的进一步发展</p>
+<hr />
+<p><strong>10 – 附录</strong><br />
+<strong>48</strong></p></div></div></div><div class="page-pair" id="page-49"><div class="side left"><span class="page-badge">P49</span><img class="orig" src="pages/page_0049.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译49</span><div class="translation-content"><h1>11 – 变更日志</h1>
+<p>版本 2.1 - 2023年10月9日</p>
+<h2>新增</h2>
+<ul>
+<li>角色：Catena-X Automotive Network e.V.</li>
+<li>服务图谱：入驻服务类别</li>
+<li>数据空间运营：提供关于如何参与和在数据空间中交换数据的信息、指南和前提条件：</li>
+<li>通用入驻流程</li>
+<li>Gaia-X合规性</li>
+<li>SSI发行方概念</li>
+<li>基于SSI的数据交换</li>
+<li>EDC部署与使用前提条件</li>
+<li>生命周期管理：</li>
+<li>版本管理</li>
+<li>向后兼容性</li>
+<li>数据空间治理：</li>
+<li>资格认定流程</li>
+<li>例外情况</li>
+</ul>
+<h2>变更/更新</h2>
+<ul>
+<li>引言：提升了清晰度与可读性</li>
+<li>角色：</li>
+<li>将咨询提供商更名为顾问提供商</li>
+<li>详细说明了所有角色的描述，包含职责、相应关系、前提条件和互补内容</li>
+<li>服务图谱：根据Tractus-X 23.09版本更新服务图谱</li>
+<li>标准化流程：提供了标准化政策的参考链接，进一步详述了Catena-X标准化流程</li>
+<li>认证流程：提供了符合性评估框架的参考链接，进一步详述了Catena-X认证流程</li>
+<li>标签：移除了认证运营公司与认证合作伙伴之间的区分因素</li>
+<li>展望：根据23.09版本进行了更新</li>
+</ul>
+<h2>未变更</h2>
+<ul>
+<li>提名流程</li>
+</ul>
+<p>49</p></div></div></div><div class="page-pair" id="page-50"><div class="side left"><span class="page-badge">P50</span><img class="orig" src="pages/page_0050.png" loading="lazy"></div><div class="side right"><span class="page-badge right">译50</span><div class="translation-content"><h1>Catena-X 汽车网络协会</h1>
+<p>Reinhardstr. 58, 10117 柏林<br />
+德国  </p>
+<p>电话：+49. 030.5360.7799<br />
+电子邮箱：info[@]catena-x[.]net<br />
+柏林（夏洛滕堡）地方法院社团登记编号 D1537  </p>
+<h2>授权董事会代表：</h2>
+<ul>
+<li>Oliver Ganser（主席）  </li>
+<li>Boris Otto 教授博士（副主席）  </li>
+<li>Claus Cremers（财务主管）</li>
+</ul></div></div></div><script>document.querySelectorAll(".side.left img.orig").forEach(i=>i.addEventListener("click",function(){this.style.maxWidth=this.style.maxWidth==="none"?"100%":"none"}))</script></body></html>
